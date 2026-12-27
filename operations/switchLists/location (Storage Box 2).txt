@@ -1,0 +1,22 @@
+RPi-JMRI LocoBuffer-USB
+ 
+Switch List for Storage Box 2
+ 
+ 
+Switch List by Track
+ 
+#1
+Hold CTTX 8702 Tank Oil
+Hold SSW 46 Caboose
+ 
+#2
+Hold RPX 2355 Tank Gas
+Hold SP 65000 Boxcar
+ 
+#3
+Hold SLSF 61672 Gondola
+Hold SOO 177514 Boxcar
+ 
+#4
+Hold C&IM 16650 Boxcar
+Hold MNS 500 Boxcar

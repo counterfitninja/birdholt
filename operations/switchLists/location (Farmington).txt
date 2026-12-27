@@ -1,0 +1,37 @@
+RPi-JMRI LocoBuffer-USB
+ 
+Switch List for Farmington
+ 
+ 
+Switch List by Track
+ 
+#101 Evans Grist Mill
+ 
+#103 Chippy Hollow HW Co
+ 
+#103 Jennings Lumber Co
+ 
+#103 Opanski Organs
+ 
+#181 Schmidt's Beer
+ 
+#183 Chalker Crate & Pal
+ 
+#185 Jennings Mechandise
+ 
+#189 Standard Steel
+ 
+Engine Track
+ 
+WH #85 Big Bug
+ 
+WH #86 Big Bug
+ 
+WH #87 Cartwright
+ 
+WH #88 Muldoun's
+ 
+WH #89 Schramm Mfg
+Hold BAR 2084 Boxcar
+ 
+WH #89 Schramm.Mfg

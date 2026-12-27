@@ -1,0 +1,18 @@
+RPi-JMRI LocoBuffer-USB
+ 
+Switch List for Storage box 3
+ 
+ 
+Switch List by Track
+ 
+#1
+ 
+#2
+ 
+#3
+ 
+#4
+ 
+#5
+ 
+#6

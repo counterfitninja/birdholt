@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="/xml/XSLT/locomotive.xsl" type="text/xsl"?>
+<locomotive-config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://jmri.org/xml/schema/locomotive-config.xsd">
+  <!--Written by JMRI version 4.26+R381c8dfc32 on Tue Jan 03 20:18:30 GMT 2023-->
+  <locomotive id="King George 6" fileName="King_George.xml" roadNumber="6006" roadName="" mfg="Hornby" owner="Keith" model="King" dccAddress="6" comment="" developerID="" manufacturerID="" productID="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="">
+    <dateUpdated>2023-01-03T20:18:30.372+0000</dateUpdated>
+    <decoder model="Hornby TTS 6000 King Class 4-6-0" family="Hornby TTS Sound Decoder" comment="" maxFnNum="28" />
+    <locoaddress>
+      <dcclocoaddress number="6" longaddress="no" />
+      <number>6</number>
+      <protocol>dcc_short</protocol>
+    </locoaddress>
+    <functionlabels>
+      <functionlabel num="0" lockable="true" functionImage="" functionImageSelected="">Lights</functionlabel>
+      <functionlabel num="1" lockable="true" functionImage="" functionImageSelected="">Backgrnd Steam/exhaust/coasting</functionlabel>
+      <functionlabel num="2" lockable="false" functionImage="" functionImageSelected="">Whistle Medium</functionlabel>
+      <functionlabel num="3" lockable="false" functionImage="" functionImageSelected="">Whistle Long</functionlabel>
+      <functionlabel num="4" lockable="false" functionImage="" functionImageSelected="">Whistle Short</functionlabel>
+      <functionlabel num="5" lockable="false" functionImage="" functionImageSelected="">Whistle 2 bursts</functionlabel>
+      <functionlabel num="6" lockable="false" functionImage="" functionImageSelected="">Wheel Slip</functionlabel>
+      <functionlabel num="7" lockable="false" functionImage="" functionImageSelected="">Coal Shovelling</functionlabel>
+      <functionlabel num="8" lockable="false" functionImage="" functionImageSelected="">Blow Down</functionlabel>
+      <functionlabel num="9" lockable="false" functionImage="" functionImageSelected="">Safety Valve</functionlabel>
+      <functionlabel num="10" lockable="false" functionImage="" functionImageSelected="">Injector</functionlabel>
+      <functionlabel num="11" lockable="true" functionImage="" functionImageSelected="">Cylinder Cock</functionlabel>
+      <functionlabel num="12" lockable="false" functionImage="" functionImageSelected="">Brake</functionlabel>
+      <functionlabel num="13" lockable="false" functionImage="" functionImageSelected="">Blower</functionlabel>
+      <functionlabel num="14" lockable="false" functionImage="" functionImageSelected="">Guard's Whistle</functionlabel>
+      <functionlabel num="15" lockable="false" functionImage="" functionImageSelected="">Coupler Clank</functionlabel>
+      <functionlabel num="16" lockable="false" functionImage="" functionImageSelected="">Fireman's Breakfast</functionlabel>
+      <functionlabel num="17" lockable="false" functionImage="" functionImageSelected="">Toogle Chuff / Coast</functionlabel>
+      <functionlabel num="18" lockable="false" functionImage="" functionImageSelected="">Aux Lights</functionlabel>
+    </functionlabels>
+    <soundlabels />
+    <attributepairs>
+      <keyvaluepair>
+        <key>LastOperated</key>
+        <value>2023-01-03T18:08:41.935+0000</value>
+      </keyvaluepair>
+      <keyvaluepair>
+        <key>OperatingDuration</key>
+        <value>39</value>
+      </keyvaluepair>
+    </attributepairs>
+    <values>
+      <decoderDef>
+        <varValue item="Decoder Version" value="6" />
+        <varValue item="Manufacturer" value="48" />
+        <varValue item="Total PWM Period" value="128" />
+        <varValue item="EMF Enable" value="0" />
+        <varValue item="EMF Static Config" value="50" />
+        <varValue item="EMF Dynamic Config" value="50" />
+        <varValue item="EMF Option 3" value="215" />
+        <varValue item="EMF Option 4" value="129" />
+        <varValue item="Decoder Loco ID" value="0" />
+        <varValue item="Decoder Motor Type" value="0" />
+        <varValue item="Decoder Sound Version" value="0" />
+        <varValue item="Product Number" value="141" />
+        <varValue item="Sound Setting 22" value="4" />
+        <varValue item="Sound Setting 23" value="4" />
+        <varValue item="Sound Setting 24" value="4" />
+        <varValue item="Sound Setting 21" value="4" />
+        <varValue item="Sound Setting 1" value="4" />
+        <varValue item="Sound Setting 2" value="4" />
+        <varValue item="Sound Setting 3" value="4" />
+        <varValue item="Sound Setting 4" value="4" />
+        <varValue item="Sound Setting 5" value="4" />
+        <varValue item="Sound Setting 6" value="4" />
+        <varValue item="Sound Setting 7" value="4" />
+        <varValue item="Sound Setting 8" value="4" />
+        <varValue item="Sound Setting 9" value="4" />
+        <varValue item="Sound Setting 10" value="4" />
+        <varValue item="Sound Setting 11" value="4" />
+        <varValue item="Sound Setting 12" value="4" />
+        <varValue item="Sound Setting 13" value="4" />
+        <varValue item="Sound Setting 14" value="4" />
+        <varValue item="Sound Setting 15" value="4" />
+        <varValue item="Sound Option 1" value="25" />
+        <varValue item="Short Address" value="6" />
+        <varValue item="Long Address" value="100" />
+        <varValue item="Address Format" value="0" />
+        <varValue item="Accel" value="0" />
+        <varValue item="Decel" value="0" />
+        <varValue item="Locomotive Direction" value="0" />
+        <varValue item="Speed Step Mode" value="1" />
+        <varValue item="Analog (DC) Operation" value="1" />
+      </decoderDef>
+      <CVvalue name="7" value="6" />
+      <CVvalue name="8" value="48" />
+      <CVvalue name="10" value="128" />
+      <CVvalue name="150" value="0" />
+      <CVvalue name="151" value="50" />
+      <CVvalue name="152" value="50" />
+      <CVvalue name="153" value="215" />
+      <CVvalue name="154" value="129" />
+      <CVvalue name="156" value="0" />
+      <CVvalue name="157" value="0" />
+      <CVvalue name="158" value="0" />
+      <CVvalue name="159" value="141" />
+      <CVvalue name="160" value="4" />
+      <CVvalue name="161" value="4" />
+      <CVvalue name="177" value="4" />
+      <CVvalue name="178" value="4" />
+      <CVvalue name="162" value="4" />
+      <CVvalue name="163" value="4" />
+      <CVvalue name="164" value="4" />
+      <CVvalue name="165" value="4" />
+      <CVvalue name="166" value="4" />
+      <CVvalue name="167" value="4" />
+      <CVvalue name="168" value="4" />
+      <CVvalue name="169" value="4" />
+      <CVvalue name="170" value="4" />
+      <CVvalue name="171" value="4" />
+      <CVvalue name="172" value="4" />
+      <CVvalue name="173" value="4" />
+      <CVvalue name="174" value="4" />
+      <CVvalue name="175" value="4" />
+      <CVvalue name="176" value="4" />
+      <CVvalue name="201" value="25" />
+      <CVvalue name="1" value="6" />
+      <CVvalue name="17" value="192" />
+      <CVvalue name="18" value="100" />
+      <CVvalue name="29" value="6" />
+      <CVvalue name="3" value="0" />
+      <CVvalue name="4" value="0" />
+    </values>
+  </locomotive>
+</locomotive-config>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="/xml/XSLT/dispatcher-traininfo.xsl" type="text/xsl"?>
+<!DOCTYPE traininfofile SYSTEM "/xml/DTD/dispatcher-traininfo.dtd">
+<traininfofile>
+  <!--Written by JMRI version 5.6+R89a87446cb on Wed Nov 13 15:23:12 GMT 2024-->
+  <traininfo version="4" transitname="Lower Outer ring" transitid="Lower Outer ring" trainname="Frankton Grange" dccaddress=" " trainintransit="yes" startblockname="Low Out Plat 2 W-E Depart-1" startblockid="Low Out Plat 2 W-E Depart" startblockseq="1" endblockname="Low Out Plat 2 W-E Depart-10" endblockid="Low Out Plat 2 W-E Depart" endblockseq="10" trainfromroster="yes" trainfromtrains="no" trainfromuser="no" trainfromsetlater="no" priority="5" resetwhendone="no" delayedrestart="no" reverseatend="no" reversedelayedrestart="no" terminatewhendone="no" departuretimehr="8" departuretimemin="0" traintype="LOCAL_PASSENGER" autorun="no" loadatstartup="no" allocatealltheway="no" allocationmethod="3" nexttrain="None" speedfactor="1.0" maxspeed="0.6" ramprate="None" resistancewheels="yes" runinreverse="no" sounddecoder="no" maxtrainlength="200.0" usespeedprofile="no" stopbyspeedprofile="no" stopbyspeedprofileadjust="1.0" waittime="1.0" blockname="" />
+</traininfofile>

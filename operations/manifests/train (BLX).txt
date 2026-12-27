@@ -1,0 +1,50 @@
+JMRI Operations Demo Railroad
+ 
+Manifest for train (BLX)  Extra 5294 East
+Valid 3/05/2021 10:12
+Does not service coal cars
+ 
+Scheduled work at Bakersfield, departure time 00:00
+ [ ] Pick up SP 5294 RSD4 from Engine Terminal 
+ [ ] Pick up SP 5307 RSD4 from Engine Terminal 
+ [ ] Pull NH 41516 Boxcar 50' Orange E<mpty> from #67 Seeley's Milling Co  
+ [ ] Pull BM 70215 Boxcar 40' Tuscan E<mpty> from #67 Seeley's Milling Co  
+ [ ] Pull B&O 605103 HopGrain 36' Yellow E<mpty> from #68 Bkrsfld Grain  
+ [ ] Pull SP 490118 HopGrain 36' Gray E<mpty> from #68 Bkrsfld Grain  
+ [ ] Pull MEC 6198 Boxcar 40' Green L<oad> from #68 Heritage Furn  
+ [ ] Pull SSW 77167 HopCmnt 36' Gray E<mpty> from SP SSW Interchange  
+ [ ] Pull SP 163025 Boxcar 40' Silver E<mpty> from SP SSW Interchange  
+ [ ] Pull PFE 63507 ReeferIce 40' Orange E<mpty> from yard  
+ [ ] Pull GTW 315079 HopGrain 36' Blue E<mpty> from yard  
+ [ ] Pull C&IM 16648 Boxcar 40' Green L<oad> from yard  
+ [ ] Pull GATX 15418 Tank Veg 33' Silver E<mpty> from yard  
+ [ ] Pull SOO 137764 Boxcar 40' Brown L<oad> from yard  
+ [ ] Pull ATSF 10407 Boxcar 50' Tuscan L<oad> from yard  
+ [ ] Pull MKT 46132 Boxcar 50' Tuscan L<oad> from yard  
+ [ ] Pull SP 1341 Caboose 40' Tuscan from Caboose Track  
+Train departs Bakersfield Eastbound with 15 cars, 779 feet, 1,064 tons
+ 
+No work at Port Arthur
+No work at Danville
+No work at Hillsboro
+No work at Farmington
+ 
+Scheduled work at Lakeview, arrival time 00:20
+ [ ] Set out SP 5294 RSD4 to #96 Yard Track 
+ [ ] Set out SP 5307 RSD4 to #96 Yard Track 
+ [ ] Spot NH 41516 Boxcar 50' Orange E<mpty> to #96 Yard Track  
+ [ ] Spot BM 70215 Boxcar 40' Tuscan E<mpty> to #96 Yard Track  
+ [ ] Spot B&O 605103 HopGrain 36' Yellow E<mpty> to #96 Yard Track  
+ [ ] Spot SP 490118 HopGrain 36' Gray E<mpty> to #96 Yard Track  
+ [ ] Spot MEC 6198 Boxcar 40' Green L<oad> to #96 Yard Track  
+ [ ] Spot SSW 77167 HopCmnt 36' Gray E<mpty> to #96 Yard Track  
+ [ ] Spot SP 163025 Boxcar 40' Silver E<mpty> to #96 Yard Track  
+ [ ] Spot PFE 63507 ReeferIce 40' Orange E<mpty> to #96 Yard Track  
+ [ ] Spot GTW 315079 HopGrain 36' Blue E<mpty> to #96 Yard Track  
+ [ ] Spot C&IM 16648 Boxcar 40' Green L<oad> to #96 Yard Track  
+ [ ] Spot GATX 15418 Tank Veg 33' Silver E<mpty> to #96 Yard Track  
+ [ ] Spot SOO 137764 Boxcar 40' Brown L<oad> to #96 Yard Track  
+ [ ] Spot ATSF 10407 Boxcar 50' Tuscan L<oad> to #96 Yard Track  
+ [ ] Spot MKT 46132 Boxcar 50' Tuscan L<oad> to #96 Yard Track  
+ [ ] Spot SP 1341 Caboose 40' Tuscan to #96 Yard Track  
+Train terminates in Lakeview

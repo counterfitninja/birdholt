@@ -1,0 +1,616 @@
+1- Build Report for train (BLX) built on 3/5/21, 10:12 AM
+1- JMRI version 4.22+R4c4384d74
+3- Build report detail level: Normal
+5- Build report detail level: Detailed
+7- Build report detail level: Very Detailed
+1-  
+5- Train Build Options:
+5- Build option is set to normal
+5-  
+5- Staging build options:
+5- The option to restrict staging to the same car types, roads, and loads as the train 
+5- being built is enabled 
+5-  
+5- Car routing options:
+5- Car routing via yards is enabled
+5- Use all Trains when Routing
+5-  
+5- Enabled build options for train (BLX):
+5- Allow local moves if car has a custom load or FD
+5- Allow cars to travel from origin to terminal
+5-  
+5- Disabled build options for train (BLX):
+5- Use normal mode when building this train
+5- Send all car pick ups to terminal (Lakeview)
+5- Service all cars with a final destination (FD)
+5- Send cars with custom loads to staging
+5- Build loco consist from single locos
+5-  
+3- Train (BLX) route (Blsfld-Lakeview):
+3- 12r1 Location (Bakersfield) requests 15 moves, maximum train length 1,200 feet
+3- 12r3 Location (Port Arthur) requests 5 pick ups, maximum train length 1,200 feet
+3- 12r4 Location (Danville) requests 3 pick ups, maximum train length 1,200 feet
+3- 12r5 Location (Hillsboro) requests 3 pick ups, maximum train length 1,200 feet
+3- 12r8 Location (Farmington) requests 5 pick ups, maximum train length 1,200 feet
+3- 12r9 Staging (Lakeview) requests 15 set outs
+1- Route (Blsfld-Lakeview) requests 23 cars and 46 moves
+1-  
+1- Train requirements:
+1- Train departs (Bakersfield) with 2 consisted locomotives, model () road ()
+1- Train must depart (Bakersfield) with caboose, road ()
+1-  
+5- Train (BLX) services locomotive types:
+5- Diesel, Steam
+3-  
+1- Train terminates into staging at (Lakeview), there are 6 tracks
+7- Train (BLX) can terminate to staging track (#96 Yard Track)
+1- Staging track (#96 Yard Track) is available at destination (Lakeview)
+3-  
+5- Search for 2 loco(s), model (), road (), departing (Bakersfield), destination (Lakeview)
+7- Skip single loco (C&O 1641) train requires 2 locomotives
+7- Skip single loco (C&O 1633) train requires 2 locomotives
+7- Skip single loco (SP 1019) train requires 2 locomotives
+7- Skip single loco (SP 1017) train requires 2 locomotives
+7- Loco (SP 5294) is lead loco for consist (nce_115) and has 2 locomotives
+5- Loco (SP 5294) road (SP) model (RSD4) type (Diesel) at location (Bakersfield, Engine 
+5- Terminal) destination (Lakeview) 
+1- Loco (SP 5294) assigned to train, destination (Lakeview, #96 Yard Track)
+1- Loco (SP 5307) assigned to train, destination (Lakeview, #96 Yard Track)
+7- Done assigning locomotives to train (BLX)
+5-  
+5- Train (BLX) services car types:
+5- Baggage, Boxcar, Caboose, Coilcar, Flat Timber, FlatBH, FlatBHPp, FlatBHWd, FlatTimb, 
+5- FlatTrailer, FlatWood, Flatcar, Gon-pipe, Gon-scrap, Gondola, HopChem, HopCmnt, 
+5- HopGrain, HopSand, Hopper, MOW, MOWBox, Passenger, Reefer, Reefer Meat, Reefer Milk, 
+5- ReeferIce, Stock, Tank Chem, Tank Corn Sy, Tank Food, Tank Gas, Tank Kero, Tank Oil, 
+5- Tank Veg 
+7-  
+7- Remove cars not serviced by this train:
+7- Exclude car (MP 58679) type (HopCoal) train doesn't service type (HopCoal)
+7- Exclude car (PRR 220267) type (HopCoal-E) train doesn't service type (HopCoal-E)
+7- Exclude car (WDLX 105) type (HopCoal-E) train doesn't service type (HopCoal-E)
+7- Exclude car (WDLX 104) type (HopCoal-E) train doesn't service type (HopCoal-E)
+7- Exclude car (WDLX 102) type (HopCoal-E) train doesn't service type (HopCoal-E)
+7- Exclude car (WDLX 101) type (HopCoal-E) train doesn't service type (HopCoal-E)
+7- Exclude car (B&O 321603) type (HopCoal-E) train doesn't service type (HopCoal-E)
+7- Exclude car (PRR 723035) type (HopCoal-E) train doesn't service type (HopCoal-E)
+7- Exclude car (PRR 220188-2) type (HopCoal-E) train doesn't service type (HopCoal-E)
+7- Exclude car (RUT 10025) type (HopCoal-E) train doesn't service type (HopCoal-E)
+7- Exclude car (B&O 320124) type (HopCoal-E) train doesn't service type (HopCoal-E)
+7- Exclude car (PRR 220005) type (HopCoal-E) train doesn't service type (HopCoal-E)
+7- Exclude car (MILW 94537) type (HopCoal-E) train doesn't service type (HopCoal-E)
+7- Exclude car (B&O 320068) type (HopCoal-E) train doesn't service type (HopCoal-E)
+7- Exclude car (B&O 321682) type (HopCoal-E) train doesn't service type (HopCoal-E)
+7- Exclude car (ATSF 180224) type (HopCoal-E) train doesn't service type (HopCoal-E)
+5-  
+1- Found 74 cars for train (BLX)
+7- Cars at location (Bakersfield):
+7- Car (BM 70215) type (Boxcar) at (Bakersfield, #67 Seeley's Milling Co) 13 moves
+7- Car (B&O 605103) type (HopGrain) at (Bakersfield, #68 Bkrsfld Grain) 17 moves
+7- Car (SSW 77167-2) type (HopCmnt) at (Bakersfield, SP SSW Interchange) 17 moves
+7- Car (MKT 46132) type (Boxcar) at (Bakersfield, yard) 17 moves
+7- Car (SP 163025) type (Boxcar) at (Bakersfield, SP SSW Interchange) 17 moves
+7- Car (NH 41516) type (Boxcar) at (Bakersfield, #67 Seeley's Milling Co) 18 moves
+7- Car (MEC 6198) type (Boxcar) at (Bakersfield, #68 Heritage Furn) 19 moves
+7- Car (SOO 137764) type (Boxcar) at (Bakersfield, yard) 19 moves
+7- Car (SP 490118) type (HopGrain) at (Bakersfield, #68 Bkrsfld Grain) 20 moves
+7- Car (PFE 63507) type (ReeferIce) at (Bakersfield, yard) 21 moves
+7- Car (GTW 315079) type (HopGrain) at (Bakersfield, yard) 21 moves
+7- Car (C&IM 16648) type (Boxcar) at (Bakersfield, yard) 21 moves
+7- Car (GATX 15418) type (Tank Veg) at (Bakersfield, yard) 21 moves
+7- Car (ATSF 10407) type (Boxcar) at (Bakersfield, yard) 21 moves
+7- Car (NKP 87194) type (Boxcar) at (Bakersfield, yard) 21 moves
+7- Car (LN 88044) type (Stock) at (Bakersfield, yard) 21 moves
+7- Car (SP 62897) type (Tank Oil) at (Bakersfield, #80,81 Bkrsfld Oil) 23 moves
+7- Car (VN 12) type (Boxcar) at (Bakersfield, yard) 23 moves
+7- Car (PFE 5708) type (ReeferIce) at (Bakersfield, yard) 24 moves
+7- Car (PFE 5708) is lead in kernel (Reefer A) with 4 cars, 176 feet
+7- Car (PFE 25878) is in kernel (Reefer A) with 4 cars, 176 feet
+7- Car (PFE 25960) is in kernel (Reefer A) with 4 cars, 176 feet
+7- Car (PFE 26053) is in kernel (Reefer A) with 4 cars, 176 feet
+7- Car (PFE 64716) type (ReeferIce) at (Bakersfield, yard) 24 moves
+7- Car (PFE 64716) is lead in kernel (Reefer C) with 5 cars, 220 feet
+7- Car (PFE 63541) is in kernel (Reefer C) with 5 cars, 220 feet
+7- Car (PFE 63829) is in kernel (Reefer C) with 5 cars, 220 feet
+7- Car (PFE 64295) is in kernel (Reefer C) with 5 cars, 220 feet
+7- Car (PFE 64668) is in kernel (Reefer C) with 5 cars, 220 feet
+7- Car (D&RGW 1601) type (ReeferIce) at (Bakersfield, yard) 24 moves
+7- Car (FW&D 8518) type (Boxcar) at (Bakersfield, yard) 24 moves
+7- Car (C&O 306705) type (Coilcar) at (Bakersfield, yard) 24 moves
+7- Car (NKP 66002) type (Gondola) at (Bakersfield, yard) 25 moves
+7- Car (NH 681) type (Caboose) (C) at (Bakersfield, Caboose Track) 25 moves
+7- Car (C&EI 462) type (Boxcar) at (Bakersfield, yard) 25 moves
+7- Car (CRR 60133-2) type (HopCmnt) at (Bakersfield, yard) 25 moves
+7- Car (SSW 35227) type (Boxcar) at (Bakersfield, SP SSW Interchange) 26 moves
+7- Car (SOO 45938) type (Boxcar) at (Bakersfield, yard) 26 moves
+7- Car (WP 6543) type (Gondola) at (Bakersfield, yard) 26 moves
+7- Car (SSW 20048) type (Boxcar) at (Bakersfield, SP SSW Interchange) 27 moves
+7- Car (PRR 135357) type (Stock) at (Bakersfield, yard) 27 moves
+7- Car (BM 401) type (Caboose) (C) at (Bakersfield, Caboose Track) 27 moves
+7- Car (SP 1341) type (Caboose) (C) at (Bakersfield, Caboose Track) 28 moves
+7- Car (SP 163188) type (Boxcar) at (Bakersfield, SP SSW Interchange) 30 moves
+7- Car (SAL 25255) type (Boxcar) at (Bakersfield, yard) 31 moves
+7-  
+7- Cars at location (Port Arthur):
+7- Car (CNJ 23506) type (Boxcar) at (Port Arthur, #159 Baron Gould Co) 14 moves
+7- Car (SP 163302) type (Boxcar) at (Port Arthur, #159 Baron Gould Co) 14 moves
+7- Car (GRCX 5020) type (Tank Oil) at (Port Arthur, #163 Siding) 14 moves
+7- Car (SR 40204) type (Boxcar) at (Port Arthur, #47 Farmer's Yard) 15 moves
+7- Car (G&F 442) type (Boxcar) at (Port Arthur, #153 Zane Mercantile) 15 moves
+7- Car (N&W 42120) type (Boxcar) at (Port Arthur, #163 Siding) 16 moves
+7- Car (SP 163349) type (Boxcar) at (Port Arthur, #45 Port Machine) 16 moves
+7- Car (UP 499087) type (Boxcar) at (Port Arthur, #427 Majestic HW & Feed) 16 moves
+7- Car (ATSF 10439) type (Boxcar) at (Port Arthur, #163 Siding) 17 moves
+7- Car (CN 662703) type (Flatcar) at (Port Arthur, #153 Zane Mercantile) 19 moves
+7- Car (PRR 131054) type (Stock) at (Port Arthur, #46 Farmers Stock) 22 moves
+7- Car (BCK 2663) type (Boxcar) at (Port Arthur, #163 Siding) 25 moves
+7-  
+7- Cars at location (Danville):
+7- Car (B&O 605099) type (HopGrain) at (Danville, yard) 14 moves
+7- Car (WRNX 15221) type (Tank Oil) at (Danville, #147 Drywell Ink) 15 moves
+7- Car (NYC 47523) type (Boxcar) at (Danville, #133 Herald Star) 16 moves
+7-  
+7- Cars at location (Hillsboro):
+7- Car (CNW 175226) type (HopGrain) at (Hillsboro, yard) 15 moves
+7- Car (SSW 77184) type (HopCmnt) at (Hillsboro, yard) 15 moves
+7- Car (SP 120199) type (Boxcar) at (Hillsboro, Temple Stuart) 15 moves
+7- Car (KOTX 8279) type (Tank Kero) at (Hillsboro, yard) 15 moves
+7- Car (CNW 175253) type (HopGrain) at (Hillsboro, yard) 16 moves
+7- Car (MILW 62192) type (FlatBHWd) at (Hillsboro, yard) 16 moves
+7- Car (PRR 257056) type (HopChem) at (Hillsboro, yard) 18 moves
+7- Car (W&LG 1483) type (FlatWood) at (Hillsboro, yard) 19 moves
+7- Car (C&IM 16501) type (Boxcar) at (Hillsboro, Railroad Express) 23 moves
+7- Car (SLSF 61732) type (Gon-scrap) at (Hillsboro, yard) 24 moves
+7- Car (RUT 508) type (HopCmnt) at (Hillsboro, yard) 24 moves
+7- Car (MEC 6261) type (Boxcar) at (Hillsboro, Temple Stuart) 24 moves
+7- Car (UOCX 8019) type (Tank Oil) at (Hillsboro, yard) 25 moves
+7- Car (LN 97198) type (Boxcar) at (Hillsboro, Carharts) 27 moves
+7- Car (C&EI 5315) type (Boxcar) at (Hillsboro, Railroad Express) 28 moves
+7-  
+7- Cars at location (Farmington):
+7- Car (BAR 2084) type (Boxcar) at (Farmington, WH #89 Schramm Mfg) 17 moves
+7-  
+7- Cars available from staging (Lakeview):
+7-  
+1- Train (BLX) requires caboose, road () departing (Bakersfield) destination (Lakeview)
+7- Car (NH 681) is a caboose, road (NH) at location (Bakersfield, Caboose Track)
+7- Car (BM 401) is a caboose, road (BM) at location (Bakersfield, Caboose Track)
+7- Car (SP 1341) is a caboose, road (SP) at location (Bakersfield, Caboose Track)
+7- Car (SP 1341) road (SP) matches loco (SP 5294)
+5- Find destinations for (SP 1341) type (Caboose) load (E<mpty>) at (Bakersfield, Caboose 
+5- Track) 
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- Car (SP 1341) can go to staging (Lakeview, #96 Yard Track) 0/15 moves used
+3- Car (SP 1341) assigned to train, destination (Lakeview, #96 Yard Track)
+3-  
+5- Train does not require car with FRED
+7-  
+7- Remove cars not needed by this train:
+7- Exclude car (NH 681) type (Caboose) at location (Bakersfield, Caboose Track)
+7- Exclude car (BM 401) type (Caboose) at location (Bakersfield, Caboose Track)
+3-  
+3- Requested cars (23) for train (BLX) the number available (64) building train!
+3-  
+1- Route location (Bakersfield) id (12r1) requests 14 pick ups, 14/15 moves are available
+5-  
+5- Find destinations for (BM 70215) type (Boxcar) load (E<mpty>) at (Bakersfield, #67 
+5- Seeley's Milling Co) 
+7- Route (Blsfld-Lakeview) id (12r3) no set outs at location (Port Arthur)
+7- Route (Blsfld-Lakeview) id (12r4) no set outs at location (Danville)
+7- Route (Blsfld-Lakeview) id (12r5) no set outs at location (Hillsboro)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- Car (BM 70215) can go to staging (Lakeview, #96 Yard Track) 1/15 moves used
+3- Car (BM 70215) assigned to train, destination (Lakeview, #96 Yard Track)
+3-  
+5- Find destinations for (B&O 605103) type (HopGrain) load (E<mpty>) at (Bakersfield, #68 
+5- Bkrsfld Grain) 
+7- Route (Blsfld-Lakeview) id (12r3) no set outs at location (Port Arthur)
+7- Route (Blsfld-Lakeview) id (12r4) no set outs at location (Danville)
+7- Route (Blsfld-Lakeview) id (12r5) no set outs at location (Hillsboro)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- Car (B&O 605103) can go to staging (Lakeview, #96 Yard Track) 2/15 moves used
+3- Car (B&O 605103) assigned to train, destination (Lakeview, #96 Yard Track)
+3-  
+5- Find destinations for (SSW 77167-2) type (HopCmnt) load (E<mpty>) at (Bakersfield, SP 
+5- SSW Interchange) 
+7- Route (Blsfld-Lakeview) id (12r3) no set outs at location (Port Arthur)
+7- Route (Blsfld-Lakeview) id (12r4) no set outs at location (Danville)
+7- Route (Blsfld-Lakeview) id (12r5) no set outs at location (Hillsboro)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- Car (SSW 77167-2) can go to staging (Lakeview, #96 Yard Track) 3/15 moves used
+3- Car (SSW 77167-2) assigned to train, destination (Lakeview, #96 Yard Track)
+3-  
+5- Find destinations for (MKT 46132) type (Boxcar) load (L<oad>) at (Bakersfield, yard)
+7- Route (Blsfld-Lakeview) id (12r3) no set outs at location (Port Arthur)
+7- Route (Blsfld-Lakeview) id (12r4) no set outs at location (Danville)
+7- Route (Blsfld-Lakeview) id (12r5) no set outs at location (Hillsboro)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- Car (MKT 46132) can go to staging (Lakeview, #96 Yard Track) 4/15 moves used
+3- Car (MKT 46132) assigned to train, destination (Lakeview, #96 Yard Track)
+3-  
+5- Find destinations for (SP 163025) type (Boxcar) load (E<mpty>) at (Bakersfield, SP SSW 
+5- Interchange) 
+7- Route (Blsfld-Lakeview) id (12r3) no set outs at location (Port Arthur)
+7- Route (Blsfld-Lakeview) id (12r4) no set outs at location (Danville)
+7- Route (Blsfld-Lakeview) id (12r5) no set outs at location (Hillsboro)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- Car (SP 163025) can go to staging (Lakeview, #96 Yard Track) 5/15 moves used
+3- Car (SP 163025) assigned to train, destination (Lakeview, #96 Yard Track)
+3-  
+5- Find destinations for (NH 41516) type (Boxcar) load (E<mpty>) at (Bakersfield, #67 
+5- Seeley's Milling Co) 
+7- Route (Blsfld-Lakeview) id (12r3) no set outs at location (Port Arthur)
+7- Route (Blsfld-Lakeview) id (12r4) no set outs at location (Danville)
+7- Route (Blsfld-Lakeview) id (12r5) no set outs at location (Hillsboro)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- Car (NH 41516) can go to staging (Lakeview, #96 Yard Track) 6/15 moves used
+3- Car (NH 41516) assigned to train, destination (Lakeview, #96 Yard Track)
+3-  
+5- Find destinations for (MEC 6198) type (Boxcar) load (L<oad>) at (Bakersfield, #68 
+5- Heritage Furn) 
+7- Route (Blsfld-Lakeview) id (12r3) no set outs at location (Port Arthur)
+7- Route (Blsfld-Lakeview) id (12r4) no set outs at location (Danville)
+7- Route (Blsfld-Lakeview) id (12r5) no set outs at location (Hillsboro)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- Car (MEC 6198) can go to staging (Lakeview, #96 Yard Track) 7/15 moves used
+3- Car (MEC 6198) assigned to train, destination (Lakeview, #96 Yard Track)
+3-  
+5- Find destinations for (SOO 137764) type (Boxcar) load (L<oad>) at (Bakersfield, yard)
+7- Route (Blsfld-Lakeview) id (12r3) no set outs at location (Port Arthur)
+7- Route (Blsfld-Lakeview) id (12r4) no set outs at location (Danville)
+7- Route (Blsfld-Lakeview) id (12r5) no set outs at location (Hillsboro)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- Car (SOO 137764) can go to staging (Lakeview, #96 Yard Track) 8/15 moves used
+3- Car (SOO 137764) assigned to train, destination (Lakeview, #96 Yard Track)
+3-  
+5- Find destinations for (SP 490118) type (HopGrain) load (E<mpty>) at (Bakersfield, #68 
+5- Bkrsfld Grain) 
+7- Route (Blsfld-Lakeview) id (12r3) no set outs at location (Port Arthur)
+7- Route (Blsfld-Lakeview) id (12r4) no set outs at location (Danville)
+7- Route (Blsfld-Lakeview) id (12r5) no set outs at location (Hillsboro)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- Car (SP 490118) can go to staging (Lakeview, #96 Yard Track) 9/15 moves used
+3- Car (SP 490118) assigned to train, destination (Lakeview, #96 Yard Track)
+3-  
+5- Find destinations for (PFE 63507) type (ReeferIce) load (E<mpty>) at (Bakersfield, yard)
+7- Route (Blsfld-Lakeview) id (12r3) no set outs at location (Port Arthur)
+7- Route (Blsfld-Lakeview) id (12r4) no set outs at location (Danville)
+7- Route (Blsfld-Lakeview) id (12r5) no set outs at location (Hillsboro)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- Car (PFE 63507) can go to staging (Lakeview, #96 Yard Track) 10/15 moves used
+3- Car (PFE 63507) assigned to train, destination (Lakeview, #96 Yard Track)
+3-  
+5- Find destinations for (GTW 315079) type (HopGrain) load (E<mpty>) at (Bakersfield, yard)
+7- Route (Blsfld-Lakeview) id (12r3) no set outs at location (Port Arthur)
+7- Route (Blsfld-Lakeview) id (12r4) no set outs at location (Danville)
+7- Route (Blsfld-Lakeview) id (12r5) no set outs at location (Hillsboro)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- Car (GTW 315079) can go to staging (Lakeview, #96 Yard Track) 11/15 moves used
+3- Car (GTW 315079) assigned to train, destination (Lakeview, #96 Yard Track)
+3-  
+5- Find destinations for (C&IM 16648) type (Boxcar) load (L<oad>) at (Bakersfield, yard)
+7- Route (Blsfld-Lakeview) id (12r3) no set outs at location (Port Arthur)
+7- Route (Blsfld-Lakeview) id (12r4) no set outs at location (Danville)
+7- Route (Blsfld-Lakeview) id (12r5) no set outs at location (Hillsboro)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- Car (C&IM 16648) can go to staging (Lakeview, #96 Yard Track) 12/15 moves used
+3- Car (C&IM 16648) assigned to train, destination (Lakeview, #96 Yard Track)
+3-  
+5- Find destinations for (GATX 15418) type (Tank Veg) load (E<mpty>) at (Bakersfield, yard)
+7- Route (Blsfld-Lakeview) id (12r3) no set outs at location (Port Arthur)
+7- Route (Blsfld-Lakeview) id (12r4) no set outs at location (Danville)
+7- Route (Blsfld-Lakeview) id (12r5) no set outs at location (Hillsboro)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- Car (GATX 15418) can go to staging (Lakeview, #96 Yard Track) 13/15 moves used
+3- Car (GATX 15418) assigned to train, destination (Lakeview, #96 Yard Track)
+3-  
+5- Find destinations for (ATSF 10407) type (Boxcar) load (L<oad>) at (Bakersfield, yard)
+7- Route (Blsfld-Lakeview) id (12r3) no set outs at location (Port Arthur)
+7- Route (Blsfld-Lakeview) id (12r4) no set outs at location (Danville)
+7- Route (Blsfld-Lakeview) id (12r5) no set outs at location (Hillsboro)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- Car (ATSF 10407) can go to staging (Lakeview, #96 Yard Track) 14/15 moves used
+3- Car (ATSF 10407) assigned to train, destination (Lakeview, #96 Yard Track)
+3-  
+1- Success 14/14 cars at location (Bakersfield) assigned to train (BLX)
+7- The following cars were ignored, requested moves (15) for location (Bakersfield) 
+7- completed 
+7- Car (NKP 87194) type (Boxcar) load (E<mpty>) at (Bakersfield, yard)
+7- Car (LN 88044) type (Stock) load (L<oad>) at (Bakersfield, yard)
+7- Car (SP 62897) type (Tank Oil) load (E<mpty>) at (Bakersfield, #80,81 Bkrsfld Oil)
+7- Car (VN 12) type (Boxcar) load (E<mpty>) at (Bakersfield, yard)
+7- Car (PFE 5708) type (ReeferIce) load (E<mpty>) at (Bakersfield, yard)
+7- Car (PFE 64716) type (ReeferIce) load (E<mpty>) at (Bakersfield, yard)
+7- Car (D&RGW 1601) type (ReeferIce) load (E<mpty>) at (Bakersfield, yard)
+7- Car (FW&D 8518) type (Boxcar) load (L<oad>) at (Bakersfield, yard)
+7- Car (C&O 306705) type (Coilcar) load (E<mpty>) at (Bakersfield, yard)
+7- Car (NKP 66002) type (Gondola) load (L<oad>) at (Bakersfield, yard)
+7- Car (C&EI 462) type (Boxcar) load (L<oad>) at (Bakersfield, yard)
+7- Car (CRR 60133-2) type (HopCmnt) load (E<mpty>) at (Bakersfield, yard)
+7- Car (SSW 35227) type (Boxcar) load (L<oad>) at (Bakersfield, SP SSW Interchange)
+7- Car (SOO 45938) type (Boxcar) load (E<mpty>) at (Bakersfield, yard)
+7- Car (WP 6543) type (Gondola) load (L<oad>) at (Bakersfield, yard)
+7- Car (SSW 20048) type (Boxcar) load (E<mpty>) at (Bakersfield, SP SSW Interchange)
+7- Car (PRR 135357) type (Stock) load (L<oad>) at (Bakersfield, yard)
+7- Car (SP 163188) type (Boxcar) load (L<oad>) at (Bakersfield, SP SSW Interchange)
+7- Car (SAL 25255) type (Boxcar) load (L<oad>) at (Bakersfield, yard)
+7-  
+1- Route location (Port Arthur) id (12r3) requests 5 pick ups, 5/5 moves are available
+5-  
+5- Find destinations for (CNJ 23506) type (Boxcar) load (E<mpty>) at (Port Arthur, #159 
+5- Baron Gould Co) 
+7- Route (Blsfld-Lakeview) id (12r4) no set outs at location (Danville)
+7- Route (Blsfld-Lakeview) id (12r5) no set outs at location (Hillsboro)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- No moves left for route (Blsfld-Lakeview) id (12r9) destination (Lakeview)
+5- Did not assign a destination for car (CNJ 23506)
+5-  
+5- Find destinations for (SP 163302) type (Boxcar) load (E<mpty>) at (Port Arthur, #159 
+5- Baron Gould Co) 
+7- Route (Blsfld-Lakeview) id (12r4) no set outs at location (Danville)
+7- Route (Blsfld-Lakeview) id (12r5) no set outs at location (Hillsboro)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- No moves left for route (Blsfld-Lakeview) id (12r9) destination (Lakeview)
+5- Did not assign a destination for car (SP 163302)
+5-  
+5- Find destinations for (GRCX 5020) type (Tank Oil) load (E<mpty>) at (Port Arthur, #163 
+5- Siding) 
+7- Route (Blsfld-Lakeview) id (12r4) no set outs at location (Danville)
+7- Route (Blsfld-Lakeview) id (12r5) no set outs at location (Hillsboro)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- No moves left for route (Blsfld-Lakeview) id (12r9) destination (Lakeview)
+5- Did not assign a destination for car (GRCX 5020)
+5-  
+5- Find destinations for (SR 40204) type (Boxcar) load (L<oad>) at (Port Arthur, #47 
+5- Farmer's Yard) 
+7- Route (Blsfld-Lakeview) id (12r4) no set outs at location (Danville)
+7- Route (Blsfld-Lakeview) id (12r5) no set outs at location (Hillsboro)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- No moves left for route (Blsfld-Lakeview) id (12r9) destination (Lakeview)
+5- Did not assign a destination for car (SR 40204)
+5-  
+5- Find destinations for (G&F 442) type (Boxcar) load (L<oad>) at (Port Arthur, #153 Zane 
+5- Mercantile) 
+7- Route (Blsfld-Lakeview) id (12r4) no set outs at location (Danville)
+7- Route (Blsfld-Lakeview) id (12r5) no set outs at location (Hillsboro)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- No moves left for route (Blsfld-Lakeview) id (12r9) destination (Lakeview)
+5- Did not assign a destination for car (G&F 442)
+5-  
+5- Find destinations for (N&W 42120) type (Boxcar) load (L<oad>) at (Port Arthur, #163 
+5- Siding) 
+7- Route (Blsfld-Lakeview) id (12r4) no set outs at location (Danville)
+7- Route (Blsfld-Lakeview) id (12r5) no set outs at location (Hillsboro)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- No moves left for route (Blsfld-Lakeview) id (12r9) destination (Lakeview)
+5- Did not assign a destination for car (N&W 42120)
+5-  
+5- Find destinations for (SP 163349) type (Boxcar) load (L<oad>) at (Port Arthur, #45 Port 
+5- Machine) 
+7- Route (Blsfld-Lakeview) id (12r4) no set outs at location (Danville)
+7- Route (Blsfld-Lakeview) id (12r5) no set outs at location (Hillsboro)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- No moves left for route (Blsfld-Lakeview) id (12r9) destination (Lakeview)
+5- Did not assign a destination for car (SP 163349)
+5-  
+5- Find destinations for (UP 499087) type (Boxcar) load (E<mpty>) at (Port Arthur, #427 
+5- Majestic HW & Feed) 
+7- Route (Blsfld-Lakeview) id (12r4) no set outs at location (Danville)
+7- Route (Blsfld-Lakeview) id (12r5) no set outs at location (Hillsboro)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- No moves left for route (Blsfld-Lakeview) id (12r9) destination (Lakeview)
+5- Did not assign a destination for car (UP 499087)
+5-  
+5- Find destinations for (ATSF 10439) type (Boxcar) load (L<oad>) at (Port Arthur, #163 
+5- Siding) 
+7- Route (Blsfld-Lakeview) id (12r4) no set outs at location (Danville)
+7- Route (Blsfld-Lakeview) id (12r5) no set outs at location (Hillsboro)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- No moves left for route (Blsfld-Lakeview) id (12r9) destination (Lakeview)
+5- Did not assign a destination for car (ATSF 10439)
+5-  
+5- Find destinations for (CN 662703) type (Flatcar) load (L<oad>) at (Port Arthur, #153 
+5- Zane Mercantile) 
+7- Route (Blsfld-Lakeview) id (12r4) no set outs at location (Danville)
+7- Route (Blsfld-Lakeview) id (12r5) no set outs at location (Hillsboro)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- No moves left for route (Blsfld-Lakeview) id (12r9) destination (Lakeview)
+5- Did not assign a destination for car (CN 662703)
+5-  
+5- Find destinations for (PRR 131054) type (Stock) load (L<oad>) at (Port Arthur, #46 
+5- Farmers Stock) 
+7- Route (Blsfld-Lakeview) id (12r4) no set outs at location (Danville)
+7- Route (Blsfld-Lakeview) id (12r5) no set outs at location (Hillsboro)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- No moves left for route (Blsfld-Lakeview) id (12r9) destination (Lakeview)
+5- Did not assign a destination for car (PRR 131054)
+5-  
+5- Find destinations for (BCK 2663) type (Boxcar) load (E<mpty>) at (Port Arthur, #163 
+5- Siding) 
+7- Route (Blsfld-Lakeview) id (12r4) no set outs at location (Danville)
+7- Route (Blsfld-Lakeview) id (12r5) no set outs at location (Hillsboro)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- No moves left for route (Blsfld-Lakeview) id (12r9) destination (Lakeview)
+5- Did not assign a destination for car (BCK 2663)
+5-  
+1- Partial 0/5 cars at location (Port Arthur) assigned to train (BLX)
+1- Route location (Danville) id (12r4) requests 3 pick ups, 3/3 moves are available
+5-  
+5- Find destinations for (B&O 605099) type (HopGrain) load (E<mpty>) at (Danville, yard)
+7- Route (Blsfld-Lakeview) id (12r5) no set outs at location (Hillsboro)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- No moves left for route (Blsfld-Lakeview) id (12r9) destination (Lakeview)
+5- Did not assign a destination for car (B&O 605099)
+5-  
+5- Find destinations for (WRNX 15221) type (Tank Oil) load (E<mpty>) at (Danville, #147 
+5- Drywell Ink) 
+7- Route (Blsfld-Lakeview) id (12r5) no set outs at location (Hillsboro)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- No moves left for route (Blsfld-Lakeview) id (12r9) destination (Lakeview)
+5- Did not assign a destination for car (WRNX 15221)
+5-  
+5- Find destinations for (NYC 47523) type (Boxcar) load (L<oad>) at (Danville, #133 Herald 
+5- Star) 
+7- Route (Blsfld-Lakeview) id (12r5) no set outs at location (Hillsboro)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- No moves left for route (Blsfld-Lakeview) id (12r9) destination (Lakeview)
+5- Did not assign a destination for car (NYC 47523)
+5-  
+1- Partial 0/3 cars at location (Danville) assigned to train (BLX)
+1- Route location (Hillsboro) id (12r5) requests 3 pick ups, 3/3 moves are available
+5-  
+5- Find spur for car (CNW 175226) type (HopGrain) custom load (L<wheat>) at (Hillsboro, 
+5- yard) 
+7- Try destination (Bakersfield, #68 Bkrsfld Grain) for car (CNW 175226) with load 
+7- (L<wheat>) 
+7- Train (BB) can transport car (CNW 175226) from yard (Hillsboro, yard) to (Bakersfield, 
+7- #68 Bkrsfld Grain) 
+7- Route for car (CNW 175226): (Hillsboro, yard)->(Bakersfield, #68 Bkrsfld Grain)
+7- Train (BLX) can't transport car (CNW 175226) directly to (Bakersfield, #68 Bkrsfld 
+7- Grain) 
+7- Not able to set destination for car (CNW 175226) due to Train (BB)
+7- Could not find a reachable spur for car (CNW 175226) custom load (L<wheat>)
+5- Try to send car (CNW 175226) custom load (L<wheat>) to staging
+7- Staging (Susanville, #84 Yard Track) can accept car's load (L<wheat>)
+7- Route for car (CNW 175226): (Hillsboro, yard)->(Bakersfield, yard)->(Susanville, )
+7- Train (BLX) can't transport car (CNW 175226) directly to (Bakersfield, yard)
+7- Route for car (CNW 175226): (Hillsboro, yard)->(Danville, yard)->(Susanville, )
+7- Train (BLX) can't transport car (CNW 175226) directly to (Danville, yard)
+7- Staging (Lakeview, #96 Yard Track) can accept car's load (L<wheat>)
+7- Train (SL) can transport car (CNW 175226) from yard (Hillsboro, yard) to (Lakeview, )
+7- Route for car (CNW 175226): (Hillsboro, yard)->(Lakeview, )
+7- Train (BLX) can't transport car (CNW 175226) directly to (Lakeview, )
+7- Train (BLX) no moves left for route (Blsfld-Lakeview) id (12r9) destination (Lakeview)
+7- Couldn't find staging that would accept car (CNW 175226) and load (L<wheat>)
+5- Did not assign a destination for car (CNW 175226)
+5-  
+5- Find destinations for (SSW 77184) type (HopCmnt) load (E<mpty>) at (Hillsboro, yard)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- No moves left for route (Blsfld-Lakeview) id (12r9) destination (Lakeview)
+5- Did not assign a destination for car (SSW 77184)
+5-  
+5- Find destinations for (SP 120199) type (Boxcar) load (L<oad>) at (Hillsboro, Temple 
+5- Stuart) 
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- No moves left for route (Blsfld-Lakeview) id (12r9) destination (Lakeview)
+5- Did not assign a destination for car (SP 120199)
+5-  
+5- Find destinations for (KOTX 8279) type (Tank Kero) load (L<oad>) at (Hillsboro, yard)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- No moves left for route (Blsfld-Lakeview) id (12r9) destination (Lakeview)
+5- Did not assign a destination for car (KOTX 8279)
+5-  
+5- Find destinations for (CNW 175253) type (HopGrain) load (E<mpty>) at (Hillsboro, yard)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- No moves left for route (Blsfld-Lakeview) id (12r9) destination (Lakeview)
+5- Did not assign a destination for car (CNW 175253)
+5-  
+5- Find destinations for (MILW 62192) type (FlatBHWd) load (E<mpty>) at (Hillsboro, yard)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- No moves left for route (Blsfld-Lakeview) id (12r9) destination (Lakeview)
+5- Did not assign a destination for car (MILW 62192)
+5-  
+5- Find destinations for (PRR 257056) type (HopChem) load (E<mpty>) at (Hillsboro, yard)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- No moves left for route (Blsfld-Lakeview) id (12r9) destination (Lakeview)
+5- Did not assign a destination for car (PRR 257056)
+5-  
+5- Find destinations for (W&LG 1483) type (FlatWood) load (E<mpty>) at (Hillsboro, yard)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- No moves left for route (Blsfld-Lakeview) id (12r9) destination (Lakeview)
+5- Did not assign a destination for car (W&LG 1483)
+5-  
+5- Find destinations for (C&IM 16501) type (Boxcar) load (E<mpty>) at (Hillsboro, Railroad 
+5- Express) 
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- No moves left for route (Blsfld-Lakeview) id (12r9) destination (Lakeview)
+5- Did not assign a destination for car (C&IM 16501)
+5-  
+5- Find destinations for (SLSF 61732) type (Gon-scrap) load (L<oad>) at (Hillsboro, yard)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- No moves left for route (Blsfld-Lakeview) id (12r9) destination (Lakeview)
+5- Did not assign a destination for car (SLSF 61732)
+5-  
+5- Find destinations for (RUT 508) type (HopCmnt) load (E<mpty>) at (Hillsboro, yard)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- No moves left for route (Blsfld-Lakeview) id (12r9) destination (Lakeview)
+5- Did not assign a destination for car (RUT 508)
+5-  
+5- Find destinations for (MEC 6261) type (Boxcar) load (E<mpty>) at (Hillsboro, Temple 
+5- Stuart) 
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- No moves left for route (Blsfld-Lakeview) id (12r9) destination (Lakeview)
+5- Did not assign a destination for car (MEC 6261)
+5-  
+5- Find destinations for (UOCX 8019) type (Tank Oil) load (L<oad>) at (Hillsboro, yard)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- No moves left for route (Blsfld-Lakeview) id (12r9) destination (Lakeview)
+5- Did not assign a destination for car (UOCX 8019)
+5-  
+5- Find destinations for (LN 97198) type (Boxcar) load (E<mpty>) at (Hillsboro, Carharts)
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- No moves left for route (Blsfld-Lakeview) id (12r9) destination (Lakeview)
+5- Did not assign a destination for car (LN 97198)
+5-  
+5- Find destinations for (C&EI 5315) type (Boxcar) load (L<oad>) at (Hillsboro, Railroad 
+5- Express) 
+7- Route (Blsfld-Lakeview) id (12r8) no set outs at location (Farmington)
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- No moves left for route (Blsfld-Lakeview) id (12r9) destination (Lakeview)
+5- Did not assign a destination for car (C&EI 5315)
+5-  
+1- Partial 0/3 cars at location (Hillsboro) assigned to train (BLX)
+1- Route location (Farmington) id (12r8) requests 5 pick ups, 5/5 moves are available
+5-  
+5- Find destinations for (BAR 2084) type (Boxcar) load (E<mpty>) at (Farmington, WH #89 
+5- Schramm Mfg) 
+7- Searching location (Lakeview) route id (12r9) for possible destination
+5- No moves left for route (Blsfld-Lakeview) id (12r9) destination (Lakeview)
+5- Did not assign a destination for car (BAR 2084)
+5-  
+1- Partial 0/5 cars at location (Farmington) assigned to train (BLX)
+1- No pick ups from staging (Lakeview)
+1- Partial 15/23 cars
+5- Build for train (BLX) took 338 mSec

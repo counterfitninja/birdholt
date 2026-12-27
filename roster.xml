@@ -1,0 +1,519 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="/xml/XSLT/roster2array.xsl" type="text/xsl"?>
+<roster-config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://jmri.org/xml/schema/roster.xsd">
+  <!--Written by JMRI version 5.16+R909e15189e on Sun Dec 20 12:55:42 GMT 2026-->
+  <roster>
+    <locomotive id="2-8-0" fileName="2_8_0.xml" roadNumber="2859" roadName="2859" mfg="Hornby" owner="Keith" model="2-8-0" dccAddress="59" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
+      <dateUpdated>2024-11-13T15:10:13.426+00:00</dateUpdated>
+      <decoder model="8x00nn - 6 outputs" family="Locomotive Decoders" comment="" maxFnNum="28" />
+      <locoaddress>
+        <dcclocoaddress number="59" longaddress="no" />
+        <number>59</number>
+        <protocol>dcc_short</protocol>
+      </locoaddress>
+      <functionlabels />
+      <soundlabels />
+      <attributepairs>
+        <keyvaluepair>
+          <key>LastOperated</key>
+          <value>2023-10-13T13:58:33.886+00:00</value>
+        </keyvaluepair>
+        <keyvaluepair>
+          <key>OperatingDuration</key>
+          <value>304</value>
+        </keyvaluepair>
+      </attributepairs>
+    </locomotive>
+    <locomotive id="Abergavenny Castle" fileName="Abergavenny_Castle.xml" roadNumber="5013" roadName="Abergavenny Castle" mfg="Hornby" owner="Keith" model="Castle" dccAddress="13" comment="" developerID="-1" manufacturerID="48" productID="165" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
+      <dateUpdated>2023-10-09T18:31:14.390+00:00</dateUpdated>
+      <decoder model="Hornby TTS Castle Class 4-6-0" family="Hornby TTS Sound Decoder" comment="" maxFnNum="28" />
+      <locoaddress>
+        <dcclocoaddress number="13" longaddress="no" />
+        <number>13</number>
+        <protocol>dcc_short</protocol>
+      </locoaddress>
+      <functionlabels>
+        <functionlabel num="0" lockable="true" visible="true" functionImage="" functionImageSelected="">Headligt</functionlabel>
+        <functionlabel num="1" lockable="true" visible="true" functionImage="" functionImageSelected="">Background Steam/Steam Exhaust</functionlabel>
+        <functionlabel num="2" lockable="false" visible="true" functionImage="" functionImageSelected="">Whistle Long Passing</functionlabel>
+        <functionlabel num="3" lockable="false" visible="true" functionImage="" functionImageSelected="">Whistle Short</functionlabel>
+        <functionlabel num="4" lockable="false" visible="true" functionImage="" functionImageSelected="">Whistle Short 2</functionlabel>
+        <functionlabel num="5" lockable="false" visible="true" functionImage="" functionImageSelected="">Whistle Two Bursts</functionlabel>
+        <functionlabel num="6" lockable="false" visible="true" functionImage="" functionImageSelected="">Wheel Slip</functionlabel>
+        <functionlabel num="7" lockable="false" visible="true" functionImage="" functionImageSelected="">Coal Shoveling</functionlabel>
+        <functionlabel num="8" lockable="false" visible="true" functionImage="" functionImageSelected="">Blow Down</functionlabel>
+        <functionlabel num="9" lockable="false" visible="true" functionImage="" functionImageSelected="">Sfety Valve</functionlabel>
+        <functionlabel num="10" lockable="false" visible="true" functionImage="" functionImageSelected="">Injector</functionlabel>
+        <functionlabel num="11" lockable="false" visible="true" functionImage="" functionImageSelected="">Cylinder Cock</functionlabel>
+        <functionlabel num="12" lockable="false" visible="true" functionImage="" functionImageSelected="">Brake</functionlabel>
+        <functionlabel num="13" lockable="false" visible="true" functionImage="" functionImageSelected="">Blower</functionlabel>
+        <functionlabel num="14" lockable="false" visible="true" functionImage="" functionImageSelected="">Gaurds Whistle</functionlabel>
+        <functionlabel num="15" lockable="false" visible="true" functionImage="" functionImageSelected="">Coupler Check</functionlabel>
+        <functionlabel num="16" lockable="false" visible="true" functionImage="" functionImageSelected="">firemans Breakfast</functionlabel>
+        <functionlabel num="17" lockable="false" visible="true" functionImage="" functionImageSelected="">Toggle between Chuffing&amp;Coasting</functionlabel>
+        <functionlabel num="18" lockable="true" visible="true" functionImage="" functionImageSelected="">Lighting</functionlabel>
+      </functionlabels>
+      <soundlabels />
+      <attributepairs>
+        <keyvaluepair>
+          <key>LastOperated</key>
+          <value>2023-01-04T15:13:23.916+0000</value>
+        </keyvaluepair>
+        <keyvaluepair>
+          <key>OperatingDuration</key>
+          <value>401</value>
+        </keyvaluepair>
+        <keyvaluepair>
+          <key>RosterGroup:No Groups</key>
+          <value>yes</value>
+        </keyvaluepair>
+      </attributepairs>
+    </locomotive>
+    <locomotive id="Albert Hall" fileName="Albert_Hall.xml" roadNumber="4983" roadName="Albert Hall" mfg="Hornby" owner="Keith" model="Hall" dccAddress="83" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
+      <dateUpdated>2023-10-09T18:29:52.899+00:00</dateUpdated>
+      <decoder model="8x00nn - 4 outputs" family="Locomotive Decoders" comment="" maxFnNum="28" />
+      <locoaddress>
+        <dcclocoaddress number="83" longaddress="no" />
+        <number>83</number>
+        <protocol>dcc_short</protocol>
+      </locoaddress>
+      <functionlabels />
+      <soundlabels />
+    </locomotive>
+    <locomotive id="APT" fileName="APT.xml" roadNumber="370" roadName="" mfg="Hornby" owner="Keith" model="APT" dccAddress="370" comment="" developerID="-1" manufacturerID="134" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
+      <dateUpdated>2023-01-04T14:35:11.005+00:00</dateUpdated>
+      <decoder model="8x00nn - 6 outputs" family="Locomotive Decoders" comment="" maxFnNum="28" />
+      <locoaddress>
+        <dcclocoaddress number="370" longaddress="yes" />
+        <number>370</number>
+        <protocol>dcc_long</protocol>
+      </locoaddress>
+      <functionlabels />
+      <soundlabels />
+    </locomotive>
+    <locomotive id="City of Bath" fileName="City_of_Bath.xml" roadNumber="3433" roadName="City of Bath" mfg="Bachmann" owner="Keith" model="City" dccAddress="3433" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
+      <dateUpdated>2024-01-13T14:48:30.442+00:00</dateUpdated>
+      <decoder model="MS440 version 4+" family="MS Sound (version 4+)" comment="" maxFnNum="28" />
+      <locoaddress>
+        <dcclocoaddress number="3433" longaddress="yes" />
+        <number>3433</number>
+        <protocol>dcc_long</protocol>
+      </locoaddress>
+      <functionlabels>
+        <functionlabel num="1" lockable="true" visible="true" functionImage="" functionImageSelected="">On/Off</functionlabel>
+        <functionlabel num="2" lockable="true" visible="true" functionImage="" functionImageSelected="">Active Brake</functionlabel>
+        <functionlabel num="3" lockable="false" visible="true" functionImage="" functionImageSelected="">Whistle 1</functionlabel>
+        <functionlabel num="4" lockable="false" visible="true" functionImage="" functionImageSelected="">Whistle 2</functionlabel>
+        <functionlabel num="5" lockable="false" visible="true" functionImage="" functionImageSelected="">Blower</functionlabel>
+        <functionlabel num="6" lockable="false" visible="true" functionImage="" functionImageSelected="">Light</functionlabel>
+        <functionlabel num="7" lockable="false" visible="true" functionImage="" functionImageSelected="">Light</functionlabel>
+        <functionlabel num="8" lockable="false" visible="true" functionImage="" functionImageSelected="">light</functionlabel>
+        <functionlabel num="9" lockable="false" visible="true" functionImage="" functionImageSelected="">Guards Whistle</functionlabel>
+        <functionlabel num="10" lockable="false" visible="true" functionImage="" functionImageSelected="">Injector</functionlabel>
+        <functionlabel num="11" lockable="false" visible="true" functionImage="" functionImageSelected="">Buffer Up</functionlabel>
+        <functionlabel num="12" lockable="false" visible="true" functionImage="" functionImageSelected="">FA2</functionlabel>
+        <functionlabel num="13" lockable="false" visible="true" functionImage="" functionImageSelected="">Announcement</functionlabel>
+        <functionlabel num="14" lockable="false" visible="true" functionImage="" functionImageSelected="">Wheel Flange</functionlabel>
+        <functionlabel num="15" lockable="false" visible="true" functionImage="" functionImageSelected="">Truck Squeaks</functionlabel>
+        <functionlabel num="16" lockable="false" visible="true" functionImage="" functionImageSelected="">Doors Closing</functionlabel>
+        <functionlabel num="17" lockable="false" visible="true" functionImage="" functionImageSelected="">Blower Clunk Sequence</functionlabel>
+        <functionlabel num="18" lockable="false" visible="true" functionImage="" functionImageSelected="">Whistle 5</functionlabel>
+        <functionlabel num="19" lockable="false" visible="true" functionImage="" functionImageSelected="">Coupling Up</functionlabel>
+        <functionlabel num="20" lockable="false" visible="true" functionImage="" functionImageSelected="">Shunting Speed / Halfspeed</functionlabel>
+        <functionlabel num="21" lockable="false" visible="true" functionImage="" functionImageSelected="">Blower2</functionlabel>
+        <functionlabel num="22" lockable="false" visible="true" functionImage="" functionImageSelected="">Blower 3</functionlabel>
+        <functionlabel num="23" lockable="false" visible="true" functionImage="" functionImageSelected="">Whistle 4</functionlabel>
+        <functionlabel num="24" lockable="false" visible="true" functionImage="" functionImageSelected="">Train Approaching Bell</functionlabel>
+        <functionlabel num="25" lockable="false" visible="true" functionImage="" functionImageSelected="">Coal Shovelling</functionlabel>
+        <functionlabel num="26" lockable="false" visible="true" functionImage="" functionImageSelected="">Whistle 3</functionlabel>
+        <functionlabel num="27" lockable="false" visible="true" functionImage="" functionImageSelected="">Volume Decreace</functionlabel>
+        <functionlabel num="28" lockable="false" visible="true" functionImage="" functionImageSelected="">Volume Increace</functionlabel>
+      </functionlabels>
+      <soundlabels />
+      <attributepairs>
+        <keyvaluepair>
+          <key>DispatcherTrainType</key>
+          <value>LOCAL_PASSENGER</value>
+        </keyvaluepair>
+        <keyvaluepair>
+          <key>LastOperated</key>
+          <value>2024-01-12T15:58:16.671+00:00</value>
+        </keyvaluepair>
+        <keyvaluepair>
+          <key>OperatingDuration</key>
+          <value>122</value>
+        </keyvaluepair>
+      </attributepairs>
+    </locomotive>
+    <locomotive id="City of Bristol" fileName="_new_loco_46237.xml" roadNumber="46237" roadName="City of Bristol" mfg="Hornby" owner="Keith" model="Duchess" dccAddress="37" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
+      <dateUpdated>2023-10-09T18:30:14.469+00:00</dateUpdated>
+      <decoder model="DCC-Fitted (Motored)" family="Digital" comment="" maxFnNum="28" />
+      <locoaddress>
+        <dcclocoaddress number="37" longaddress="no" />
+        <number>37</number>
+        <protocol>dcc_short</protocol>
+      </locoaddress>
+      <functionlabels>
+        <functionlabel num="1" lockable="true" visible="true" functionImage="" functionImageSelected="">On</functionlabel>
+        <functionlabel num="2" lockable="false" visible="true" functionImage="" functionImageSelected="">Active  Brake</functionlabel>
+        <functionlabel num="3" lockable="false" visible="true" functionImage="" functionImageSelected="">Short Whistle</functionlabel>
+        <functionlabel num="4" lockable="false" visible="true" functionImage="" functionImageSelected="">Long Whistle</functionlabel>
+        <functionlabel num="5" lockable="false" visible="true" functionImage="" functionImageSelected="">Blower</functionlabel>
+        <functionlabel num="6" lockable="false" visible="true" functionImage="" functionImageSelected="">Coal Shovelling</functionlabel>
+        <functionlabel num="7" lockable="false" visible="true" functionImage="" functionImageSelected="">Solo Driving</functionlabel>
+        <functionlabel num="8" lockable="false" visible="true" functionImage="" functionImageSelected="">Heavy</functionlabel>
+        <functionlabel num="9" lockable="false" visible="true" functionImage="" functionImageSelected="">Guards Whistle</functionlabel>
+        <functionlabel num="10" lockable="false" visible="true" functionImage="" functionImageSelected="">Injector</functionlabel>
+        <functionlabel num="11" lockable="false" visible="true" functionImage="" functionImageSelected="">Ejector</functionlabel>
+        <functionlabel num="12" lockable="false" visible="true" functionImage="" functionImageSelected="">FA2</functionlabel>
+        <functionlabel num="13" lockable="false" visible="true" functionImage="" functionImageSelected="">Announcement</functionlabel>
+        <functionlabel num="14" lockable="false" visible="true" functionImage="" functionImageSelected="">Wheel Flange</functionlabel>
+        <functionlabel num="15" lockable="false" visible="true" functionImage="" functionImageSelected="">Coach Rattle</functionlabel>
+        <functionlabel num="16" lockable="false" visible="true" functionImage="" functionImageSelected="">Cab Clanks</functionlabel>
+        <functionlabel num="17" lockable="false" visible="true" functionImage="" functionImageSelected="">Wheel Slip</functionlabel>
+        <functionlabel num="18" lockable="false" visible="true" functionImage="" functionImageSelected="">Whistle 6</functionlabel>
+        <functionlabel num="19" lockable="false" visible="true" functionImage="" functionImageSelected="">Coupling Up</functionlabel>
+        <functionlabel num="20" lockable="false" visible="true" functionImage="" functionImageSelected="">Shunting Mode - Half Speed</functionlabel>
+        <functionlabel num="21" lockable="false" visible="true" functionImage="" functionImageSelected="">Blower 2</functionlabel>
+        <functionlabel num="22" lockable="false" visible="true" functionImage="" functionImageSelected="">Couping Up/Blow Off</functionlabel>
+        <functionlabel num="23" lockable="false" visible="true" functionImage="" functionImageSelected="">Whistle 4</functionlabel>
+        <functionlabel num="24" lockable="false" visible="true" functionImage="" functionImageSelected="">Whistle 5</functionlabel>
+        <functionlabel num="25" lockable="false" visible="true" functionImage="" functionImageSelected="">Whistle 3</functionlabel>
+        <functionlabel num="26" lockable="false" visible="true" functionImage="" functionImageSelected="">Safety Valve</functionlabel>
+        <functionlabel num="27" lockable="false" visible="true" functionImage="" functionImageSelected="">Volume Decrease</functionlabel>
+        <functionlabel num="28" lockable="false" visible="true" functionImage="" functionImageSelected="">Volume Increase</functionlabel>
+      </functionlabels>
+      <soundlabels />
+      <attributepairs>
+        <keyvaluepair>
+          <key>LastOperated</key>
+          <value>2023-01-04T15:35:03.197+0000</value>
+        </keyvaluepair>
+        <keyvaluepair>
+          <key>OperatingDuration</key>
+          <value>2727</value>
+        </keyvaluepair>
+      </attributepairs>
+    </locomotive>
+    <locomotive id="County of Worcestershire" fileName="County_of_Worcestershire_new_loco_.xml" roadNumber="1029" roadName="County of Worcestershire" mfg="Hornby" owner="Keith" model="County" dccAddress="29" comment="" developerID="-1" manufacturerID="65" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
+      <dateUpdated>2023-10-09T18:31:56.728+00:00</dateUpdated>
+      <decoder model="DCC25 4 Function" family="Gaugemaster Opti DCC Loco Decoders" comment="" maxFnNum="28" />
+      <locoaddress>
+        <dcclocoaddress number="29" longaddress="no" />
+        <number>29</number>
+        <protocol>dcc_short</protocol>
+      </locoaddress>
+      <functionlabels />
+      <soundlabels />
+      <attributepairs>
+        <keyvaluepair>
+          <key>LastOperated</key>
+          <value>2023-01-04T15:28:50.012+0000</value>
+        </keyvaluepair>
+        <keyvaluepair>
+          <key>OperatingDuration</key>
+          <value>254</value>
+        </keyvaluepair>
+      </attributepairs>
+    </locomotive>
+    <locomotive id="Frankton Grange" fileName="Frankton_Grange.xml" roadNumber="6816" roadName="Frankton Grange" mfg="Hornby" owner="Keith" model="Grange" dccAddress="16" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="F20" locoDataEnabled="false">
+      <dateUpdated>2023-10-14T20:24:19.654+00:00</dateUpdated>
+      <decoder model="MX648P16 Rev. C,D version 37+" family="Zimo Unified software (version 37+)" comment="" maxFnNum="28" />
+      <locoaddress>
+        <dcclocoaddress number="16" longaddress="no" />
+        <number>16</number>
+        <protocol>dcc_short</protocol>
+      </locoaddress>
+      <functionlabels>
+        <functionlabel num="0" lockable="true" visible="true" functionImage="" functionImageSelected="">On/Off</functionlabel>
+        <functionlabel num="1" lockable="true" visible="true" functionImage="" functionImageSelected="">Sound</functionlabel>
+        <functionlabel num="2" lockable="false" visible="true" functionImage="" functionImageSelected="">Active Brake</functionlabel>
+        <functionlabel num="3" lockable="false" visible="true" functionImage="" functionImageSelected="">Whistle</functionlabel>
+        <functionlabel num="4" lockable="false" visible="true" functionImage="" functionImageSelected="">Whistle 2</functionlabel>
+        <functionlabel num="5" lockable="false" visible="true" functionImage="" functionImageSelected="">QuickSel</functionlabel>
+        <functionlabel num="6" lockable="false" visible="true" functionImage="" functionImageSelected="">Coal Shovelling</functionlabel>
+        <functionlabel num="7" lockable="false" visible="true" functionImage="" functionImageSelected="">Blower</functionlabel>
+        <functionlabel num="8" lockable="false" visible="true" functionImage="" functionImageSelected="">Safety Valve</functionlabel>
+        <functionlabel num="9" lockable="false" visible="true" functionImage="" functionImageSelected="">Guards Whistle</functionlabel>
+        <functionlabel num="10" lockable="false" visible="true" functionImage="" functionImageSelected="">Blower 3</functionlabel>
+        <functionlabel num="11" lockable="false" visible="true" functionImage="" functionImageSelected="">Buffer Up</functionlabel>
+        <functionlabel num="12" lockable="false" visible="true" functionImage="" functionImageSelected="">FA2</functionlabel>
+        <functionlabel num="13" lockable="false" visible="true" functionImage="" functionImageSelected="">Announcement</functionlabel>
+        <functionlabel num="14" lockable="false" visible="true" functionImage="" functionImageSelected="">Wheel Flange</functionlabel>
+        <functionlabel num="15" lockable="false" visible="true" functionImage="" functionImageSelected="">Coach Rattle</functionlabel>
+        <functionlabel num="16" lockable="false" visible="true" functionImage="" functionImageSelected="">Close Door</functionlabel>
+        <functionlabel num="17" lockable="false" visible="true" functionImage="" functionImageSelected="">Dump Down</functionlabel>
+        <functionlabel num="18" lockable="false" visible="true" functionImage="" functionImageSelected="">Whistle 3</functionlabel>
+        <functionlabel num="19" lockable="false" visible="true" functionImage="" functionImageSelected="">Wheel Slip</functionlabel>
+        <functionlabel num="20" lockable="false" visible="true" functionImage="" functionImageSelected="">Shunting Mode Half Speed</functionlabel>
+        <functionlabel num="21" lockable="false" visible="true" functionImage="" functionImageSelected="">Blower 2</functionlabel>
+        <functionlabel num="22" lockable="false" visible="true" functionImage="" functionImageSelected="">Water Filling</functionlabel>
+        <functionlabel num="23" lockable="false" visible="true" functionImage="" functionImageSelected="">Whistle 4</functionlabel>
+        <functionlabel num="24" lockable="false" visible="true" functionImage="" functionImageSelected="">Whistle 5</functionlabel>
+        <functionlabel num="27" lockable="false" visible="true" functionImage="" functionImageSelected="">Volume Decrease</functionlabel>
+        <functionlabel num="28" lockable="false" visible="true" functionImage="" functionImageSelected="">Volume Increase</functionlabel>
+      </functionlabels>
+      <soundlabels />
+      <attributepairs>
+        <keyvaluepair>
+          <key>LastOperated</key>
+          <value>2024-11-13T15:04:21.910+00:00</value>
+        </keyvaluepair>
+        <keyvaluepair>
+          <key>OperatingDuration</key>
+          <value>4683</value>
+        </keyvaluepair>
+      </attributepairs>
+    </locomotive>
+    <locomotive id="King George 6" fileName="King_George.xml" roadNumber="6006" roadName="Kingn George VI" mfg="Hornby" owner="Keith" model="King" dccAddress="6" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
+      <dateUpdated>2023-10-09T18:30:45.293+00:00</dateUpdated>
+      <decoder model="Hornby TTS 6000 King Class 4-6-0" family="Hornby TTS Sound Decoder" comment="" maxFnNum="28" />
+      <locoaddress>
+        <dcclocoaddress number="6" longaddress="no" />
+        <number>6</number>
+        <protocol>dcc_short</protocol>
+      </locoaddress>
+      <functionlabels>
+        <functionlabel num="0" lockable="true" visible="true" functionImage="" functionImageSelected="">Lights</functionlabel>
+        <functionlabel num="1" lockable="true" visible="true" functionImage="" functionImageSelected="">Backgrnd Steam/exhaust/coasting</functionlabel>
+        <functionlabel num="2" lockable="false" visible="true" functionImage="" functionImageSelected="">Whistle Medium</functionlabel>
+        <functionlabel num="3" lockable="false" visible="true" functionImage="" functionImageSelected="">Whistle Long</functionlabel>
+        <functionlabel num="4" lockable="false" visible="true" functionImage="" functionImageSelected="">Whistle Short</functionlabel>
+        <functionlabel num="5" lockable="false" visible="true" functionImage="" functionImageSelected="">Whistle 2 bursts</functionlabel>
+        <functionlabel num="6" lockable="false" visible="true" functionImage="" functionImageSelected="">Wheel Slip</functionlabel>
+        <functionlabel num="7" lockable="false" visible="true" functionImage="" functionImageSelected="">Coal Shovelling</functionlabel>
+        <functionlabel num="8" lockable="false" visible="true" functionImage="" functionImageSelected="">Blow Down</functionlabel>
+        <functionlabel num="9" lockable="false" visible="true" functionImage="" functionImageSelected="">Safety Valve</functionlabel>
+        <functionlabel num="10" lockable="false" visible="true" functionImage="" functionImageSelected="">Injector</functionlabel>
+        <functionlabel num="11" lockable="true" visible="true" functionImage="" functionImageSelected="">Cylinder Cock</functionlabel>
+        <functionlabel num="12" lockable="false" visible="true" functionImage="" functionImageSelected="">Brake</functionlabel>
+        <functionlabel num="13" lockable="false" visible="true" functionImage="" functionImageSelected="">Blower</functionlabel>
+        <functionlabel num="14" lockable="false" visible="true" functionImage="" functionImageSelected="">Guard's Whistle</functionlabel>
+        <functionlabel num="15" lockable="false" visible="true" functionImage="" functionImageSelected="">Coupler Clank</functionlabel>
+        <functionlabel num="16" lockable="false" visible="true" functionImage="" functionImageSelected="">Fireman's Breakfast</functionlabel>
+        <functionlabel num="17" lockable="false" visible="true" functionImage="" functionImageSelected="">Toogle Chuff / Coast</functionlabel>
+        <functionlabel num="18" lockable="false" visible="true" functionImage="" functionImageSelected="">Aux Lights</functionlabel>
+      </functionlabels>
+      <soundlabels />
+      <attributepairs>
+        <keyvaluepair>
+          <key>LastOperated</key>
+          <value>2023-01-04T15:52:27.656+0000</value>
+        </keyvaluepair>
+        <keyvaluepair>
+          <key>OperatingDuration</key>
+          <value>39</value>
+        </keyvaluepair>
+      </attributepairs>
+    </locomotive>
+    <locomotive id="Mogul" fileName="Mogul.xml" roadNumber="7301" roadName="" mfg="Dapol" owner="Keith" model="Mogul" dccAddress="1" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="F20" locoDataEnabled="false">
+      <dateUpdated>2023-10-14T20:28:30.242+00:00</dateUpdated>
+      <decoder model="MX658N18 version 39+" family="Zimo Unified software (version 39+)" comment="" maxFnNum="28" />
+      <locoaddress>
+        <dcclocoaddress number="1" longaddress="no" />
+        <number>1</number>
+        <protocol>dcc_short</protocol>
+      </locoaddress>
+      <functionlabels>
+        <functionlabel num="1" lockable="true" visible="true" functionImage="" functionImageSelected="">Sound on/Off</functionlabel>
+        <functionlabel num="2" lockable="false" visible="true" functionImage="" functionImageSelected="">Active Brake</functionlabel>
+        <functionlabel num="3" lockable="false" visible="true" functionImage="" functionImageSelected="">Whistle</functionlabel>
+        <functionlabel num="4" lockable="false" visible="true" functionImage="" functionImageSelected="">Whistle 2</functionlabel>
+        <functionlabel num="5" lockable="false" visible="true" functionImage="" functionImageSelected="">Quick-Set</functionlabel>
+        <functionlabel num="6" lockable="false" visible="true" functionImage="" functionImageSelected="">Coal Shovelling</functionlabel>
+        <functionlabel num="7" lockable="false" visible="true" functionImage="" functionImageSelected="">Blower</functionlabel>
+        <functionlabel num="8" lockable="false" visible="true" functionImage="" functionImageSelected="">Safety Valve</functionlabel>
+        <functionlabel num="9" lockable="false" visible="true" functionImage="" functionImageSelected="">Guards Whistle</functionlabel>
+        <functionlabel num="10" lockable="false" visible="true" functionImage="" functionImageSelected="">Injector</functionlabel>
+        <functionlabel num="11" lockable="false" visible="true" functionImage="" functionImageSelected="">Brake Blocks</functionlabel>
+        <functionlabel num="12" lockable="false" visible="true" functionImage="" functionImageSelected="">FA2</functionlabel>
+        <functionlabel num="13" lockable="false" visible="true" functionImage="" functionImageSelected="">Announcement</functionlabel>
+        <functionlabel num="14" lockable="false" visible="true" functionImage="" functionImageSelected="">Wheel Flange</functionlabel>
+        <functionlabel num="15" lockable="false" visible="true" functionImage="" functionImageSelected="">Coach Rattle</functionlabel>
+        <functionlabel num="16" lockable="false" visible="true" functionImage="" functionImageSelected="">Close Door</functionlabel>
+        <functionlabel num="17" lockable="false" visible="true" functionImage="" functionImageSelected="">Water Filling</functionlabel>
+        <functionlabel num="18" lockable="false" visible="true" functionImage="" functionImageSelected="">Whistle 3</functionlabel>
+        <functionlabel num="19" lockable="false" visible="true" functionImage="" functionImageSelected="">Coupling Up</functionlabel>
+        <functionlabel num="20" lockable="false" visible="true" functionImage="" functionImageSelected="">Shunting Mode/Half Speed</functionlabel>
+        <functionlabel num="21" lockable="false" visible="true" functionImage="" functionImageSelected="">Blower 2</functionlabel>
+        <functionlabel num="22" lockable="false" visible="true" functionImage="" functionImageSelected="">Steam Release</functionlabel>
+        <functionlabel num="23" lockable="false" visible="true" functionImage="" functionImageSelected="">Whistle 4</functionlabel>
+        <functionlabel num="24" lockable="false" visible="true" functionImage="" functionImageSelected="">Announement 2</functionlabel>
+        <functionlabel num="27" lockable="false" visible="true" functionImage="" functionImageSelected="">Volume decrease</functionlabel>
+        <functionlabel num="28" lockable="false" visible="true" functionImage="" functionImageSelected="">Volume Increase</functionlabel>
+      </functionlabels>
+      <soundlabels />
+      <attributepairs>
+        <keyvaluepair>
+          <key>DispatcherTrainType</key>
+          <value>LOCAL_PASSENGER</value>
+        </keyvaluepair>
+        <keyvaluepair>
+          <key>LastOperated</key>
+          <value>2023-01-04T15:19:36.216+0000</value>
+        </keyvaluepair>
+        <keyvaluepair>
+          <key>OperatingDuration</key>
+          <value>313</value>
+        </keyvaluepair>
+      </attributepairs>
+    </locomotive>
+    <locomotive id="Pannier 9643" fileName="Pannier_.xml" roadNumber="9643" roadName="9643" mfg="Hornby" owner="Keith" model="Pannier" dccAddress="43" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
+      <dateUpdated>2024-11-13T15:09:35.133+00:00</dateUpdated>
+      <decoder model="8x00nn - 4 outputs" family="Locomotive Decoders" comment="" maxFnNum="28" />
+      <locoaddress>
+        <dcclocoaddress number="43" longaddress="no" />
+        <number>43</number>
+        <protocol>dcc_short</protocol>
+      </locoaddress>
+      <functionlabels />
+      <soundlabels />
+      <attributepairs>
+        <keyvaluepair>
+          <key>DispatcherTrainType</key>
+          <value>LOCAL_PASSENGER</value>
+        </keyvaluepair>
+        <keyvaluepair>
+          <key>LastOperated</key>
+          <value>2026-11-29T15:16:11.497+00:00</value>
+        </keyvaluepair>
+        <keyvaluepair>
+          <key>OperatingDuration</key>
+          <value>1046</value>
+        </keyvaluepair>
+      </attributepairs>
+    </locomotive>
+    <locomotive id="Pannier Tank 8751" fileName="Pannier_Tank_8751.xml" roadNumber="8751" roadName="8751" mfg="Bachmann" owner="Keith" model="Pannier" dccAddress="51" comment="" developerID="-1" manufacturerID="65" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="" locoDataEnabled="false">
+      <dateUpdated>2024-11-13T15:09:59.864+00:00</dateUpdated>
+      <decoder model="DCC25 4 Function" family="Gaugemaster Opti DCC Loco Decoders" comment="" maxFnNum="28" />
+      <locoaddress>
+        <dcclocoaddress number="51" longaddress="no" />
+        <number>51</number>
+        <protocol>dcc_short</protocol>
+      </locoaddress>
+      <functionlabels />
+      <soundlabels />
+      <attributepairs>
+        <keyvaluepair>
+          <key>LastOperated</key>
+          <value>2023-01-03T17:30:10.484+0000</value>
+        </keyvaluepair>
+        <keyvaluepair>
+          <key>OperatingDuration</key>
+          <value>0</value>
+        </keyvaluepair>
+      </attributepairs>
+    </locomotive>
+    <locomotive id="Portishead" fileName="Portishead.xml" roadNumber="5" roadName="Portishead" mfg="Hornby" owner="Keith" model="Jinty" dccAddress="5" comment="" developerID="-1" manufacturerID="145" productID="249" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="F20" locoDataEnabled="false">
+      <dateUpdated>2024-11-13T15:10:46.925+00:00</dateUpdated>
+      <decoder model="MX648R Rev. C,D version 39+" family="Zimo Unified software (version 39+)" comment="" maxFnNum="28" />
+      <locoaddress>
+        <dcclocoaddress number="5" longaddress="no" />
+        <number>5</number>
+        <protocol>dcc_short</protocol>
+      </locoaddress>
+      <functionlabels>
+        <functionlabel num="0" lockable="true" visible="true" functionImage="" functionImageSelected="">On/Off</functionlabel>
+        <functionlabel num="1" lockable="true" visible="true" functionImage="" functionImageSelected="">Sound On/Off</functionlabel>
+        <functionlabel num="2" lockable="false" visible="true" functionImage="" functionImageSelected="">Active Brake</functionlabel>
+        <functionlabel num="3" lockable="false" visible="true" functionImage="" functionImageSelected="">Whistle</functionlabel>
+        <functionlabel num="4" lockable="false" visible="true" functionImage="" functionImageSelected="">Whistle 2</functionlabel>
+        <functionlabel num="5" lockable="true" visible="true" functionImage="" functionImageSelected="">Quick Select Lights</functionlabel>
+        <functionlabel num="6" lockable="false" visible="true" functionImage="" functionImageSelected="">Coal Shovelings</functionlabel>
+        <functionlabel num="7" lockable="false" visible="true" functionImage="" functionImageSelected="">Blower</functionlabel>
+        <functionlabel num="8" lockable="false" visible="true" functionImage="" functionImageSelected="">Safety Valve</functionlabel>
+        <functionlabel num="9" lockable="false" visible="true" functionImage="" functionImageSelected="">Guards Whistle</functionlabel>
+        <functionlabel num="10" lockable="false" visible="true" functionImage="" functionImageSelected="">Injector</functionlabel>
+        <functionlabel num="11" lockable="false" visible="true" functionImage="" functionImageSelected="">Pump</functionlabel>
+        <functionlabel num="12" lockable="true" visible="true" functionImage="" functionImageSelected="">FA2</functionlabel>
+        <functionlabel num="13" lockable="false" visible="true" functionImage="" functionImageSelected="">Announcement</functionlabel>
+        <functionlabel num="14" lockable="false" visible="true" functionImage="" functionImageSelected="">Wheel Flange</functionlabel>
+        <functionlabel num="15" lockable="false" visible="true" functionImage="" functionImageSelected="">Truck sqeets</functionlabel>
+        <functionlabel num="16" lockable="false" visible="true" functionImage="" functionImageSelected="">Cab Bangs</functionlabel>
+        <functionlabel num="17" lockable="false" visible="true" functionImage="" functionImageSelected="">Water Drains</functionlabel>
+        <functionlabel num="18" lockable="false" visible="true" functionImage="" functionImageSelected="">Whistle 3</functionlabel>
+        <functionlabel num="19" lockable="false" visible="true" functionImage="" functionImageSelected="">Buffer Up</functionlabel>
+        <functionlabel num="20" lockable="false" visible="true" functionImage="" functionImageSelected="">Shunting Mode/Half Speed</functionlabel>
+        <functionlabel num="21" lockable="false" visible="true" functionImage="" functionImageSelected="">Blower 2</functionlabel>
+        <functionlabel num="22" lockable="false" visible="true" functionImage="" functionImageSelected="">Safety Valves 2</functionlabel>
+        <functionlabel num="23" lockable="false" visible="true" functionImage="" functionImageSelected="">Whistle 4</functionlabel>
+        <functionlabel num="24" lockable="false" visible="true" functionImage="" functionImageSelected="">Whistle 5</functionlabel>
+        <functionlabel num="27" lockable="false" visible="true" functionImage="" functionImageSelected="">Volume Decrease</functionlabel>
+        <functionlabel num="28" lockable="false" visible="true" functionImage="" functionImageSelected="">Volume Increase</functionlabel>
+      </functionlabels>
+      <soundlabels />
+      <attributepairs>
+        <keyvaluepair>
+          <key>DispatcherTrainType</key>
+          <value>LOCAL_PASSENGER</value>
+        </keyvaluepair>
+        <keyvaluepair>
+          <key>LastOperated</key>
+          <value>2023-01-04T15:12:18.552+0000</value>
+        </keyvaluepair>
+        <keyvaluepair>
+          <key>OperatingDuration</key>
+          <value>172</value>
+        </keyvaluepair>
+      </attributepairs>
+    </locomotive>
+    <locomotive id="Railcar" fileName="Railcar.xml" roadNumber="8" roadName="Railcar" mfg="Dapol" owner="Keith" model="Railcar" dccAddress="8" comment="" developerID="" manufacturerID="" productID="" decoderModes="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="F20" locoDataEnabled="false">
+      <dateUpdated>2024-11-13T15:11:05.781+00:00</dateUpdated>
+      <decoder model="DCC-Fitted (Motored)" family="Digital" comment="" maxFnNum="28" />
+      <locoaddress>
+        <dcclocoaddress number="8" longaddress="no" />
+        <number>8</number>
+        <protocol>dcc_short</protocol>
+      </locoaddress>
+      <functionlabels>
+        <functionlabel num="0" lockable="true" visible="true" functionImage="" functionImageSelected="">On</functionlabel>
+        <functionlabel num="1" lockable="true" visible="true" functionImage="" functionImageSelected="">Running Sounds</functionlabel>
+        <functionlabel num="2" lockable="true" visible="true" functionImage="" functionImageSelected="">Active Brake</functionlabel>
+        <functionlabel num="3" lockable="false" visible="true" functionImage="" functionImageSelected="">Horn Pip</functionlabel>
+        <functionlabel num="4" lockable="false" visible="true" functionImage="" functionImageSelected="">Horn</functionlabel>
+        <functionlabel num="5" lockable="false" visible="true" functionImage="" functionImageSelected="">Min Rev and Flange</functionlabel>
+        <functionlabel num="6" lockable="true" visible="true" functionImage="" functionImageSelected="">FA1</functionlabel>
+        <functionlabel num="7" lockable="false" visible="true" functionImage="" functionImageSelected="">Brakes</functionlabel>
+        <functionlabel num="8" lockable="false" visible="true" functionImage="" functionImageSelected="">Brakes Releace 2</functionlabel>
+        <functionlabel num="9" lockable="false" visible="true" functionImage="" functionImageSelected="">Guards Whistle</functionlabel>
+        <functionlabel num="10" lockable="false" visible="true" functionImage="" functionImageSelected="">Cab Levers</functionlabel>
+        <functionlabel num="11" lockable="false" visible="true" functionImage="" functionImageSelected="">Comms Bell 2</functionlabel>
+        <functionlabel num="12" lockable="true" visible="true" functionImage="" functionImageSelected="">FA2</functionlabel>
+        <functionlabel num="13" lockable="false" visible="true" functionImage="" functionImageSelected="">Announcement 2</functionlabel>
+        <functionlabel num="14" lockable="false" visible="true" functionImage="" functionImageSelected="">Wheel Flange</functionlabel>
+        <functionlabel num="15" lockable="false" visible="true" functionImage="" functionImageSelected="">Rail Clack</functionlabel>
+        <functionlabel num="16" lockable="false" visible="true" functionImage="" functionImageSelected="">Close Door</functionlabel>
+        <functionlabel num="17" lockable="false" visible="true" functionImage="" functionImageSelected="">Signal Change</functionlabel>
+        <functionlabel num="18" lockable="false" visible="true" functionImage="" functionImageSelected="">Horn 2</functionlabel>
+        <functionlabel num="19" lockable="false" visible="true" functionImage="" functionImageSelected="">Mute</functionlabel>
+        <functionlabel num="20" lockable="false" visible="true" functionImage="" functionImageSelected="">Shunting Mode - Half Speed</functionlabel>
+        <functionlabel num="21" lockable="true" visible="true" functionImage="" functionImageSelected="">Horn 3 </functionlabel>
+        <functionlabel num="22" lockable="false" visible="true" functionImage="" functionImageSelected="">Coast</functionlabel>
+        <functionlabel num="23" lockable="false" visible="true" functionImage="" functionImageSelected="">Horn (looping)</functionlabel>
+        <functionlabel num="24" lockable="false" visible="true" functionImage="" functionImageSelected="">Rail Echo</functionlabel>
+        <functionlabel num="25" lockable="false" visible="true" functionImage="" functionImageSelected="">Announcement</functionlabel>
+        <functionlabel num="26" lockable="false" visible="true" functionImage="" functionImageSelected="">Comms Bell</functionlabel>
+        <functionlabel num="27" lockable="false" visible="true" functionImage="" functionImageSelected="">Volume Decreace</functionlabel>
+        <functionlabel num="28" lockable="false" visible="true" functionImage="" functionImageSelected="">Volume Increace</functionlabel>
+      </functionlabels>
+      <soundlabels />
+      <attributepairs>
+        <keyvaluepair>
+          <key>DispatcherTrainType</key>
+          <value>LOCAL_PASSENGER</value>
+        </keyvaluepair>
+        <keyvaluepair>
+          <key>LastOperated</key>
+          <value>2024-01-12T15:54:59.899+00:00</value>
+        </keyvaluepair>
+        <keyvaluepair>
+          <key>OperatingDuration</key>
+          <value>171</value>
+        </keyvaluepair>
+      </attributepairs>
+    </locomotive>
+  </roster>
+  <rosterGroup>
+    <group>No Groups</group>
+  </rosterGroup>
+</roster-config>

@@ -1,0 +1,2169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="/xml/XSLT/panelfile-5-5-5.xsl" type="text/xsl"?>
+<layout-config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://jmri.org/xml/schema/layout-5-5-5.xsd">
+  <jmriversion>
+    <major>5</major>
+    <minor>16</minor>
+    <test>0</test>
+    <modifier />
+  </jmriversion>
+  <sensors class="jmri.jmrix.loconet.configurexml.LnSensorManagerXml">
+    <sensor inverted="false">
+      <systemName>LS105</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS106</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS107</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS108</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS109</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS110</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS111</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS112</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS113</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS114</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS115</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS116</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS117</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS118</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS119</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS120</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS121</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS122</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS123</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS124</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS125</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS126</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS127</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS128</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS129</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS130</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS131</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS132</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS133</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS134</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS135</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS136</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS137</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS138</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS139</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS140</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS141</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS142</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS143</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS144</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS145</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS146</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS147</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS148</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS149</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS150</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS151</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS152</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS153</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS154</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS155</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS156</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS157</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS158</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS159</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS160</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS161</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS162</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS163</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS164</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS165</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS166</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS167</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS168</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS169</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS170</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS171</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS172</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS173</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS174</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS175</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS176</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS177</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS178</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS179</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS180</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS181</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS182</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS183</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS184</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS185</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS186</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS187</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS188</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS189</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS190</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS191</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS192</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS193</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS194</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS195</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS196</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS197</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS198</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS199</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS200</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS201</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS202</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS203</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS204</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS205</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS206</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS207</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS208</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>LS209</systemName>
+    </sensor>
+  </sensors>
+  <sensors class="jmri.jmrix.internal.configurexml.InternalSensorManagerXml">
+    <defaultInitialState>unknown</defaultInitialState>
+    <sensor inverted="false">
+      <systemName>ISCLOCKRUNNING</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS105</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS106</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS107</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS108</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS109</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS110</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS111</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS112</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS113</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS114</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS115</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS116</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS117</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS118</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS119</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS120</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS121</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS122</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS123</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS124</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS125</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS126</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS127</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS128</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS129</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS130</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS131</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS132</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS133</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS134</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS135</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS136</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS137</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS138</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS139</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS140</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS141</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS142</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS143</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS144</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS145</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS146</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS147</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS148</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS149</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS150</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS151</systemName>
+    </sensor>
+    <sensor inverted="false">
+      <systemName>ISLS152</systemName>
+    </sensor>
+  </sensors>
+  <turnouts class="jmri.jmrix.loconet.configurexml.LnTurnoutManagerXml">
+    <operations automate="false">
+      <operation name="NoFeedback" class="jmri.configurexml.turnoutoperations.NoFeedbackTurnoutOperationXml" interval="300" maxtries="2" />
+      <operation name="Raw" class="jmri.configurexml.turnoutoperations.RawTurnoutOperationXml" interval="300" maxtries="1" />
+      <operation name="Sensor" class="jmri.configurexml.turnoutoperations.SensorTurnoutOperationXml" interval="300" maxtries="3" />
+    </operations>
+    <defaultclosedspeed>Normal</defaultclosedspeed>
+    <defaultthrownspeed>Restricted</defaultthrownspeed>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT1</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT2</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT3</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT4</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT5</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT6</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT7</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT8</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT9</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT10</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT11</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT12</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT13</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT14</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT15</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT16</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT17</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT18</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT19</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT20</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT21</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT22</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT23</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT24</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT25</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT26</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT27</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT28</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT29</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT30</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT31</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT32</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT33</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT34</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT201</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT202</systemName>
+    </turnout>
+  </turnouts>
+  <turnouts class="jmri.jmrix.internal.configurexml.InternalTurnoutManagerXml">
+    <operations automate="false">
+      <operation name="NoFeedback" class="jmri.configurexml.turnoutoperations.NoFeedbackTurnoutOperationXml" interval="300" maxtries="2" />
+      <operation name="Raw" class="jmri.configurexml.turnoutoperations.RawTurnoutOperationXml" interval="300" maxtries="1" />
+      <operation name="Sensor" class="jmri.configurexml.turnoutoperations.SensorTurnoutOperationXml" interval="300" maxtries="3" />
+    </operations>
+    <defaultclosedspeed>Normal</defaultclosedspeed>
+    <defaultthrownspeed>Restricted</defaultthrownspeed>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>ITBypass West Point</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>ITLT4</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>ITLT15</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>ITLT18</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>ITLT19</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>ITLT20</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>ITLT23</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>ITLT25</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>ITLT27</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>ITLT28</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>ITLT29</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>ITLT31</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>ITLT32</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>ITLT33</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>ITLT34</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>ITOuter Ring to Inner Ring E to W Points</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>ITOuter Ring to Inner Ring W to E Points</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>ITOuter ring to elevation Point</systemName>
+    </turnout>
+  </turnouts>
+  <memories class="jmri.managers.configurexml.DefaultMemoryManagerXml">
+    <memory value="3:01 PM">
+      <systemName>IMCURRENTTIME</systemName>
+    </memory>
+    <memory value="1.0">
+      <systemName>IMRATEFACTOR</systemName>
+    </memory>
+  </memories>
+  <blocks class="jmri.configurexml.BlockManagerXml">
+    <defaultspeed>Normal</defaultspeed>
+    <block systemName="IB1">
+      <systemName>IB1</systemName>
+      <userName>16</userName>
+    </block>
+    <block systemName="IB2">
+      <systemName>IB2</systemName>
+      <userName>10</userName>
+    </block>
+    <block systemName="IB3">
+      <systemName>IB3</systemName>
+      <userName>Low Inner W Straight</userName>
+    </block>
+    <block systemName="IB4">
+      <systemName>IB4</systemName>
+      <userName>Low Inner Bypass</userName>
+    </block>
+    <block systemName="IB15">
+      <systemName>IB15</systemName>
+      <userName>Low Inner Plat 1</userName>
+    </block>
+    <block systemName="IB:AUTO:0001">
+      <systemName>IB:AUTO:0001</systemName>
+      <userName>Upper S/W Curve Goods 2</userName>
+    </block>
+    <block systemName="IB:AUTO:0004">
+      <systemName>IB:AUTO:0004</systemName>
+      <userName>Low Out S/W Curve</userName>
+    </block>
+    <block systemName="IB:AUTO:0005">
+      <systemName>IB:AUTO:0005</systemName>
+      <userName>Low Out West Straight</userName>
+    </block>
+    <block systemName="IB:AUTO:0006">
+      <systemName>IB:AUTO:0006</systemName>
+      <userName>Low Out N/W Curve</userName>
+    </block>
+    <block systemName="IB:AUTO:0007">
+      <systemName>IB:AUTO:0007</systemName>
+      <userName>Low Out N/W Straight</userName>
+    </block>
+    <block systemName="IB:AUTO:0008">
+      <systemName>IB:AUTO:0008</systemName>
+      <userName>Low Out North Straight</userName>
+    </block>
+    <block systemName="IB:AUTO:0009">
+      <systemName>IB:AUTO:0009</systemName>
+      <userName>Low Out N/E Curve</userName>
+    </block>
+    <block systemName="IB:AUTO:0010">
+      <systemName>IB:AUTO:0010</systemName>
+      <userName>Upper S/W Curve Goods 1</userName>
+    </block>
+    <block systemName="IB:AUTO:0011">
+      <systemName>IB:AUTO:0011</systemName>
+      <userName>Low Inner Branch Line</userName>
+    </block>
+    <block systemName="IB:AUTO:0014">
+      <systemName>IB:AUTO:0014</systemName>
+      <userName>Low Inner Straight East</userName>
+    </block>
+    <block systemName="IB:AUTO:0016">
+      <systemName>IB:AUTO:0016</systemName>
+      <userName>Low Inner N/E Curve</userName>
+    </block>
+    <block systemName="IB:AUTO:0017">
+      <systemName>IB:AUTO:0017</systemName>
+      <userName>Low Out S/E Curve</userName>
+    </block>
+    <block systemName="IB:AUTO:0018">
+      <systemName>IB:AUTO:0018</systemName>
+      <userName>Low Out Plat 2 W-E Arrive</userName>
+    </block>
+    <block systemName="IB:AUTO:0022">
+      <systemName>IB:AUTO:0022</systemName>
+      <userName>Low Inner N/W Curve</userName>
+    </block>
+    <block systemName="IB:AUTO:0023">
+      <systemName>IB:AUTO:0023</systemName>
+      <userName>Platform 4</userName>
+    </block>
+    <block systemName="IB:AUTO:0024">
+      <systemName>IB:AUTO:0024</systemName>
+      <userName>Platform 1</userName>
+    </block>
+    <block systemName="IB:AUTO:0025">
+      <systemName>IB:AUTO:0025</systemName>
+      <userName>Platform 2</userName>
+    </block>
+    <block systemName="IB:AUTO:0026">
+      <systemName>IB:AUTO:0026</systemName>
+      <userName>Platform 3</userName>
+    </block>
+    <block systemName="IB:AUTO:0027">
+      <systemName>IB:AUTO:0027</systemName>
+      <userName>Upper Plat 1 to Turntable</userName>
+    </block>
+    <block systemName="IB:AUTO:0028">
+      <systemName>IB:AUTO:0028</systemName>
+      <userName>Upper Outer N/W Curve</userName>
+    </block>
+    <block systemName="IB:AUTO:0029">
+      <systemName>IB:AUTO:0029</systemName>
+      <userName>Upper Plat 2 to Turntable</userName>
+    </block>
+    <block systemName="IB:AUTO:0030">
+      <systemName>IB:AUTO:0030</systemName>
+      <userName>Upper North to Turntable</userName>
+    </block>
+    <block systemName="IB:AUTO:0031">
+      <systemName>IB:AUTO:0031</systemName>
+      <userName>Upper Middle N/W Curve</userName>
+    </block>
+    <block systemName="IB:AUTO:0032">
+      <systemName>IB:AUTO:0032</systemName>
+      <userName>Upper Inner N/W Curve</userName>
+    </block>
+    <block systemName="IB:AUTO:0033">
+      <systemName>IB:AUTO:0033</systemName>
+      <userName>Upper Out W Straight</userName>
+    </block>
+    <block systemName="IB:AUTO:0034">
+      <systemName>IB:AUTO:0034</systemName>
+      <userName>Upper W Straight to Turntable</userName>
+    </block>
+    <block systemName="IB:AUTO:0036">
+      <systemName>IB:AUTO:0036</systemName>
+      <userName>Goods 1</userName>
+    </block>
+    <block systemName="IB:AUTO:0037">
+      <systemName>IB:AUTO:0037</systemName>
+      <userName>Goods 3</userName>
+    </block>
+    <block systemName="IB:AUTO:0038">
+      <systemName>IB:AUTO:0038</systemName>
+      <userName>Goods 2</userName>
+    </block>
+    <block systemName="IB:AUTO:0039">
+      <systemName>IB:AUTO:0039</systemName>
+      <userName>Goods 4</userName>
+    </block>
+    <block systemName="IB:AUTO:0040">
+      <systemName>IB:AUTO:0040</systemName>
+      <userName>Upper West Straight</userName>
+    </block>
+    <block systemName="IB:AUTO:0048">
+      <systemName>IB:AUTO:0048</systemName>
+      <userName>Low Inner S/W Curve</userName>
+    </block>
+    <block systemName="IB:AUTO:0051">
+      <systemName>IB:AUTO:0051</systemName>
+      <userName>Outer Gradient</userName>
+    </block>
+    <block systemName="IB:AUTO:0052">
+      <systemName>IB:AUTO:0052</systemName>
+      <userName>Inner S/W Gradient</userName>
+    </block>
+    <block systemName="IB:AUTO:0053">
+      <systemName>IB:AUTO:0053</systemName>
+      <userName>Inner S Gradient</userName>
+    </block>
+    <block systemName="IB:AUTO:0054">
+      <systemName>IB:AUTO:0054</systemName>
+      <userName>Outer East Gradient</userName>
+    </block>
+    <block systemName="IB:AUTO:0055">
+      <systemName>IB:AUTO:0055</systemName>
+      <userName>Outer S/E Gradient</userName>
+    </block>
+    <block systemName="IB:AUTO:0056">
+      <systemName>IB:AUTO:0056</systemName>
+      <userName>Outer South Gradient</userName>
+    </block>
+    <block systemName="IB:AUTO:0057">
+      <systemName>IB:AUTO:0057</systemName>
+      <userName>Upper S/W Curve Goods 3</userName>
+    </block>
+    <block systemName="IB:AUTO:0058">
+      <systemName>IB:AUTO:0058</systemName>
+      <userName>43</userName>
+    </block>
+    <block systemName="IB:AUTO:0059">
+      <systemName>IB:AUTO:0059</systemName>
+      <userName>44</userName>
+    </block>
+    <block systemName="IB:AUTO:0060">
+      <systemName>IB:AUTO:0060</systemName>
+      <userName>45</userName>
+    </block>
+    <block systemName="IB:AUTO:0061">
+      <systemName>IB:AUTO:0061</systemName>
+      <userName>46</userName>
+    </block>
+    <block systemName="IB:AUTO:0062">
+      <systemName>IB:AUTO:0062</systemName>
+      <userName>47</userName>
+    </block>
+    <block systemName="IB:AUTO:0063">
+      <systemName>IB:AUTO:0063</systemName>
+      <userName>48</userName>
+    </block>
+    <block systemName="IB:AUTO:0064">
+      <systemName>IB:AUTO:0064</systemName>
+      <userName>Low Out Plat 2 W-E Depart</userName>
+    </block>
+    <block systemName="IB:AUTO:0084">
+      <systemName>IB:AUTO:0084</systemName>
+      <userName>Low Inner North Straight</userName>
+    </block>
+    <block systemName="IBLT01">
+      <systemName>IBLT01</systemName>
+    </block>
+    <block systemName="IB1" length="0.0" curve="0">
+      <systemName>IB1</systemName>
+      <userName>16</userName>
+      <permissive>no</permissive>
+      <occupancysensor>LS120</occupancysensor>
+      <path todir="160" fromdir="80" block="IB4" />
+    </block>
+    <block systemName="IB2" length="0.0" curve="0">
+      <systemName>IB2</systemName>
+      <userName>10</userName>
+      <permissive>no</permissive>
+      <occupancysensor>LS114</occupancysensor>
+    </block>
+    <block systemName="IB3" length="0.0" curve="0">
+      <systemName>IB3</systemName>
+      <userName>Low Inner W Straight</userName>
+      <permissive>no</permissive>
+      <occupancysensor>LS117</occupancysensor>
+      <path todir="96" fromdir="144" block="IB:AUTO:0048" />
+    </block>
+    <block systemName="IB4" length="0.0" curve="0">
+      <systemName>IB4</systemName>
+      <userName>Low Inner Bypass</userName>
+      <permissive>no</permissive>
+      <path todir="80" fromdir="160" block="IB1" />
+    </block>
+    <block systemName="IB15" length="700.0" curve="1">
+      <systemName>IB15</systemName>
+      <userName>Low Inner Plat 1</userName>
+      <comment>15</comment>
+      <permissive>no</permissive>
+      <occupancysensor>LS119</occupancysensor>
+      <path todir="128" fromdir="64" block="IB:AUTO:0048">
+        <beansetting setting="2">
+          <turnout systemName="LT1" />
+        </beansetting>
+      </path>
+    </block>
+    <block systemName="IB:AUTO:0001" length="400.0" curve="0">
+      <systemName>IB:AUTO:0001</systemName>
+      <userName>Upper S/W Curve Goods 2</userName>
+      <comment>41</comment>
+      <permissive>no</permissive>
+      <occupancysensor>LS145</occupancysensor>
+    </block>
+    <block systemName="IB:AUTO:0004" length="950.0" curve="1">
+      <systemName>IB:AUTO:0004</systemName>
+      <userName>Low Out S/W Curve</userName>
+      <comment>3</comment>
+      <permissive>no</permissive>
+      <occupancysensor>LS107</occupancysensor>
+      <path todir="16" fromdir="32" block="IB:AUTO:0005" />
+      <path todir="96" fromdir="144" block="IB:AUTO:0064" />
+    </block>
+    <block systemName="IB:AUTO:0005" length="1000.0" curve="0">
+      <systemName>IB:AUTO:0005</systemName>
+      <userName>Low Out West Straight</userName>
+      <comment>4</comment>
+      <permissive>no</permissive>
+      <occupancysensor>LS108</occupancysensor>
+      <path todir="32" fromdir="16" block="IB:AUTO:0004" />
+      <path todir="16" fromdir="32" block="IB:AUTO:0006" />
+    </block>
+    <block systemName="IB:AUTO:0006" length="950.0" curve="1">
+      <systemName>IB:AUTO:0006</systemName>
+      <userName>Low Out N/W Curve</userName>
+      <comment>5</comment>
+      <permissive>no</permissive>
+      <occupancysensor>LS109</occupancysensor>
+      <path todir="32" fromdir="16" block="IB:AUTO:0005" />
+      <path todir="80" fromdir="160" block="IB:AUTO:0007" />
+    </block>
+    <block systemName="IB:AUTO:0007" length="200.0" curve="0">
+      <systemName>IB:AUTO:0007</systemName>
+      <userName>Low Out N/W Straight</userName>
+      <comment>6</comment>
+      <permissive>no</permissive>
+      <occupancysensor>LS110</occupancysensor>
+      <path todir="160" fromdir="80" block="IB:AUTO:0006" />
+      <path todir="64" fromdir="128" block="IB:AUTO:0008" />
+    </block>
+    <block systemName="IB:AUTO:0008" length="300.0" curve="0">
+      <systemName>IB:AUTO:0008</systemName>
+      <userName>Low Out North Straight</userName>
+      <comment>7</comment>
+      <permissive>no</permissive>
+      <occupancysensor>LS111</occupancysensor>
+      <path todir="128" fromdir="64" block="IB:AUTO:0007" />
+      <path todir="64" fromdir="128" block="IB:AUTO:0009" />
+    </block>
+    <block systemName="IB:AUTO:0009" length="500.0" curve="1">
+      <systemName>IB:AUTO:0009</systemName>
+      <userName>Low Out N/E Curve</userName>
+      <comment>8</comment>
+      <permissive>no</permissive>
+      <occupancysensor>LS112</occupancysensor>
+      <path todir="128" fromdir="64" block="IB:AUTO:0008" />
+      <path todir="32" fromdir="16" block="IB:AUTO:0017" />
+      <path todir="96" fromdir="144" block="IB:AUTO:0054">
+        <beansetting setting="4">
+          <turnout systemName="LT11" />
+        </beansetting>
+      </path>
+    </block>
+    <block systemName="IB:AUTO:0010" length="800.0" curve="2">
+      <systemName>IB:AUTO:0010</systemName>
+      <userName>Upper S/W Curve Goods 1</userName>
+      <comment>40</comment>
+      <speed>Medium</speed>
+      <permissive>no</permissive>
+      <occupancysensor>LS144</occupancysensor>
+      <path todir="64" fromdir="128" block="IB:AUTO:0036">
+        <beansetting setting="2">
+          <turnout systemName="LT34" />
+        </beansetting>
+      </path>
+    </block>
+    <block systemName="IB:AUTO:0011" length="1270.0" curve="1">
+      <systemName>IB:AUTO:0011</systemName>
+      <userName>Low Inner Branch Line</userName>
+      <comment>16</comment>
+      <permissive>no</permissive>
+      <occupancysensor>LS120</occupancysensor>
+      <path todir="80" fromdir="160">
+        <beansetting setting="4">
+          <turnout systemName="LT4" />
+        </beansetting>
+      </path>
+      <path todir="160" fromdir="80" />
+    </block>
+    <block systemName="IB:AUTO:0014" length="500.0" curve="0">
+      <systemName>IB:AUTO:0014</systemName>
+      <userName>Low Inner Straight East</userName>
+      <comment>13</comment>
+      <permissive>no</permissive>
+      <occupancysensor>LS117</occupancysensor>
+      <path todir="32" fromdir="16" block="IB:AUTO:0048" />
+    </block>
+    <block systemName="IB:AUTO:0016" length="762.0" curve="1">
+      <systemName>IB:AUTO:0016</systemName>
+      <userName>Low Inner N/E Curve</userName>
+      <comment>10</comment>
+      <permissive>no</permissive>
+      <occupancysensor>LS114</occupancysensor>
+      <path todir="32" fromdir="16" block="IB:AUTO:0051" />
+    </block>
+    <block systemName="IB:AUTO:0017" length="400.0" curve="0">
+      <systemName>IB:AUTO:0017</systemName>
+      <userName>Low Out S/E Curve</userName>
+      <comment>9</comment>
+      <speed>Normal</speed>
+      <permissive>no</permissive>
+      <occupancysensor>LS113</occupancysensor>
+      <path todir="16" fromdir="32" block="IB:AUTO:0009" />
+      <path todir="128" fromdir="64" block="IB:AUTO:0018" />
+    </block>
+    <block systemName="IB:AUTO:0018" length="300.0" curve="0">
+      <systemName>IB:AUTO:0018</systemName>
+      <userName>Low Out Plat 2 W-E Arrive</userName>
+      <comment>1</comment>
+      <permissive>no</permissive>
+      <occupancysensor>LS105</occupancysensor>
+      <path todir="64" fromdir="128" block="IB:AUTO:0017" />
+      <path todir="128" fromdir="64" block="IB:AUTO:0064" />
+    </block>
+    <block systemName="IB:AUTO:0022" length="0.0" curve="1">
+      <systemName>IB:AUTO:0022</systemName>
+      <userName>Low Inner N/W Curve</userName>
+      <comment>12</comment>
+      <permissive>no</permissive>
+      <occupancysensor>LS116</occupancysensor>
+    </block>
+    <block systemName="IB:AUTO:0023" length="1450.0" curve="0">
+      <systemName>IB:AUTO:0023</systemName>
+      <userName>Platform 4</userName>
+      <comment>20</comment>
+      <speed>RestrictedSlow</speed>
+      <permissive>no</permissive>
+      <occupancysensor>LS124</occupancysensor>
+    </block>
+    <block systemName="IB:AUTO:0024" length="840.0" curve="0">
+      <systemName>IB:AUTO:0024</systemName>
+      <userName>Platform 1</userName>
+      <comment>17</comment>
+      <speed>RestrictedSlow</speed>
+      <permissive>no</permissive>
+      <occupancysensor>LS121</occupancysensor>
+    </block>
+    <block systemName="IB:AUTO:0025" length="850.0" curve="0">
+      <systemName>IB:AUTO:0025</systemName>
+      <userName>Platform 2</userName>
+      <comment>18</comment>
+      <speed>RestrictedSlow</speed>
+      <permissive>no</permissive>
+      <occupancysensor>LS122</occupancysensor>
+    </block>
+    <block systemName="IB:AUTO:0026" length="950.0" curve="0">
+      <systemName>IB:AUTO:0026</systemName>
+      <userName>Platform 3</userName>
+      <comment>19</comment>
+      <speed>RestrictedSlow</speed>
+      <permissive>no</permissive>
+      <occupancysensor>LS123</occupancysensor>
+    </block>
+    <block systemName="IB:AUTO:0027" length="400.0" curve="0">
+      <systemName>IB:AUTO:0027</systemName>
+      <userName>Upper Plat 1 to Turntable</userName>
+      <comment>21</comment>
+      <permissive>no</permissive>
+      <occupancysensor>LS125</occupancysensor>
+    </block>
+    <block systemName="IB:AUTO:0028" length="800.0" curve="2">
+      <systemName>IB:AUTO:0028</systemName>
+      <userName>Upper Outer N/W Curve</userName>
+      <comment>24</comment>
+      <permissive>no</permissive>
+      <occupancysensor>LS128</occupancysensor>
+    </block>
+    <block systemName="IB:AUTO:0029" length="400.0" curve="0">
+      <systemName>IB:AUTO:0029</systemName>
+      <userName>Upper Plat 2 to Turntable</userName>
+      <comment>22</comment>
+      <permissive>no</permissive>
+      <occupancysensor>LS126</occupancysensor>
+    </block>
+    <block systemName="IB:AUTO:0030" length="0.0" curve="0">
+      <systemName>IB:AUTO:0030</systemName>
+      <userName>Upper North to Turntable</userName>
+      <comment>23</comment>
+      <permissive>no</permissive>
+      <occupancysensor>LS127</occupancysensor>
+    </block>
+    <block systemName="IB:AUTO:0031" length="850.0" curve="2">
+      <systemName>IB:AUTO:0031</systemName>
+      <userName>Upper Middle N/W Curve</userName>
+      <comment>25</comment>
+      <permissive>no</permissive>
+      <occupancysensor>LS129</occupancysensor>
+    </block>
+    <block systemName="IB:AUTO:0032" length="800.0" curve="2">
+      <systemName>IB:AUTO:0032</systemName>
+      <userName>Upper Inner N/W Curve</userName>
+      <comment>26</comment>
+      <permissive>no</permissive>
+      <occupancysensor>LS130</occupancysensor>
+    </block>
+    <block systemName="IB:AUTO:0033" length="300.0" curve="0">
+      <systemName>IB:AUTO:0033</systemName>
+      <userName>Upper Out W Straight</userName>
+      <comment>27</comment>
+      <permissive>no</permissive>
+      <occupancysensor>LS131</occupancysensor>
+    </block>
+    <block systemName="IB:AUTO:0034" length="600.0" curve="0">
+      <systemName>IB:AUTO:0034</systemName>
+      <userName>Upper W Straight to Turntable</userName>
+      <comment>28</comment>
+      <permissive>no</permissive>
+      <occupancysensor>LS132</occupancysensor>
+    </block>
+    <block systemName="IB:AUTO:0036" length="1250.0" curve="0">
+      <systemName>IB:AUTO:0036</systemName>
+      <userName>Goods 1</userName>
+      <comment>29</comment>
+      <speed>RestrictedSlow</speed>
+      <permissive>no</permissive>
+      <occupancysensor>LS133</occupancysensor>
+      <path todir="128" fromdir="64" block="IB:AUTO:0010">
+        <beansetting setting="2">
+          <turnout systemName="LT34" />
+        </beansetting>
+      </path>
+    </block>
+    <block systemName="IB:AUTO:0037" length="1150.0" curve="0">
+      <systemName>IB:AUTO:0037</systemName>
+      <userName>Goods 3</userName>
+      <comment>31</comment>
+      <speed>RestrictedSlow</speed>
+      <permissive>no</permissive>
+      <occupancysensor>LS135</occupancysensor>
+      <path todir="128" fromdir="64" block="IB:AUTO:0057">
+        <beansetting setting="4">
+          <turnout systemName="LT32" />
+        </beansetting>
+      </path>
+    </block>
+    <block systemName="IB:AUTO:0038" length="950.0" curve="0">
+      <systemName>IB:AUTO:0038</systemName>
+      <userName>Goods 2</userName>
+      <comment>30</comment>
+      <speed>RestrictedSlow</speed>
+      <permissive>no</permissive>
+      <occupancysensor>LS134</occupancysensor>
+    </block>
+    <block systemName="IB:AUTO:0039" length="1200.0" curve="0">
+      <systemName>IB:AUTO:0039</systemName>
+      <userName>Goods 4</userName>
+      <comment>32</comment>
+      <speed>RestrictedSlow</speed>
+      <permissive>no</permissive>
+      <occupancysensor>LS136</occupancysensor>
+    </block>
+    <block systemName="IB:AUTO:0040" length="1000.0" curve="0">
+      <systemName>IB:AUTO:0040</systemName>
+      <userName>Upper West Straight</userName>
+      <comment>36</comment>
+      <permissive>no</permissive>
+      <occupancysensor>LS140</occupancysensor>
+      <path todir="64" fromdir="128" block="IB:AUTO:0053" />
+    </block>
+    <block systemName="IB:AUTO:0048" length="400.0" curve="1">
+      <systemName>IB:AUTO:0048</systemName>
+      <userName>Low Inner S/W Curve</userName>
+      <comment>14</comment>
+      <permissive>no</permissive>
+      <occupancysensor>LS118</occupancysensor>
+      <path todir="144" fromdir="96" block="IB3" />
+      <path todir="64" fromdir="128" block="IB15">
+        <beansetting setting="2">
+          <turnout systemName="LT1" />
+        </beansetting>
+      </path>
+    </block>
+    <block systemName="IB:AUTO:0051" length="500.0" curve="0">
+      <systemName>IB:AUTO:0051</systemName>
+      <userName>Outer Gradient</userName>
+      <comment>33</comment>
+      <permissive>no</permissive>
+      <occupancysensor>LS137</occupancysensor>
+      <path todir="16" fromdir="32" block="IB:AUTO:0016" />
+      <path todir="160" fromdir="80" block="IB:AUTO:0052" />
+    </block>
+    <block systemName="IB:AUTO:0052" length="500.0" curve="0">
+      <systemName>IB:AUTO:0052</systemName>
+      <userName>Inner S/W Gradient</userName>
+      <comment>34</comment>
+      <permissive>no</permissive>
+      <occupancysensor>LS138</occupancysensor>
+      <path todir="80" fromdir="160" block="IB:AUTO:0051" />
+      <path todir="128" fromdir="64" block="IB:AUTO:0053" />
+    </block>
+    <block systemName="IB:AUTO:0053" length="3048.0" curve="0">
+      <systemName>IB:AUTO:0053</systemName>
+      <userName>Inner S Gradient</userName>
+      <comment>35</comment>
+      <permissive>no</permissive>
+      <occupancysensor>LS139</occupancysensor>
+      <path todir="128" fromdir="64" block="IB:AUTO:0040" />
+      <path todir="64" fromdir="128" block="IB:AUTO:0052" />
+    </block>
+    <block systemName="IB:AUTO:0054" length="500.0" curve="0">
+      <systemName>IB:AUTO:0054</systemName>
+      <userName>Outer East Gradient</userName>
+      <comment>37</comment>
+      <permissive>no</permissive>
+      <occupancysensor>LS141</occupancysensor>
+      <path todir="144" fromdir="96" block="IB:AUTO:0009">
+        <beansetting setting="4">
+          <turnout systemName="LT11" />
+        </beansetting>
+      </path>
+      <path todir="160" fromdir="80" block="IB:AUTO:0055" />
+    </block>
+    <block systemName="IB:AUTO:0055" length="500.0" curve="0">
+      <systemName>IB:AUTO:0055</systemName>
+      <userName>Outer S/E Gradient</userName>
+      <comment>38</comment>
+      <permissive>no</permissive>
+      <occupancysensor>LS142</occupancysensor>
+      <path todir="80" fromdir="160" block="IB:AUTO:0054" />
+      <path todir="128" fromdir="64" block="IB:AUTO:0056" />
+    </block>
+    <block systemName="IB:AUTO:0056" length="10000.0" curve="0">
+      <systemName>IB:AUTO:0056</systemName>
+      <userName>Outer South Gradient</userName>
+      <comment>39</comment>
+      <permissive>no</permissive>
+      <occupancysensor>LS143</occupancysensor>
+      <path todir="64" fromdir="128" block="IB:AUTO:0055" />
+    </block>
+    <block systemName="IB:AUTO:0057" length="500.0" curve="0">
+      <systemName>IB:AUTO:0057</systemName>
+      <userName>Upper S/W Curve Goods 3</userName>
+      <comment>42</comment>
+      <permissive>no</permissive>
+      <occupancysensor>LS146</occupancysensor>
+      <path todir="64" fromdir="128" block="IB:AUTO:0037">
+        <beansetting setting="4">
+          <turnout systemName="LT32" />
+        </beansetting>
+      </path>
+    </block>
+    <block systemName="IB:AUTO:0058" length="0.0" curve="0">
+      <systemName>IB:AUTO:0058</systemName>
+      <userName>43</userName>
+      <permissive>no</permissive>
+      <occupancysensor>LS147</occupancysensor>
+    </block>
+    <block systemName="IB:AUTO:0059" length="0.0" curve="0">
+      <systemName>IB:AUTO:0059</systemName>
+      <userName>44</userName>
+      <permissive>no</permissive>
+      <occupancysensor>LS148</occupancysensor>
+    </block>
+    <block systemName="IB:AUTO:0060" length="254.0" curve="0">
+      <systemName>IB:AUTO:0060</systemName>
+      <userName>45</userName>
+      <permissive>no</permissive>
+      <occupancysensor>LS149</occupancysensor>
+    </block>
+    <block systemName="IB:AUTO:0061" length="0.0" curve="0">
+      <systemName>IB:AUTO:0061</systemName>
+      <userName>46</userName>
+      <permissive>no</permissive>
+      <occupancysensor>LS150</occupancysensor>
+      <path todir="32" fromdir="16" block="IB:AUTO:0062" />
+      <path todir="32" fromdir="16" block="IB:AUTO:0063" />
+    </block>
+    <block systemName="IB:AUTO:0062" length="300.0" curve="0">
+      <systemName>IB:AUTO:0062</systemName>
+      <userName>47</userName>
+      <permissive>no</permissive>
+      <occupancysensor>LS151</occupancysensor>
+      <path todir="16" fromdir="32" block="IB:AUTO:0061" />
+    </block>
+    <block systemName="IB:AUTO:0063" length="0.0" curve="0">
+      <systemName>IB:AUTO:0063</systemName>
+      <userName>48</userName>
+      <permissive>no</permissive>
+      <occupancysensor>LS152</occupancysensor>
+      <path todir="16" fromdir="32" block="IB:AUTO:0061" />
+    </block>
+    <block systemName="IB:AUTO:0064" length="400.0" curve="0">
+      <systemName>IB:AUTO:0064</systemName>
+      <userName>Low Out Plat 2 W-E Depart</userName>
+      <comment>2</comment>
+      <permissive>no</permissive>
+      <occupancysensor>LS106</occupancysensor>
+      <path todir="144" fromdir="96" block="IB:AUTO:0004" />
+      <path todir="64" fromdir="128" block="IB:AUTO:0018" />
+    </block>
+    <block systemName="IB:AUTO:0084" length="0.0" curve="0">
+      <systemName>IB:AUTO:0084</systemName>
+      <userName>Low Inner North Straight</userName>
+      <comment>11</comment>
+      <permissive>no</permissive>
+      <occupancysensor>LS115</occupancysensor>
+    </block>
+    <block systemName="IBLT01" length="0.0" curve="0">
+      <systemName>IBLT01</systemName>
+      <permissive>no</permissive>
+    </block>
+  </blocks>
+  <layoutblocks class="jmri.jmrit.display.layoutEditor.configurexml.LayoutBlockManagerXml">
+    <layoutblock systemName="ILB1" occupancysensor="LS137" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB1</systemName>
+      <userName>Outer Gradient</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB2" occupancysensor="LS138" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB2</systemName>
+      <userName>Inner S/W Gradient</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB3" occupancysensor="LS120" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB3</systemName>
+      <userName>16</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB4" occupancysensor="LS139" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB4</systemName>
+      <userName>Inner S Gradient</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB5" occupancysensor="LS140" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB5</systemName>
+      <userName>Upper West Straight</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB6" occupancysensor="LS141" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB6</systemName>
+      <userName>Outer East Gradient</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB7" occupancysensor="LS114" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB7</systemName>
+      <userName>Low Inner N/E Curve</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB8" occupancysensor="LS113" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB8</systemName>
+      <userName>Low Out S/E Curve</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB9" occupancysensor="LS111" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB9</systemName>
+      <userName>Low Out North Straight</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB10" occupancysensor="LS114" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB10</systemName>
+      <userName>10</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB11" occupancysensor="LS142" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB11</systemName>
+      <userName>Outer S/E Gradient</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB12" occupancysensor="LS119" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB12</systemName>
+      <userName>Low Inner Plat 1</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB13" occupancysensor="LS118" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB13</systemName>
+      <userName>Low Inner S/W Curve</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB14" occupancysensor="LS117" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB14</systemName>
+      <userName>Low Inner W Straight</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB15" occupancysensor="LS116" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB15</systemName>
+      <userName>Low Inner N/W Curve</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB16" occupancysensor="LS110" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB16</systemName>
+      <userName>Low Out N/W Straight</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB17" occupancysensor="LS143" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB17</systemName>
+      <userName>Outer South Gradient</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB18" occupancysensor="LS132" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB18</systemName>
+      <userName>Upper W Straight to Turntable</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB19" occupancysensor="LS106" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB19</systemName>
+      <userName>Low Out Plat 2 W-E Depart</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB20" occupancysensor="LS112" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB20</systemName>
+      <userName>Low Out N/E Curve</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB21" occupancysensor="LS124" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB21</systemName>
+      <userName>Platform 4</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB22" occupancysensor="LS121" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB22</systemName>
+      <userName>Platform 1</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB23" occupancysensor="LS122" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB23</systemName>
+      <userName>Platform 2</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB24" occupancysensor="LS123" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB24</systemName>
+      <userName>Platform 3</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB25" occupancysensor="LS125" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB25</systemName>
+      <userName>Upper Plat 1 to Turntable</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB26" occupancysensor="LS128" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB26</systemName>
+      <userName>Upper Outer N/W Curve</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB27" occupancysensor="LS126" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB27</systemName>
+      <userName>Upper Plat 2 to Turntable</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB28" occupancysensor="LS127" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB28</systemName>
+      <userName>Upper North to Turntable</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB29" occupancysensor="LS129" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB29</systemName>
+      <userName>Upper Middle N/W Curve</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB30" occupancysensor="LS130" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB30</systemName>
+      <userName>Upper Inner N/W Curve</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB31" occupancysensor="LS145" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB31</systemName>
+      <userName>Upper S/W Curve Goods 2</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB32" occupancysensor="LS146" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB32</systemName>
+      <userName>Upper S/W Curve Goods 3</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB34" occupancysensor="LS133" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB34</systemName>
+      <userName>Goods 1</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB35" occupancysensor="LS135" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB35</systemName>
+      <userName>Goods 3</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB36" occupancysensor="LS134" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB36</systemName>
+      <userName>Goods 2</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB37" occupancysensor="LS136" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB37</systemName>
+      <userName>Goods 4</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB39" occupancysensor="LS144" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB39</systemName>
+      <userName>Upper S/W Curve Goods 1</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB40" occupancysensor="LS148" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB40</systemName>
+      <userName>44</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB42" occupancysensor="LS147" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB42</systemName>
+      <userName>43</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB43" occupancysensor="LS105" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB43</systemName>
+      <userName>Low Out Plat 2 W-E Arrive</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB44" occupancysensor="LS149" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB44</systemName>
+      <userName>45</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB45" occupancysensor="LS150" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB45</systemName>
+      <userName>46</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB46" occupancysensor="LS151" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB46</systemName>
+      <userName>47</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB47" occupancysensor="LS152" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB47</systemName>
+      <userName>48</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB48" occupancysensor="LS107" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB48</systemName>
+      <userName>Low Out S/W Curve</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB49" occupancysensor="LS131" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB49</systemName>
+      <userName>Upper Out W Straight</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB50" occupancysensor="LS115" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB50</systemName>
+      <userName>Low Inner North Straight</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB51" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB51</systemName>
+      <userName>Low Inner Bypass</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB52" occupancysensor="LS108" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB52</systemName>
+      <userName>Low Out West Straight</userName>
+    </layoutblock>
+    <layoutblock systemName="ILB53" occupancysensor="LS109" occupiedsense="2" trackcolor="darkGray" occupiedcolor="red" extracolor="white">
+      <systemName>ILB53</systemName>
+      <userName>Low Out N/W Curve</userName>
+    </layoutblock>
+  </layoutblocks>
+  <sections class="jmri.configurexml.SectionManagerXml">
+    <section systemName="IY:AUTO:0001" userName="Platform 4" creationtype="userdefined" fsensorname="LS130" rsensorname="LS124">
+      <systemName>IY:AUTO:0001</systemName>
+      <userName>Platform 4</userName>
+      <blockentry sName="IB:AUTO:0023" order="0" />
+    </section>
+    <section systemName="IY:AUTO:0002" userName="Upper Inner N/W Curve" creationtype="userdefined" fstopsensorname="LS144" rstopsensorname="LS124" fsensorname="LS144" rsensorname="LS124">
+      <systemName>IY:AUTO:0002</systemName>
+      <userName>Upper Inner N/W Curve</userName>
+      <blockentry sName="IB:AUTO:0032" order="0" />
+    </section>
+    <section systemName="IY:AUTO:0003" userName="Entrance to Goods 1" creationtype="userdefined">
+      <systemName>IY:AUTO:0003</systemName>
+      <userName>Entrance to Goods 1</userName>
+      <blockentry sName="IB:AUTO:0010" order="0" />
+    </section>
+    <section systemName="IY:AUTO:0004" userName="Goods 1" creationtype="userdefined">
+      <systemName>IY:AUTO:0004</systemName>
+      <userName>Goods 1</userName>
+      <blockentry sName="IB:AUTO:0036" order="0" />
+    </section>
+    <section systemName="IY:AUTO:0005" userName="Goods 2" creationtype="userdefined">
+      <systemName>IY:AUTO:0005</systemName>
+      <userName>Goods 2</userName>
+      <blockentry sName="IB:AUTO:0038" order="0" />
+    </section>
+    <section systemName="IY:AUTO:0006" userName="Goods 3" creationtype="userdefined">
+      <systemName>IY:AUTO:0006</systemName>
+      <userName>Goods 3</userName>
+      <blockentry sName="IB:AUTO:0037" order="0" />
+    </section>
+    <section systemName="IY:AUTO:0007" userName="Goods 4" creationtype="userdefined">
+      <systemName>IY:AUTO:0007</systemName>
+      <userName>Goods 4</userName>
+      <blockentry sName="IB:AUTO:0023" order="0" />
+    </section>
+    <section systemName="IY:AUTO:0008" userName="Upper Mid S/W Curve" creationtype="userdefined">
+      <systemName>IY:AUTO:0008</systemName>
+      <userName>Upper Mid S/W Curve</userName>
+      <blockentry sName="IB:AUTO:0001" order="0" />
+    </section>
+    <section systemName="IY:AUTO:0022" userName="Low Inner N/E Curve" creationtype="userdefined">
+      <systemName>IY:AUTO:0022</systemName>
+      <userName>Low Inner N/E Curve</userName>
+      <blockentry sName="IB:AUTO:0016" order="0" />
+    </section>
+    <section systemName="IY:AUTO:0027" userName="Low Inner N/W Curve" creationtype="userdefined">
+      <systemName>IY:AUTO:0027</systemName>
+      <userName>Low Inner N/W Curve</userName>
+      <blockentry sName="IB:AUTO:0006" order="0" />
+      <blockentry sName="IB:AUTO:0006" order="1" />
+      <entrypoint fromblock="IB:AUTO:0005" toblock="IB:AUTO:0006" direction="4" fixed="no" fromblockdirection="North" />
+    </section>
+    <section systemName="IY:AUTO:0028" userName="Low Inner Staright East" creationtype="userdefined">
+      <systemName>IY:AUTO:0028</systemName>
+      <userName>Low Inner Staright East</userName>
+      <blockentry sName="IB:AUTO:0014" order="0" />
+      <entrypoint fromblock="IB:AUTO:0048" toblock="IB:AUTO:0014" direction="4" fixed="no" fromblockdirection="North" />
+    </section>
+    <section systemName="IY:AUTO:0029" userName="Low Inner S/W Curve" creationtype="userdefined">
+      <systemName>IY:AUTO:0029</systemName>
+      <userName>Low Inner S/W Curve</userName>
+      <blockentry sName="IB:AUTO:0048" order="0" />
+      <entrypoint fromblock="IB3" toblock="IB:AUTO:0048" direction="4" fixed="no" fromblockdirection="Southeast" />
+      <entrypoint fromblock="IB15" toblock="IB:AUTO:0048" direction="8" fixed="no" fromblockdirection="West" />
+    </section>
+    <section systemName="IY:AUTO:0032" userName="Low Inner Plat 1" creationtype="userdefined">
+      <systemName>IY:AUTO:0032</systemName>
+      <userName>Low Inner Plat 1</userName>
+      <blockentry sName="IB15" order="0" />
+    </section>
+    <section systemName="IY:AUTO:0033" userName="Low Out Plat 2 W-E Arrive" creationtype="userdefined">
+      <systemName>IY:AUTO:0033</systemName>
+      <userName>Low Out Plat 2 W-E Arrive</userName>
+      <blockentry sName="IB:AUTO:0018" order="0" />
+      <entrypoint fromblock="IB:AUTO:0064" toblock="IB:AUTO:0018" direction="4" fixed="no" fromblockdirection="East" />
+      <entrypoint fromblock="IB:AUTO:0017" toblock="IB:AUTO:0018" direction="8" fixed="no" fromblockdirection="West" />
+    </section>
+    <section systemName="IY:AUTO:0035" userName="Low Out Plat 2 W-E depart" creationtype="userdefined">
+      <systemName>IY:AUTO:0035</systemName>
+      <userName>Low Out Plat 2 W-E depart</userName>
+      <blockentry sName="IB:AUTO:0064" order="0" />
+      <entrypoint fromblock="IB:AUTO:0018" toblock="IB:AUTO:0064" direction="4" fixed="no" fromblockdirection="West" />
+      <entrypoint fromblock="IB:AUTO:0004" toblock="IB:AUTO:0064" direction="8" fixed="no" fromblockdirection="Southeast" />
+    </section>
+    <section systemName="IY:AUTO:0036" userName="Low out West Straight" creationtype="userdefined">
+      <systemName>IY:AUTO:0036</systemName>
+      <userName>Low out West Straight</userName>
+      <blockentry sName="IB:AUTO:0005" order="0" />
+      <entrypoint fromblock="IB:AUTO:0006" toblock="IB:AUTO:0005" direction="4" fixed="no" fromblockdirection="South" />
+      <entrypoint fromblock="IB:AUTO:0018" toblock="IB:AUTO:0005" direction="8" fixed="no" fromblockdirection="North" />
+    </section>
+    <section systemName="IY:AUTO:0040" userName="Low Out N/W Straight" creationtype="userdefined">
+      <systemName>IY:AUTO:0040</systemName>
+      <userName>Low Out N/W Straight</userName>
+      <blockentry sName="IB:AUTO:0007" order="0" />
+      <entrypoint fromblock="IB:AUTO:0006" toblock="IB:AUTO:0007" direction="4" fixed="no" fromblockdirection="Northeast" />
+      <entrypoint fromblock="IB:AUTO:0008" toblock="IB:AUTO:0007" direction="8" fixed="no" fromblockdirection="West" />
+    </section>
+    <section systemName="IY:AUTO:0041" userName="Low Out North Straight" creationtype="userdefined">
+      <systemName>IY:AUTO:0041</systemName>
+      <userName>Low Out North Straight</userName>
+      <blockentry sName="IB:AUTO:0008" order="0" />
+      <entrypoint fromblock="IB:AUTO:0007" toblock="IB:AUTO:0008" direction="4" fixed="no" fromblockdirection="East" />
+      <entrypoint fromblock="IB:AUTO:0009" toblock="IB:AUTO:0008" direction="8" fixed="no" fromblockdirection="West" />
+    </section>
+    <section systemName="IY:AUTO:0042" userName="Low Out N/E Curve" creationtype="userdefined">
+      <systemName>IY:AUTO:0042</systemName>
+      <userName>Low Out N/E Curve</userName>
+      <blockentry sName="IB:AUTO:0009" order="0" />
+      <entrypoint fromblock="IB:AUTO:0008" toblock="IB:AUTO:0009" direction="4" fixed="no" fromblockdirection="East" />
+      <entrypoint fromblock="IB:AUTO:0054" toblock="IB:AUTO:0009" direction="8" fixed="no" fromblockdirection="Northwest" />
+      <entrypoint fromblock="IB:AUTO:0017" toblock="IB:AUTO:0009" direction="8" fixed="no" fromblockdirection="North" />
+    </section>
+    <section systemName="IY:AUTO:0043" userName="Low Out S/E Curve" creationtype="userdefined">
+      <systemName>IY:AUTO:0043</systemName>
+      <userName>Low Out S/E Curve</userName>
+      <blockentry sName="IB:AUTO:0017" order="0" />
+      <entrypoint fromblock="IB:AUTO:0018" toblock="IB:AUTO:0017" direction="4" fixed="no" fromblockdirection="East" />
+      <entrypoint fromblock="IB:AUTO:0009" toblock="IB:AUTO:0017" direction="8" fixed="no" fromblockdirection="South" />
+    </section>
+    <section systemName="IY:AUTO:0044" userName="Low Out S/W Curve" creationtype="userdefined">
+      <systemName>IY:AUTO:0044</systemName>
+      <userName>Low Out S/W Curve</userName>
+      <blockentry sName="IB:AUTO:0004" order="0" />
+      <entrypoint fromblock="IB:AUTO:0005" toblock="IB:AUTO:0004" direction="4" fixed="no" fromblockdirection="South" />
+      <entrypoint fromblock="IB:AUTO:0064" toblock="IB:AUTO:0004" direction="8" fixed="no" fromblockdirection="Northwest" />
+    </section>
+    <section systemName="IY:AUTO:0045" userName="Outer South Gradient" creationtype="userdefined">
+      <systemName>IY:AUTO:0045</systemName>
+      <userName>Outer South Gradient</userName>
+      <blockentry sName="IB:AUTO:0056" order="0" />
+      <entrypoint fromblock="IB:AUTO:0055" toblock="IB:AUTO:0056" direction="8" fixed="no" fromblockdirection="Southwest" />
+    </section>
+    <section systemName="IY:AUTO:0046" userName="Low Out West Straight" creationtype="userdefined">
+      <systemName>IY:AUTO:0046</systemName>
+      <userName>Low Out West Straight</userName>
+      <blockentry sName="IB:AUTO:0005" order="0" />
+      <entrypoint fromblock="IB:AUTO:0006" toblock="IB:AUTO:0005" direction="4" fixed="no" fromblockdirection="South" />
+      <entrypoint fromblock="IB:AUTO:0004" toblock="IB:AUTO:0005" direction="8" fixed="no" fromblockdirection="North" />
+    </section>
+    <section systemName="IY:AUTO:0049" userName="Low Out N/W Curve" creationtype="userdefined">
+      <systemName>IY:AUTO:0049</systemName>
+      <userName>Low Out N/W Curve</userName>
+      <blockentry sName="IB:AUTO:0006" order="0" />
+      <entrypoint fromblock="IB:AUTO:0007" toblock="IB:AUTO:0006" direction="4" fixed="no" fromblockdirection="Southwest" />
+      <entrypoint fromblock="IB:AUTO:0005" toblock="IB:AUTO:0006" direction="8" fixed="no" fromblockdirection="North" />
+    </section>
+  </sections>
+  <transits class="jmri.configurexml.TransitManagerXml">
+    <transit systemName="IZ:AUTO:0004" userName="Lower Outer ring">
+      <systemName>IZ:AUTO:0004</systemName>
+      <userName>Lower Outer ring</userName>
+      <transitsection sectionname="IY:AUTO:0035" sequence="1" direction="4" alternate="no" safe="yes" stopallocatingsensor="" fwdstoppercent="1.0" revstoppercent="1.0" />
+      <transitsection sectionname="IY:AUTO:0044" sequence="2" direction="8" alternate="no" safe="yes" stopallocatingsensor="" fwdstoppercent="1.0" revstoppercent="1.0" />
+      <transitsection sectionname="IY:AUTO:0046" sequence="3" direction="8" alternate="no" safe="yes" stopallocatingsensor="" fwdstoppercent="1.0" revstoppercent="1.0" />
+      <transitsection sectionname="IY:AUTO:0049" sequence="4" direction="8" alternate="no" safe="yes" stopallocatingsensor="" fwdstoppercent="1.0" revstoppercent="1.0" />
+      <transitsection sectionname="IY:AUTO:0040" sequence="5" direction="4" alternate="no" safe="yes" stopallocatingsensor="" fwdstoppercent="1.0" revstoppercent="1.0" />
+      <transitsection sectionname="IY:AUTO:0041" sequence="6" direction="4" alternate="no" safe="yes" stopallocatingsensor="" fwdstoppercent="1.0" revstoppercent="1.0" />
+      <transitsection sectionname="IY:AUTO:0042" sequence="7" direction="4" alternate="no" safe="yes" stopallocatingsensor="" fwdstoppercent="1.0" revstoppercent="1.0" />
+      <transitsection sectionname="IY:AUTO:0043" sequence="8" direction="8" alternate="no" safe="yes" stopallocatingsensor="" fwdstoppercent="1.0" revstoppercent="1.0" />
+      <transitsection sectionname="IY:AUTO:0033" sequence="9" direction="8" alternate="no" safe="yes" stopallocatingsensor="" fwdstoppercent="1.0" revstoppercent="1.0" />
+      <transitsection sectionname="IY:AUTO:0035" sequence="10" direction="4" alternate="no" safe="yes" stopallocatingsensor="" fwdstoppercent="1.0" revstoppercent="1.0" />
+    </transit>
+  </transits>
+  <routes class="jmri.managers.configurexml.DefaultRouteManagerXml">
+    <route userName="Platform 4 to Goods 1" controlTurnout="LT20" controlTurnoutState="CLOSED">
+      <systemName>IO:AUTO:0001</systemName>
+      <userName>Platform 4 to Goods 1</userName>
+      <routeOutputTurnout systemName="LT20" state="THROWN" />
+      <routeOutputTurnout systemName="LT23" state="CLOSED" />
+      <routeOutputTurnout systemName="LT27" state="THROWN" />
+      <routeOutputTurnout systemName="LT34" state="THROWN" />
+      <routeOutputSensor systemName="LS124" state="ACTIVE" />
+      <routeOutputSensor systemName="LS130" state="ACTIVE" />
+      <routeOutputSensor systemName="LS133" state="ACTIVE" />
+      <routeOutputSensor systemName="LS144" state="ACTIVE" />
+      <routeOutputSensor systemName="LS149" state="ACTIVE" />
+    </route>
+    <route userName="Platform 4 to Goods 2">
+      <systemName>IO:AUTO:0002</systemName>
+      <userName>Platform 4 to Goods 2</userName>
+      <routeOutputTurnout systemName="LT20" state="THROWN" />
+      <routeOutputTurnout systemName="LT23" state="CLOSED" />
+      <routeOutputTurnout systemName="LT27" state="THROWN" />
+      <routeOutputTurnout systemName="LT33" state="CLOSED" />
+      <routeOutputSensor systemName="LS124" state="ACTIVE" />
+      <routeOutputSensor systemName="LS130" state="INACTIVE" />
+      <routeOutputSensor systemName="LS144" state="INACTIVE" />
+      <routeOutputSensor systemName="LS149" state="ACTIVE" />
+    </route>
+    <route userName="Platform 3 to Goods 2">
+      <systemName>IO:AUTO:0005</systemName>
+      <userName>Platform 3 to Goods 2</userName>
+      <routeOutputTurnout systemName="LT15" state="THROWN" />
+      <routeOutputTurnout systemName="LT18" state="THROWN" />
+      <routeOutputTurnout systemName="LT19" state="THROWN" />
+      <routeOutputTurnout systemName="LT25" state="THROWN" />
+      <routeOutputTurnout systemName="LT28" state="THROWN" />
+      <routeOutputTurnout systemName="LT29" state="THROWN" />
+      <routeOutputTurnout systemName="LT33" state="CLOSED" />
+      <routeOutputSensor systemName="LS120" state="INACTIVE" />
+      <routeOutputSensor systemName="LS123" state="INACTIVE" />
+      <routeOutputSensor systemName="LS131" state="INACTIVE" />
+      <routeOutputSensor systemName="LS134" state="INACTIVE" />
+      <routeOutputSensor systemName="LS145" state="INACTIVE" />
+    </route>
+  </routes>
+  <signalmastlogics class="jmri.managers.configurexml.DefaultSignalMastLogicManagerXml">
+    <logicDelay>500</logicDelay>
+  </signalmastlogics>
+  <logixs class="jmri.managers.configurexml.DefaultLogixManagerXml">
+    <logix userName="Platform 3 to Goods 1" enabled="yes">
+      <systemName>IX:RTX:IO:AUTO:0003</systemName>
+      <userName>Platform 3 to Goods 1</userName>
+    </logix>
+  </logixs>
+  <timebase class="jmri.jmrit.simpleclock.configurexml.SimpleTimebaseXml" time="Thu Dec 30 13:05:44 GMT 2021" rate="1.0" startrate="1.0" run="yes" master="yes" sync="no" correct="no" display="no" startstopped="no" startrunning="yes" startsettime="no" startclockoption="0" showbutton="no" startsetrate="yes" />
+  <LayoutEditor class="jmri.jmrit.display.layoutEditor.configurexml.LayoutEditorXml" name="Bird Holt" x="0" y="18" windowheight="1182" windowwidth="1602" panelheight="741" panelwidth="710" sliders="no" scrollable="none" editable="yes" positionable="yes" controlling="yes" animating="yes" showhelpbar="no" drawgrid="yes" snaponadd="yes" snaponmove="yes" antialiasing="yes" turnoutcircles="yes" tooltipsnotedit="no" tooltipsinedit="yes" mainlinetrackwidth="4" xscale="1.0" yscale="1.0" sidetrackwidth="2" defaulttrackcolor="darkGray" defaultoccupiedtrackcolor="red" defaultalternativetrackcolor="white" defaulttextcolor="black" turnoutcirclecolor="darkGray" turnoutcirclethrowncolor="cyan" turnoutfillcontrolcircles="yes" turnoutcirclesize="3" turnoutdrawunselectedleg="no" turnoutbx="20.0" turnoutcx="20.0" turnoutwid="10.0" xoverlong="30.0" xoverhwid="10.0" xovershort="10.0" autoblkgenerate="no" redBackground="255" greenBackground="255" blueBackground="255" gridSize="10" gridSize2nd="10" openDispatcher="yes" useDirectTurnoutControl="yes">
+    <layoutTrackDrawingOptions name="Bird Holt" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutTrackDrawingOptionsXml">
+      <mainBallastColor>#000000</mainBallastColor>
+      <mainBallastWidth>0</mainBallastWidth>
+      <mainBlockLineDashPercentageX10>0</mainBlockLineDashPercentageX10>
+      <mainBlockLineWidth>4</mainBlockLineWidth>
+      <mainRailColor>#404040</mainRailColor>
+      <mainRailCount>1</mainRailCount>
+      <mainRailGap>0</mainRailGap>
+      <mainRailWidth>2</mainRailWidth>
+      <mainTieColor>#000000</mainTieColor>
+      <mainTieGap>0</mainTieGap>
+      <mainTieLength>0</mainTieLength>
+      <mainTieWidth>0</mainTieWidth>
+      <sideBallastColor>#000000</sideBallastColor>
+      <sideBallastWidth>0</sideBallastWidth>
+      <sideBlockLineDashPercentageX10>0</sideBlockLineDashPercentageX10>
+      <sideBlockLineWidth>2</sideBlockLineWidth>
+      <sideRailColor>#404040</sideRailColor>
+      <sideRailCount>1</sideRailCount>
+      <sideRailGap>0</sideRailGap>
+      <sideRailWidth>1</sideRailWidth>
+      <sideTieColor>#000000</sideTieColor>
+      <sideTieGap>0</sideTieGap>
+      <sideTieLength>0</sideTieLength>
+      <sideTieWidth>0</sideTieWidth>
+    </layoutTrackDrawingOptions>
+    <BlockContentsIcon blockcontents="Low Out Plat 2 W-E Depart" x="305" y="528" level="4" forcecontroloff="false" hidden="no" positionable="true" showtooltip="true" editable="true" size="12" style="1" red="0" green="0" blue="0" hasBackground="no" justification="left" selectable="no" class="jmri.jmrit.display.configurexml.BlockContentsIconXml" />
+    <BlockContentsIcon blockcontents="Low Out Plat 2 W-E Depart" x="305" y="528" level="4" forcecontroloff="false" hidden="no" positionable="true" showtooltip="true" editable="true" size="12" style="1" red="0" green="0" blue="0" hasBackground="no" justification="left" selectable="no" class="jmri.jmrit.display.configurexml.BlockContentsIconXml" />
+    <BlockContentsIcon blockcontents="Low Out Plat 2 W-E Depart" x="312" y="519" level="4" forcecontroloff="false" hidden="no" positionable="true" showtooltip="true" editable="true" size="12" style="1" red="0" green="0" blue="0" hasBackground="no" justification="left" selectable="no" class="jmri.jmrit.display.configurexml.BlockContentsIconXml" />
+    <BlockContentsIcon blockcontents="Low Out Plat 2 W-E Depart" x="312" y="518" level="4" forcecontroloff="false" hidden="no" positionable="true" showtooltip="true" editable="true" size="12" style="1" red="0" green="0" blue="0" hasBackground="no" justification="left" selectable="no" class="jmri.jmrit.display.configurexml.BlockContentsIconXml" />
+    <BlockContentsIcon blockcontents="Low Out Plat 2 W-E Depart" x="308" y="518" level="4" forcecontroloff="false" hidden="no" positionable="true" showtooltip="true" editable="true" size="12" style="1" red="0" green="0" blue="0" hasBackground="no" justification="left" selectable="no" class="jmri.jmrit.display.configurexml.BlockContentsIconXml" />
+    <BlockContentsIcon blockcontents="Low Out Plat 2 W-E Arrive" x="435" y="520" level="4" forcecontroloff="false" hidden="no" positionable="true" showtooltip="true" editable="true" size="12" style="1" red="0" green="0" blue="0" hasBackground="no" justification="left" selectable="no" class="jmri.jmrit.display.configurexml.BlockContentsIconXml" />
+    <BlockContentsIcon blockcontents="Low Out Plat 2 W-E Depart" x="320" y="520" level="4" forcecontroloff="false" hidden="no" positionable="true" showtooltip="true" editable="true" size="12" style="1" red="0" green="0" blue="0" hasBackground="no" justification="left" selectable="no" class="jmri.jmrit.display.configurexml.BlockContentsIconXml" />
+    <BlockContentsIcon blockcontents="Low Out Plat 2 W-E Depart" x="310" y="520" level="4" forcecontroloff="false" hidden="no" positionable="true" showtooltip="true" editable="true" size="12" style="1" red="0" green="0" blue="0" hasBackground="no" justification="left" selectable="no" class="jmri.jmrit.display.configurexml.BlockContentsIconXml" />
+    <BlockContentsIcon blockcontents="Low Out Plat 2 W-E Depart" x="310" y="520" level="4" forcecontroloff="false" hidden="no" positionable="true" showtooltip="true" editable="true" size="12" style="1" red="0" green="0" blue="0" hasBackground="no" justification="left" selectable="no" class="jmri.jmrit.display.configurexml.BlockContentsIconXml" />
+    <BlockContentsIcon blockcontents="Low Out S/W Curve" x="210" y="500" level="4" forcecontroloff="false" hidden="no" positionable="true" showtooltip="true" editable="true" size="12" style="1" red="0" green="0" blue="0" hasBackground="no" justification="left" selectable="no" class="jmri.jmrit.display.configurexml.BlockContentsIconXml" />
+    <BlockContentsIcon blockcontents="Low Out S/W Curve" x="210" y="500" level="4" forcecontroloff="false" hidden="no" positionable="true" showtooltip="true" editable="true" size="12" style="1" red="0" green="0" blue="0" hasBackground="no" justification="left" selectable="no" class="jmri.jmrit.display.configurexml.BlockContentsIconXml" />
+    <BlockContentsIcon blockcontents="Low Out S/W Curve" x="200" y="510" level="4" forcecontroloff="false" hidden="no" positionable="true" showtooltip="true" editable="true" size="12" style="1" red="0" green="0" blue="0" hasBackground="no" justification="left" selectable="no" class="jmri.jmrit.display.configurexml.BlockContentsIconXml" />
+    <BlockContentsIcon blockcontents="Low Out S/W Curve" x="200" y="510" level="4" forcecontroloff="false" hidden="no" positionable="true" showtooltip="true" editable="true" size="12" style="1" red="0" green="0" blue="0" hasBackground="no" justification="left" selectable="no" class="jmri.jmrit.display.configurexml.BlockContentsIconXml" />
+    <BlockContentsIcon blockcontents="Low Out S/W Curve" x="210" y="500" level="4" forcecontroloff="false" hidden="no" positionable="true" showtooltip="true" editable="true" size="12" style="1" red="0" green="0" blue="0" hasBackground="no" justification="left" selectable="no" class="jmri.jmrit.display.configurexml.BlockContentsIconXml" />
+    <BlockContentsIcon blockcontents="Low Out S/W Curve" x="210" y="500" level="4" forcecontroloff="false" hidden="no" positionable="true" showtooltip="true" editable="true" size="12" style="1" red="0" green="0" blue="0" hasBackground="no" justification="left" selectable="no" class="jmri.jmrit.display.configurexml.BlockContentsIconXml" />
+    <BlockContentsIcon blockcontents="Low Out S/W Curve" x="200" y="500" level="4" forcecontroloff="false" hidden="no" positionable="true" showtooltip="true" editable="true" size="12" style="1" red="0" green="0" blue="0" hasBackground="no" justification="left" selectable="no" class="jmri.jmrit.display.configurexml.BlockContentsIconXml" />
+    <BlockContentsIcon blockcontents="Low Out North Straight" x="170" y="480" level="4" forcecontroloff="false" hidden="no" positionable="true" showtooltip="true" editable="true" size="12" style="1" red="0" green="0" blue="0" hasBackground="no" justification="left" selectable="no" class="jmri.jmrit.display.configurexml.BlockContentsIconXml" />
+    <BlockContentsIcon blockcontents="Low Out N/W Curve" x="200" y="300" level="4" forcecontroloff="false" hidden="no" positionable="true" showtooltip="true" editable="true" size="12" style="1" red="0" green="0" blue="0" hasBackground="no" justification="left" selectable="no" class="jmri.jmrit.display.configurexml.BlockContentsIconXml" />
+    <BlockContentsIcon blockcontents="Low Out N/W Straight" x="240" y="270" level="4" forcecontroloff="false" hidden="no" positionable="true" showtooltip="true" editable="true" size="12" style="1" red="0" green="0" blue="0" hasBackground="no" justification="left" selectable="no" class="jmri.jmrit.display.configurexml.BlockContentsIconXml" />
+    <BlockContentsIcon blockcontents="Low Out North Straight" x="370" y="280" level="4" forcecontroloff="false" hidden="no" positionable="true" showtooltip="true" editable="true" size="12" style="1" red="0" green="0" blue="0" hasBackground="no" justification="left" selectable="no" class="jmri.jmrit.display.configurexml.BlockContentsIconXml" />
+    <BlockContentsIcon blockcontents="Low Out N/E Curve" x="500" y="280" level="4" forcecontroloff="false" hidden="no" positionable="true" showtooltip="true" editable="true" size="12" style="1" red="0" green="0" blue="0" hasBackground="no" justification="left" selectable="no" class="jmri.jmrit.display.configurexml.BlockContentsIconXml" />
+    <BlockContentsIcon blockcontents="Low Out N/E Curve" x="560" y="290" level="4" forcecontroloff="false" hidden="no" positionable="true" showtooltip="true" editable="true" size="12" style="1" red="0" green="0" blue="0" hasBackground="no" justification="left" selectable="no" class="jmri.jmrit.display.configurexml.BlockContentsIconXml" />
+    <BlockContentsIcon blockcontents="Low Out N/E Curve" x="580" y="330" level="4" forcecontroloff="false" hidden="no" positionable="true" showtooltip="true" editable="true" size="12" style="1" red="0" green="0" blue="0" hasBackground="no" justification="left" selectable="no" class="jmri.jmrit.display.configurexml.BlockContentsIconXml" />
+    <BlockContentsIcon blockcontents="Low Out S/E Curve" x="580" y="440" level="4" forcecontroloff="false" hidden="no" positionable="true" showtooltip="true" editable="true" size="12" style="1" red="0" green="0" blue="0" hasBackground="no" justification="left" selectable="no" class="jmri.jmrit.display.configurexml.BlockContentsIconXml" />
+    <BlockContentsIcon blockcontents="Low Out S/E Curve" x="550" y="510" level="4" forcecontroloff="false" hidden="no" positionable="true" showtooltip="true" editable="true" size="12" style="1" red="0" green="0" blue="0" hasBackground="no" justification="left" selectable="no" class="jmri.jmrit.display.configurexml.BlockContentsIconXml" />
+    <layoutturnout ident="TO2" type="LH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="4" xcen="450.0" ycen="281.0" xa="470.0" ya="281.0" xb="430.0" yb="281.0" xc="420.0" yc="290.0" xd="470.0" yd="281.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutLHTurnoutXml" blockname="Low Out N/E Curve" connectaname="T57" connectbname="T7" connectcname="T46" />
+    <layoutturnout ident="TO7" type="RH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="4" xcen="330.0" ycen="310.0" xa="350.0" ya="310.0" xb="310.0" yb="310.0" xc="310.0" yc="300.0" xd="350.0" yd="310.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutRHTurnoutXml" connectaname="T69" connectbname="T70" connectcname="T44" />
+    <layoutturnout ident="TO8" type="RH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="4" xcen="280.0" ycen="280.0" xa="250.0" ya="281.0" xb="310.0" yb="279.0" xc="300.0" yc="290.0" xd="250.0" yd="281.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutRHTurnoutXml" blockname="Low Out N/W Straight" connectaname="T38" connectbname="T7" connectcname="T44" />
+    <layoutturnout ident="TO10" type="LH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="2" xcen="230.0" ycen="361.0" xa="230.0" ya="332.0" xb="230.0" yb="390.0" xc="240.0" yc="381.0" xd="230.0" yd="332.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutLHTurnoutXml" turnoutname="LT10" secondturnoutname="LT9" connectaname="T37" connectbname="T6" connectcname="T16" />
+    <layoutturnout ident="TO6" type="LH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="2" xcen="300.0" ycen="500.0" xa="280.0" ya="500.0" xb="320.0" yb="500.0" xc="320.0" yc="490.0" xd="280.0" yd="500.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutLHTurnoutXml" turnoutname="LT1" blockname="Low Inner S/W Curve" connectaname="T4" connectbname="T52" connectcname="T2" />
+    <layoutturnout ident="TO9" type="LH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="2" xcen="550.0" ycen="361.0" xa="550.0" ya="350.0" xb="550.0" yb="372.0" xc="560.0" yc="380.0" xd="550.0" yd="350.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutLHTurnoutXml" turnoutname="LT12" connectaname="T8" connectbname="T55" connectcname="T68" />
+    <layoutturnout ident="TO11" type="RH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="2" xcen="550.0" ycen="401.0" xa="550.0" ya="372.0" xb="550.0" yb="430.0" xc="540.0" yc="420.0" xd="550.0" yd="372.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutRHTurnoutXml" turnoutname="LT4" connectaname="T55" connectcname="T60" />
+    <layoutturnout ident="TO5" type="LH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="2" xcen="400.0" ycen="471.0" xa="380.0" ya="471.0" xb="420.0" yb="471.0" xc="410.0" yc="461.0" xd="380.0" yd="471.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutLHTurnoutXml" turnoutname="LT2" connectaname="T2" connectbname="T5" connectcname="T53" />
+    <layoutturnout ident="TO12" type="LH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="2" xcen="580.0" ycen="361.0" xa="580.0" ya="342.0" xb="580.0" yb="380.0" xc="590.0" yc="371.0" xd="580.0" yd="342.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutLHTurnoutXml" turnoutname="LT11" blockname="Low Out N/E Curve" connectaname="T63" connectbname="T51" connectcname="T81" />
+    <layoutturnout ident="TO15" type="LH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="4" xcen="280.0" ycen="231.0" xa="260.0" ya="231.0" xb="300.0" yb="231.0" xc="300.0" yc="220.0" xd="260.0" yd="231.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutLHTurnoutXml" turnoutname="LT20" secondturnoutname="LT19" connectaname="T151" connectbname="T40" connectcname="T42" />
+    <layoutturnout ident="TO16" type="LH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="4" xcen="330.0" ycen="201.0" xa="350.0" ya="201.0" xb="310.0" yb="201.0" xc="320.0" yc="210.0" xd="350.0" yd="201.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutLHTurnoutXml" turnoutname="LT19" secondturnoutname="LT20" connectaname="T111" connectbname="T163" connectcname="T42" />
+    <layoutturnout ident="TO13" type="LH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="4" xcen="390.0" ycen="200.0" xa="370.0" ya="200.0" xb="410.0" yb="200.0" xc="400.0" yc="190.0" xd="370.0" yd="200.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutLHTurnoutXml" turnoutname="LT18" secondturnoutname="LT17" connectaname="T111" connectbname="T147" connectcname="T41" />
+    <layoutturnout ident="TO17" type="LH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="4" xcen="430.0" ycen="171.0" xa="450.0" ya="170.0" xb="410.0" yb="172.0" xc="420.0" yc="180.0" xd="450.0" yd="170.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutLHTurnoutXml" turnoutname="LT17" secondturnoutname="LT18" connectaname="T113" connectbname="T19" connectcname="T41" />
+    <layoutturnout ident="TO21" type="RH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="4" xcen="130.0" ycen="390.0" xa="130.0" ya="410.0" xb="130.0" yb="370.0" xc="140.0" yc="370.0" xd="130.0" yd="410.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutRHTurnoutXml" turnoutname="LT24" secondturnoutname="LT23" connectaname="T49" connectbname="T48" connectcname="T10" />
+    <layoutturnout ident="TO20" type="RH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="4" xcen="160.0" ycen="350.0" xa="160.0" ya="330.0" xb="160.0" yb="370.0" xc="140.0" yc="370.0" xd="160.0" yd="330.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutRHTurnoutXml" turnoutname="LT23" secondturnoutname="LT24" connectaname="T150" connectbname="T50" connectcname="T10" />
+    <layoutturnout ident="TO26" type="LH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="4" xcen="130.0" ycen="340.0" xa="130.0" ya="370.0" xb="130.0" yb="310.0" xc="110.0" yc="320.0" xd="130.0" yd="370.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutLHTurnoutXml" turnoutname="LT26" secondturnoutname="LT25" connectaname="T48" connectbname="T34" connectcname="T36" />
+    <layoutturnout ident="TO22" type="LH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="4" xcen="90.0" ycen="300.0" xa="90.0" ya="270.0" xb="90.0" yb="330.0" xc="110.0" yc="320.0" xd="90.0" yd="270.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutLHTurnoutXml" turnoutname="LT25" secondturnoutname="LT26" connectaname="T158" connectbname="T33" connectcname="T36" />
+    <layoutturnout ident="TO1" type="RH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="2" xcen="90.0" ycen="420.0" xa="90.0" ya="400.0" xb="90.0" yb="440.0" xc="80.0" yc="440.0" xd="90.0" yd="400.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutRHTurnoutXml" turnoutname="LT29" secondturnoutname="LT30" connectaname="T33" connectbname="T135" connectcname="T170" />
+    <layoutturnout ident="TO27" type="RH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="2" xcen="50.0" ycen="481.0" xa="50.0" ya="501.0" xb="50.0" yb="461.0" xc="60.0" yc="461.0" xd="50.0" yd="501.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutRHTurnoutXml" turnoutname="LT30" secondturnoutname="LT29" connectaname="T169" connectbname="T171" connectcname="T170" />
+    <layoutturnout ident="TO28" type="LH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="4" xcen="50.0" ycen="591.0" xa="50.0" ya="571.0" xb="50.0" yb="611.0" xc="70.0" yc="610.0" xd="50.0" yd="571.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutLHTurnoutXml" blockname="46" connectaname="T169" connectbname="T172" connectcname="T71" />
+    <layoutturnout ident="TO29" type="LH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="4" xcen="90.0" ycen="581.0" xa="90.0" ya="551.0" xb="90.0" yb="611.0" xc="100.0" yc="591.0" xd="90.0" yd="551.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutLHTurnoutXml" turnoutname="LT28" connectaname="T168" connectbname="T62" connectcname="T25" />
+    <layoutturnout ident="TO30" type="RH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="4" xcen="270.0" ycen="671.0" xa="240.0" ya="671.0" xb="300.0" yb="671.0" xc="290.0" yc="680.0" xd="240.0" yd="671.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutRHTurnoutXml" turnoutname="LT32" blockname="Upper S/W Curve Goods 3" connectaname="T189" connectbname="T193" connectcname="T27" />
+    <layoutturnout ident="TO25" type="RH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="2" xcen="270.0" ycen="621.0" xa="250.00283813476562" ya="621.3368530273438" xb="289.9971618652344" yb="620.6631469726562" xc="290.16558837890625" yc="630.6617431640625" xd="250.00283813476562" yd="621.3368530273438" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutRHTurnoutXml" turnoutname="LT34" secondturnoutname="LT33" blockname="Upper S/W Curve Goods 1" connectaname="T145" connectbname="T188" connectcname="T141" />
+    <layoutturnout ident="TO24" type="RH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="2" xcen="330.0" ycen="651.0" xa="350.0" ya="651.0" xb="310.0" yb="651.0" xc="310.0" yc="641.0" xd="350.0" yd="651.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutRHTurnoutXml" turnoutname="LT33" secondturnoutname="LT34" connectaname="T146" connectbname="T183" connectcname="T141" />
+    <layoutturnout ident="TO23" type="RH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="2" xcen="130.0" ycen="440.0" xa="130.0" ya="420.0" xb="130.0" yb="460.0" xc="110.0" yc="470.0" xd="130.0" yd="420.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutRHTurnoutXml" turnoutname="LT27" connectaname="T49" connectbname="T126" connectcname="T23" />
+    <layoutturnout ident="TO31" type="RH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="4" xcen="310.0" ycen="171.0" xa="330.0" ya="171.0" xb="290.0" yb="171.0" xc="290.0" yc="161.0" xd="330.0" yd="171.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutRHTurnoutXml" turnoutname="LT21" connectaname="T17" connectbname="T162" connectcname="T203" />
+    <layoutturnout ident="TO32" type="RH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="4" xcen="200.0" ycen="171.0" xa="180.0" ya="171.0" xb="220.0" yb="171.0" xc="220.0" yc="181.0" xd="180.0" yd="171.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutRHTurnoutXml" turnoutname="LT16" secondturnoutname="LT15" connectaname="T149" connectbname="T162" connectcname="T194" />
+    <layoutturnout ident="TO33" type="RH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="4" xcen="260.0" ycen="201.0" xa="280.0" ya="201.0" xb="240.0" yb="201.0" xc="240.0" yc="191.0" xd="280.0" yd="201.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutRHTurnoutXml" turnoutname="LT15" secondturnoutname="LT16" connectaname="T163" connectbname="T201" connectcname="T194" />
+    <layoutturnout ident="TO18" type="LH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="2" xcen="350.0" ycen="171.0" xa="330.0" ya="171.0" xb="370.0" yb="171.0" xc="370.0" yc="161.0" xd="330.0" yd="171.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutLHTurnoutXml" turnoutname="LT14" secondturnoutname="LT13" connectaname="T17" connectbname="T19" connectcname="T18" />
+    <layoutturnout ident="TO19" type="LH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="2" xcen="410.0" ycen="141.0" xa="430.0" ya="141.0" xb="390.0" yb="141.0" xc="390.0" yc="151.0" xd="430.0" yd="141.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutLHTurnoutXml" turnoutname="LT13" secondturnoutname="LT14" connectaname="T129" connectbname="T20" connectcname="T18" />
+    <layoutturnout ident="TO3" type="LH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="2" xcen="460.0" ycen="310.0" xa="480.0" ya="309.0" xb="440.0" yb="311.0" xc="440.0" yc="320.0" xd="480.0" yd="309.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutLHTurnoutXml" turnoutname="LT9" secondturnoutname="LT10" connectaname="T43" connectbname="T47" connectcname="T24" />
+    <layoutturnout ident="TO4" type="LH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="4" xcen="380.0" ycen="310.0" xa="360.0" ya="310.0" xb="400.0" yb="310.0" xc="410.0" yc="300.0" xd="360.0" yd="310.0" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutLHTurnoutXml" connectaname="T69" connectbname="T47" connectcname="T46" />
+    <layoutturnout ident="TO14" type="LH_TURNOUT" hidden="no" disabled="no" disableWhenOccupied="no" showtooltip="yes" continuing="2" xcen="430.0" ycen="441.0" xa="414.6791076660156" ya="453.8557434082031" xb="445.3208923339844" yb="428.1442565917969" xc="440.0" yc="411.0" xd="414.6791076660156" yd="453.8557434082031" ver="1" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutLHTurnoutXml" turnoutname="LT3" connectaname="T53" connectbname="T58" connectcname="T59" />
+    <tracksegment ident="T7" blockname="Low Out North Straight" connect1name="TO8" type1="TURNOUT_B" connect2name="TO2" type2="TURNOUT_B" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T38" blockname="Low Out N/W Straight" connect1name="TO8" type1="TURNOUT_A" connect2name="A43" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T55" connect1name="TO11" type1="TURNOUT_A" connect2name="TO9" type2="TURNOUT_B" dashed="no" mainline="no" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T57" blockname="Low Out N/E Curve" connect1name="A55" type1="POS_POINT" connect2name="TO2" type2="TURNOUT_A" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T31" blockname="Low Out West Straight" connect1name="A47" type1="POS_POINT" connect2name="A52" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T2" connect1name="TO5" type1="TURNOUT_A" connect2name="TO6" type2="TURNOUT_C" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T5" blockname="Low Inner Bypass" connect1name="TO5" type1="TURNOUT_B" connect2name="A4" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T77" connect1name="A26" type1="POS_POINT" connect2name="A70" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T78" connect1name="A70" type1="POS_POINT" connect2name="EB3" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml">
+      <decorations>
+        <bumper end="stop" color="#000000" linewidth="8" length="8" />
+      </decorations>
+    </tracksegment>
+    <tracksegment ident="T63" blockname="Low Out N/E Curve" connect1name="A59" type1="POS_POINT" connect2name="TO12" type2="TURNOUT_A" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T80" blockname="Low Out S/E Curve" connect1name="X3" type1="LEVEL_XING_C" connect2name="A75" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T81" blockname="Outer East Gradient" connect1name="TO12" type1="TURNOUT_C" connect2name="A76" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" arc="yes" flip="no" circle="yes" angle="38.65980825409009" hideConLines="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T83" blockname="Low Out Plat 2 W-E Depart" connect1name="A77" type1="POS_POINT" connect2name="A8" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T40" blockname="Platform 4" connect1name="TO15" type1="TURNOUT_B" connect2name="A50" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T42" blockname="44" connect1name="TO15" type1="TURNOUT_C" connect2name="TO16" type2="TURNOUT_C" dashed="no" mainline="no" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T111" connect1name="TO13" type1="TURNOUT_A" connect2name="TO16" type2="TURNOUT_A" dashed="no" mainline="no" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T113" blockname="Platform 2" connect1name="A32" type1="POS_POINT" connect2name="TO17" type2="TURNOUT_A" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T128" blockname="Platform 2" connect1name="A32" type1="POS_POINT" connect2name="EB5" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml">
+      <decorations>
+        <bumper end="stop" color="#000000" linewidth="8" length="8" />
+      </decorations>
+    </tracksegment>
+    <tracksegment ident="T129" blockname="Platform 1" connect1name="TO19" type1="TURNOUT_A" connect2name="EB4" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml">
+      <decorations>
+        <bumper end="stop" color="#000000" linewidth="8" length="8" />
+      </decorations>
+    </tracksegment>
+    <tracksegment ident="T130" blockname="Platform 4" connect1name="A50" type1="POS_POINT" connect2name="EB7" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml">
+      <decorations>
+        <bumper end="stop" color="#000000" linewidth="8" length="8" />
+      </decorations>
+    </tracksegment>
+    <tracksegment ident="T146" blockname="Goods 2" connect1name="TO24" type1="TURNOUT_A" connect2name="EB11" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml">
+      <decorations>
+        <bumper end="stop" color="#000000" linewidth="8" length="8" />
+      </decorations>
+    </tracksegment>
+    <tracksegment ident="T147" blockname="Platform 3" connect1name="TO13" type1="TURNOUT_B" connect2name="A51" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T148" blockname="Platform 3" connect1name="A51" type1="POS_POINT" connect2name="EB6" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml">
+      <decorations>
+        <bumper end="stop" color="#000000" linewidth="8" length="8" />
+      </decorations>
+    </tracksegment>
+    <tracksegment ident="T150" blockname="Upper Inner N/W Curve" connect1name="TO20" type1="TURNOUT_A" connect2name="A136" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T151" blockname="Upper Inner N/W Curve" connect1name="TO15" type1="TURNOUT_A" connect2name="A125" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T155" blockname="Upper Plat 1 to Turntable" connect1name="A140" type1="POS_POINT" connect2name="A139" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T156" blockname="Upper Plat 1 to Turntable" connect1name="A139" type1="POS_POINT" connect2name="A138" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T163" connect1name="TO33" type1="TURNOUT_A" connect2name="TO16" type2="TURNOUT_B" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T168" connect1name="A153" type1="POS_POINT" connect2name="TO29" type2="TURNOUT_A" dashed="no" mainline="no" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T169" blockname="46" connect1name="TO27" type1="TURNOUT_A" connect2name="TO28" type2="TURNOUT_A" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T170" blockname="45" connect1name="TO1" type1="TURNOUT_C" connect2name="TO27" type2="TURNOUT_C" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T171" blockname="Upper W Straight to Turntable" connect1name="TO27" type1="TURNOUT_B" connect2name="A147" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T172" blockname="48" connect1name="EB13" type1="POS_POINT" connect2name="TO28" type2="TURNOUT_B" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml">
+      <decorations>
+        <bumper end="start" color="#000000" linewidth="8" length="8" />
+      </decorations>
+    </tracksegment>
+    <tracksegment ident="T181" blockname="Upper W Straight to Turntable" connect1name="A147" type1="POS_POINT" connect2name="A159" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T158" blockname="Upper Outer N/W Curve" connect1name="TO22" type1="TURNOUT_A" connect2name="A158" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T126" blockname="Outer South Gradient" connect1name="A122" type1="POS_POINT" connect2name="TO23" type2="TURNOUT_B" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T145" blockname="Upper S/W Curve Goods 1" connect1name="A105" type1="POS_POINT" connect2name="TO25" type2="TURNOUT_A" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T193" blockname="Goods 3" connect1name="TO30" type1="TURNOUT_B" connect2name="EB10" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml">
+      <decorations>
+        <bumper end="stop" color="#000000" linewidth="8" length="8" />
+      </decorations>
+    </tracksegment>
+    <tracksegment ident="T141" connect1name="TO25" type1="TURNOUT_C" connect2name="TO24" type2="TURNOUT_C" dashed="no" mainline="no" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T183" blockname="Upper S/W Curve Goods 2" connect1name="TO24" type1="TURNOUT_B" connect2name="A124" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T188" blockname="Goods 1" connect1name="TO25" type1="TURNOUT_B" connect2name="EB12" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml">
+      <decorations>
+        <bumper end="stop" color="#000000" linewidth="8" length="8" />
+      </decorations>
+    </tracksegment>
+    <tracksegment ident="T16" connect1name="TO10" type1="TURNOUT_C" connect2name="A31" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T26" connect1name="A31" type1="POS_POINT" connect2name="A37" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" arc="yes" flip="yes" circle="yes" angle="118.83967162198304" hideConLines="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T28" blockname="Upper W Straight to Turntable" connect1name="TUR1" type1="TURNTABLE_RAY_3" connect2name="A159" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T197" blockname="Upper North to Turntable" connect1name="TUR1" type1="TURNTABLE_RAY_0" connect2name="A168" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T198" blockname="Upper North to Turntable" connect1name="EB8" type1="POS_POINT" connect2name="A168" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml">
+      <decorations>
+        <bumper end="start" color="#000000" linewidth="8" length="8" />
+      </decorations>
+    </tracksegment>
+    <tracksegment ident="T199" blockname="Upper Plat 1 to Turntable" connect1name="TUR1" type1="TURNTABLE_RAY_1" connect2name="A140" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T135" connect1name="TO1" type1="TURNOUT_B" connect2name="A153" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T187" blockname="Upper Plat 2 to Turntable" connect1name="TUR1" type1="TURNTABLE_RAY_2" connect2name="A170" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T202" blockname="Upper Plat 2 to Turntable" connect1name="A170" type1="POS_POINT" connect2name="A161" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T203" blockname="Upper Plat 2 to Turntable" connect1name="A104" type1="POS_POINT" connect2name="TO31" type2="TURNOUT_C" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T204" blockname="Upper Plat 2 to Turntable" connect1name="A161" type1="POS_POINT" connect2name="A104" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T149" blockname="Upper Outer N/W Curve" connect1name="TO32" type1="TURNOUT_A" connect2name="A154" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T162" connect1name="TO32" type1="TURNOUT_B" connect2name="TO31" type2="TURNOUT_B" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T194" connect1name="TO32" type1="TURNOUT_C" connect2name="TO33" type2="TURNOUT_C" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T201" connect1name="TO33" type1="TURNOUT_B" connect2name="A142" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T189" blockname="Upper S/W Curve Goods 3" connect1name="TO30" type1="TURNOUT_A" connect2name="A40" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T21" connect1name="A37" type1="POS_POINT" connect2name="A41" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" arc="yes" flip="no" circle="yes" angle="76.15930450834439" hideConLines="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T17" connect1name="TO18" type1="TURNOUT_A" connect2name="TO31" type2="TURNOUT_A" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T18" blockname="43" connect1name="TO18" type1="TURNOUT_C" connect2name="TO19" type2="TURNOUT_C" dashed="no" mainline="no" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T19" connect1name="TO18" type1="TURNOUT_B" connect2name="TO17" type2="TURNOUT_B" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T20" connect1name="TO19" type1="TURNOUT_B" connect2name="A138" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T25" blockname="Upper S/W Curve Goods 2" connect1name="TO29" type1="TURNOUT_C" connect2name="A124" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" arc="yes" flip="yes" circle="yes" angle="88.09084756700362" hideConLines="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T11" blockname="Low Inner Plat 1" connect1name="A21" type1="POS_POINT" connect2name="A66" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" arc="yes" flip="yes" circle="yes" angle="86.82016988013578" hideConLines="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T35" blockname="Low Out N/W Curve" connect1name="A47" type1="POS_POINT" connect2name="A43" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" arc="yes" flip="no" circle="yes" angle="90.0" hideConLines="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T37" blockname="Low Inner N/W Curve" connect1name="A27" type1="POS_POINT" connect2name="TO10" type2="TURNOUT_A" dashed="no" mainline="yes" hidden="no" arc="yes" flip="yes" circle="yes" angle="90.0" hideConLines="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T39" blockname="Low Out N/E Curve" connect1name="A55" type1="POS_POINT" connect2name="A59" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" arc="yes" flip="no" circle="yes" angle="90.0" hideConLines="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T43" blockname="10" connect1name="TO3" type1="TURNOUT_A" connect2name="A16" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T24" connect1name="A41" type1="POS_POINT" connect2name="TO3" type2="TURNOUT_C" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T47" blockname="Low Inner North Straight" connect1name="TO4" type1="TURNOUT_B" connect2name="TO3" type2="TURNOUT_B" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T61" blockname="Upper S/W Curve Goods 1" connect1name="A128" type1="POS_POINT" connect2name="A105" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" arc="yes" flip="yes" circle="yes" angle="90.0" hideConLines="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T62" blockname="Upper S/W Curve Goods 3" connect1name="A40" type1="POS_POINT" connect2name="TO29" type2="TURNOUT_B" dashed="no" mainline="yes" hidden="no" arc="yes" flip="no" circle="yes" angle="90.0" hideConLines="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T64" blockname="Upper Outer N/W Curve" connect1name="A158" type1="POS_POINT" connect2name="A154" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" arc="yes" flip="no" circle="yes" angle="78.03289762341504" hideConLines="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T65" blockname="Upper Middle N/W Curve" connect1name="A29" type1="POS_POINT" connect2name="A142" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T66" blockname="Upper Middle N/W Curve" connect1name="A29" type1="POS_POINT" connect2name="A144" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" arc="yes" flip="yes" circle="yes" angle="90.0" hideConLines="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T67" blockname="Upper Inner N/W Curve" connect1name="A136" type1="POS_POINT" connect2name="A125" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" arc="yes" flip="no" circle="yes" angle="90.0" hideConLines="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T86" blockname="Upper West Straight" connect1name="A100" type1="POS_POINT" connect2name="A96" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" arc="yes" flip="yes" circle="yes" angle="90.0" hideConLines="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T45" blockname="Outer S/E Gradient" connect1name="A76" type1="POS_POINT" connect2name="A115" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" arc="yes" flip="no" circle="yes" angle="97.22252024033517" hideConLines="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T54" blockname="Outer Gradient" connect1name="X3" type1="LEVEL_XING_D" connect2name="A5" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" arc="yes" flip="no" circle="yes" angle="52.281745179796914" hideConLines="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T53" connect1name="TO14" type1="TURNOUT_A" connect2name="TO5" type2="TURNOUT_C" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T58" connect1name="TO14" type1="TURNOUT_B" connect2name="A26" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T59" connect1name="EB2" type1="POS_POINT" connect2name="TO14" type2="TURNOUT_C" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml">
+      <decorations>
+        <bumper end="start" color="#000000" linewidth="8" length="8" />
+      </decorations>
+    </tracksegment>
+    <tracksegment ident="T60" blockname="16" connect1name="TO11" type1="TURNOUT_C" connect2name="A4" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" arc="yes" flip="no" circle="yes" angle="90.0" hideConLines="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T3" blockname="Inner S/W Gradient" connect1name="A5" type1="POS_POINT" connect2name="A93" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" arc="yes" flip="no" circle="yes" angle="52.281745179796914" hideConLines="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T4" blockname="Low Inner S/W Curve" connect1name="A6" type1="POS_POINT" connect2name="TO6" type2="TURNOUT_A" dashed="no" mainline="yes" hidden="no" arc="yes" flip="yes" circle="yes" angle="90.0" hideConLines="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T6" blockname="Low Inner W Straight" connect1name="A6" type1="POS_POINT" connect2name="TO10" type2="TURNOUT_B" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T8" blockname="10" connect1name="A16" type1="POS_POINT" connect2name="TO9" type2="TURNOUT_A" dashed="no" mainline="yes" hidden="no" arc="yes" flip="no" circle="yes" angle="90.0" hideConLines="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T10" connect1name="TO20" type1="TURNOUT_C" connect2name="TO21" type2="TURNOUT_C" dashed="no" mainline="no" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T13" blockname="Low Out Plat 2 W-E Arrive" connect1name="A8" type1="POS_POINT" connect2name="A3" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T15" blockname="Low Out S/E Curve" connect1name="A3" type1="POS_POINT" connect2name="A75" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" arc="yes" flip="yes" circle="yes" angle="90.0" hideConLines="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T14" blockname="Low Out S/W Curve" connect1name="A52" type1="POS_POINT" connect2name="A77" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" arc="yes" flip="yes" circle="yes" angle="90.0" hideConLines="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T27" connect1name="TO30" type1="TURNOUT_C" connect2name="A10" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T29" blockname="Goods 4" connect1name="A10" type1="POS_POINT" connect2name="EB9" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T30" blockname="Outer South Gradient" connect1name="A122" type1="POS_POINT" connect2name="A11" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" arc="yes" flip="yes" circle="yes" angle="90.0" hideConLines="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T32" blockname="Inner S Gradient" connect1name="A93" type1="POS_POINT" connect2name="A96" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T33" blockname="Upper Out W Straight" connect1name="TO22" type1="TURNOUT_B" connect2name="TO1" type2="TURNOUT_A" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T34" blockname="Upper Middle N/W Curve" connect1name="A144" type1="POS_POINT" connect2name="TO26" type2="TURNOUT_B" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T36" connect1name="TO26" type1="TURNOUT_C" connect2name="TO22" type2="TURNOUT_C" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T41" connect1name="TO17" type1="TURNOUT_C" connect2name="TO13" type2="TURNOUT_C" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T44" connect1name="TO7" type1="TURNOUT_C" connect2name="TO8" type2="TURNOUT_C" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T46" connect1name="TO2" type1="TURNOUT_C" connect2name="TO4" type2="TURNOUT_C" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T48" connect1name="TO26" type1="TURNOUT_A" connect2name="TO21" type2="TURNOUT_B" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T49" connect1name="TO21" type1="TURNOUT_A" connect2name="TO23" type2="TURNOUT_A" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T50" blockname="Upper West Straight" connect1name="A100" type1="POS_POINT" connect2name="TO20" type2="TURNOUT_B" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T51" connect1name="X3" type1="LEVEL_XING_A" connect2name="TO12" type2="TURNOUT_B" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T68" connect1name="X3" type1="LEVEL_XING_B" connect2name="TO9" type2="TURNOUT_C" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T69" connect1name="TO7" type1="TURNOUT_A" connect2name="TO4" type2="TURNOUT_A" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T70" connect1name="A27" type1="POS_POINT" connect2name="TO7" type2="TURNOUT_B" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T52" blockname="Low Inner Plat 1" connect1name="A21" type1="POS_POINT" connect2name="TO6" type2="TURNOUT_B" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T71" blockname="47" connect1name="TO28" type1="TURNOUT_C" connect2name="EB14" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T22" blockname="Outer South Gradient" connect1name="A11" type1="POS_POINT" connect2name="A115" type2="POS_POINT" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <tracksegment ident="T23" blockname="Upper S/W Curve Goods 1" connect1name="A128" type1="POS_POINT" connect2name="TO23" type2="TURNOUT_C" dashed="no" mainline="yes" hidden="no" class="jmri.jmrit.display.layoutEditor.configurexml.TrackSegmentXml" />
+    <positionablepoint ident="A16" type="ANCHOR" x="510.0" y="310.0" connect1name="T43" connect2name="T8" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A27" type="ANCHOR" x="260.0" y="311.0" connect1name="T37" connect2name="T70" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A37" type="ANCHOR" x="341.0" y="374.0" connect1name="T21" connect2name="T26" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A41" type="ANCHOR" x="410.0" y="321.0" connect1name="T21" connect2name="T24" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A43" type="ANCHOR" x="230.0" y="281.0" connect1name="T38" connect2name="T35" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A47" type="ANCHOR" x="190.0" y="321.0" connect1name="T31" connect2name="T35" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A21" type="ANCHOR" x="490.0" y="500.0" connect1name="T11" connect2name="T52" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A55" type="ANCHOR" x="530.0" y="281.0" connect1name="T57" connect2name="T39" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A52" type="ANCHOR" x="190.0" y="451.0" connect1name="T31" connect2name="T14" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A59" type="ANCHOR" x="580.0" y="321.0" connect1name="T63" connect2name="T39" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A4" type="ANCHOR" x="480.0" y="471.0" connect1name="T5" connect2name="T60" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A26" type="ANCHOR" x="490.0" y="401.0" connect1name="T77" connect2name="T58" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A70" type="ANCHOR" x="510.0" y="381.0" connect1name="T77" connect2name="T78" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="EB3" type="END_BUMPER" x="530.0" y="361.0" connect1name="T78" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A75" type="ANCHOR" x="580.0" y="461.0" connect1name="T80" connect2name="T15" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A76" type="ANCHOR" x="630.0" y="421.0" connect1name="T81" connect2name="T45" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A77" type="ANCHOR" x="250.0" y="531.0" connect1name="T83" connect2name="T14" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A8" type="ANCHOR" x="360.0" y="530.0" connect1name="T83" connect2name="T13" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A93" type="ANCHOR" x="480.0" y="560.0" connect1name="T3" connect2name="T32" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A96" type="ANCHOR" x="220.0" y="561.0" connect1name="T86" connect2name="T32" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A100" type="ANCHOR" x="160.0" y="501.0" connect1name="T86" connect2name="T50" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A115" type="ANCHOR" x="480.0" y="580.0" connect1name="T45" connect2name="T22" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A122" type="ANCHOR" x="130.0" y="501.0" connect1name="T126" connect2name="T30" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A50" type="ANCHOR" x="500.0" y="231.0" connect1name="T40" connect2name="T130" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A51" type="ANCHOR" x="500.0" y="201.0" connect1name="T147" connect2name="T148" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="EB7" type="END_BUMPER" x="660.0" y="231.0" connect1name="T130" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="EB6" type="END_BUMPER" x="660.0" y="201.0" connect1name="T148" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="EB5" type="END_BUMPER" x="660.0" y="171.0" connect1name="T128" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="EB4" type="END_BUMPER" x="660.0" y="141.0" connect1name="T129" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A125" type="ANCHOR" x="190.0" y="231.0" connect1name="T151" connect2name="T67" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A128" type="ANCHOR" x="110.0" y="550.0" connect1name="T61" connect2name="T23" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="EB12" type="END_BUMPER" x="640.0" y="621.0" connect1name="T188" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="EB11" type="END_BUMPER" x="640.0" y="651.0" connect1name="T146" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A136" type="ANCHOR" x="160.0" y="261.0" connect1name="T150" connect2name="T67" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A138" type="ANCHOR" x="370.0" y="141.0" connect1name="T156" connect2name="T20" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A139" type="ANCHOR" x="310.0" y="131.0" connect1name="T155" connect2name="T156" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A140" type="ANCHOR" x="238.0" y="108.0" connect1name="T155" connect2name="T199" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A142" type="ANCHOR" x="200.0" y="201.0" connect1name="T201" connect2name="T65" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A144" type="ANCHOR" x="130.0" y="210.0" connect1name="T66" connect2name="T34" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A147" type="ANCHOR" x="59.0" y="217.0" connect1name="T171" connect2name="T181" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="EB14" type="END_BUMPER" x="70.0" y="681.0" connect1name="T71" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="EB13" type="END_BUMPER" x="50.0" y="681.0" connect1name="T172" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A153" type="ANCHOR" x="89.0" y="571.0" connect1name="T168" connect2name="T135" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A154" type="ANCHOR" x="143.0" y="169.0" connect1name="T149" connect2name="T64" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A158" type="ANCHOR" x="90.0" y="221.0" connect1name="T158" connect2name="T64" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A159" type="ANCHOR" x="60.0" y="136.0" connect1name="T181" connect2name="T28" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A105" type="ANCHOR" x="190.0" y="620.0" connect1name="T145" connect2name="T61" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A124" type="ANCHOR" x="190.0" y="651.0" connect1name="T183" connect2name="T25" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="EB10" type="END_BUMPER" x="640.0" y="671.0" connect1name="T193" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="EB9" type="END_BUMPER" x="640.0" y="691.0" connect1name="T29" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A31" type="ANCHOR" x="259.0" y="400.0" connect1name="T16" connect2name="T26" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="EB8" type="END_BUMPER" x="189.0" y="50.0" connect1name="T198" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A168" type="ANCHOR" x="141.0" y="52.0" connect1name="T197" connect2name="T198" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A104" type="ANCHOR" x="260.0" y="150.0" connect1name="T203" connect2name="T204" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A161" type="ANCHOR" x="217.0" y="141.0" connect1name="T202" connect2name="T204" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A170" type="ANCHOR" x="160.0" y="129.0" connect1name="T187" connect2name="T202" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A40" type="ANCHOR" x="160.0" y="671.0" connect1name="T189" connect2name="T62" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A66" type="ANCHOR" x="550.0" y="430.0" connect1name="T11" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A32" type="ANCHOR" x="470.0" y="171.0" connect1name="T113" connect2name="T128" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A29" type="ANCHOR" x="150.0" y="201.0" connect1name="T65" connect2name="T66" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="EB2" type="END_BUMPER" x="460.0" y="379.0" connect1name="T59" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A5" type="ANCHOR" x="574.1091918945312" y="519.94677734375" connect1name="T54" connect2name="T3" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A6" type="ANCHOR" x="230.0" y="450.0" connect1name="T4" connect2name="T6" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A3" type="ANCHOR" x="504.0" y="529.0" connect1name="T13" connect2name="T15" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A10" type="ANCHOR" x="306.0" y="689.0" connect1name="T27" connect2name="T29" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <positionablepoint ident="A11" type="ANCHOR" x="210.0" y="581.0" connect1name="T30" connect2name="T22" class="jmri.jmrit.display.layoutEditor.configurexml.PositionablePointXml" />
+    <levelxing ident="X3" blocknameac="Low Out N/E Curve" blocknamebd="Low Inner N/E Curve" connectaname="T51" connectbname="T68" connectcname="T80" connectdname="T54" xcen="580.0" ycen="401.0" xa="580.0" ya="390.0" xb="570.0" yb="390.0" class="jmri.jmrit.display.layoutEditor.configurexml.LevelXingXml" />
+    <layoutturntable ident="TUR1" radius="25.0" xcen="90.0" ycen="91.0" turnoutControlled="yes" class="jmri.jmrit.display.layoutEditor.configurexml.LayoutTurntableXml">
+      <raytrack angle="-303.6900634765625" connectname="T197" index="0" />
+      <raytrack angle="-270.0" connectname="T199" index="1" />
+      <raytrack angle="-236.3099365234375" connectname="T187" index="2" />
+      <raytrack angle="-146.3099365234375" connectname="T28" index="3" />
+    </layoutturntable>
+  </LayoutEditor>
+  <filehistory>
+    <operation>
+      <type>app</type>
+      <date>Sun Dec 27 14:34:45 GMT 2026</date>
+      <filename>PanelPro (v5.16.0)</filename>
+    </operation>
+    <operation>
+      <type>Load OK</type>
+      <date>Sun Dec 27 14:35:06 GMT 2026</date>
+      <filename>/home/pi/JMRI_UserFiles/panels/My Railway.xml</filename>
+      <filehistory>
+        <operation>
+          <type>app</type>
+          <date>Sun Dec 27 14:17:56 GMT 2026</date>
+          <filename>PanelPro (v5.16.0)</filename>
+        </operation>
+        <operation>
+          <type>Load OK</type>
+          <date>Sun Dec 27 14:18:17 GMT 2026</date>
+          <filename>/home/pi/JMRI_UserFiles/panels/My Railway.xml</filename>
+          <filehistory>
+            <operation>
+              <type>app</type>
+              <date>Sun Dec 27 12:44:53 GMT 2026</date>
+              <filename>PanelPro (v5.16.0)</filename>
+            </operation>
+            <operation>
+              <type>Load OK</type>
+              <date>Sun Dec 27 12:45:41 GMT 2026</date>
+              <filename>/home/pi/JMRI_UserFiles/panels/My Railway.xml</filename>
+              <filehistory>
+                <operation>
+                  <type>app</type>
+                  <date>Sun Dec 27 12:03:11 GMT 2026</date>
+                  <filename>PanelPro (v5.16.0)</filename>
+                </operation>
+                <operation>
+                  <type>Load OK</type>
+                  <date>Sun Dec 27 12:14:07 GMT 2026</date>
+                  <filename>/home/pi/JMRI_UserFiles/panels/My Railway.xml</filename>
+                  <filehistory>
+                    <operation>
+                      <type>app</type>
+                      <date>Sun Nov 29 15:09:19 GMT 2026</date>
+                      <filename>PanelPro (v5.16.0)</filename>
+                    </operation>
+                    <operation>
+                      <type>Load OK</type>
+                      <date>Sun Nov 29 15:09:49 GMT 2026</date>
+                      <filename>/home/pi/JMRI_UserFiles/panels/My Railway.xml</filename>
+                      <filehistory>
+                        <operation>
+                          <type>app</type>
+                          <date>Sat Nov 28 11:39:21 GMT 2026</date>
+                          <filename>PanelPro (v5.16.0)</filename>
+                        </operation>
+                        <operation>
+                          <type>Load OK</type>
+                          <date>Sat Nov 28 11:39:43 GMT 2026</date>
+                          <filename>/home/pi/JMRI_UserFiles/panels/My Railway.xml</filename>
+                        </operation>
+                        <operation>
+                          <type>Store</type>
+                          <date>Sat Nov 28 11:47:20 GMT 2026</date>
+                          <filename>/home/pi/JMRI_UserFiles/panels/My Railway.xml</filename>
+                        </operation>
+                      </filehistory>
+                    </operation>
+                    <operation>
+                      <type>Store</type>
+                      <date>Sun Dec 20 12:55:41 GMT 2026</date>
+                      <filename>/home/pi/JMRI_UserFiles/panels/My Railway.xml</filename>
+                    </operation>
+                  </filehistory>
+                </operation>
+                <operation>
+                  <type>Store</type>
+                  <date>Sun Dec 27 12:44:15 GMT 2026</date>
+                  <filename>/home/pi/JMRI_UserFiles/panels/My Railway.xml</filename>
+                </operation>
+              </filehistory>
+            </operation>
+            <operation>
+              <type>Store</type>
+              <date>Sun Dec 27 14:17:44 GMT 2026</date>
+              <filename>/home/pi/JMRI_UserFiles/panels/My Railway.xml</filename>
+            </operation>
+          </filehistory>
+        </operation>
+        <operation>
+          <type>Store</type>
+          <date>Sun Dec 27 14:34:35 GMT 2026</date>
+          <filename>/home/pi/JMRI_UserFiles/panels/My Railway.xml</filename>
+        </operation>
+      </filehistory>
+    </operation>
+    <operation>
+      <type>Store</type>
+      <date>Sun Dec 27 15:01:23 GMT 2026</date>
+      <filename>/home/pi/JMRI_UserFiles/panels/My Railway.xml</filename>
+    </operation>
+  </filehistory>
+  <!--Written by JMRI version 5.16+R909e15189e on Sun Dec 27 15:01:23 GMT 2026-->
+</layout-config>

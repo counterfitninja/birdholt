@@ -1,0 +1,950 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="/xml/XSLT/panelfile-4-19-2.xsl" type="text/xsl"?>
+<layout-config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://jmri.org/xml/schema/layout-4-19-2.xsd">
+  <jmriversion>
+    <major>4</major>
+    <minor>26</minor>
+    <test>0</test>
+    <modifier />
+  </jmriversion>
+  <sensors class="jmri.jmrix.internal.configurexml.InternalSensorManagerXml">
+    <defaultInitialState>unknown</defaultInitialState>
+    <sensor inverted="false">
+      <systemName>ISCLOCKRUNNING</systemName>
+    </sensor>
+  </sensors>
+  <turnouts class="jmri.jmrix.loconet.configurexml.LnTurnoutManagerXml">
+    <operations automate="false">
+      <operation name="NoFeedback" class="jmri.configurexml.turnoutoperations.NoFeedbackTurnoutOperationXml" interval="300" maxtries="2" />
+      <operation name="Raw" class="jmri.configurexml.turnoutoperations.RawTurnoutOperationXml" interval="300" maxtries="1" />
+      <operation name="Sensor" class="jmri.configurexml.turnoutoperations.SensorTurnoutOperationXml" interval="300" maxtries="3" />
+    </operations>
+    <defaultclosedspeed>Normal</defaultclosedspeed>
+    <defaultthrownspeed>Restricted</defaultthrownspeed>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT201</systemName>
+    </turnout>
+    <turnout feedback="MONITORING" inverted="false" automate="Off">
+      <systemName>LT300</systemName>
+    </turnout>
+  </turnouts>
+  <turnouts class="jmri.jmrix.internal.configurexml.InternalTurnoutManagerXml">
+    <operations automate="false">
+      <operation name="NoFeedback" class="jmri.configurexml.turnoutoperations.NoFeedbackTurnoutOperationXml" interval="300" maxtries="2" />
+      <operation name="Raw" class="jmri.configurexml.turnoutoperations.RawTurnoutOperationXml" interval="300" maxtries="1" />
+      <operation name="Sensor" class="jmri.configurexml.turnoutoperations.SensorTurnoutOperationXml" interval="300" maxtries="3" />
+    </operations>
+    <defaultclosedspeed>Normal</defaultclosedspeed>
+    <defaultthrownspeed>Restricted</defaultthrownspeed>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT1</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT2</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT3</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT4</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT5</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT6</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT7</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT8</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT9</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT10</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT11</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT12</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT13</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT14</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT15</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT16</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT17</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT18</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT19</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT20</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT21</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT22</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT23</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT24</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT25</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT26</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT27</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT28</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT29</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT30</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT31</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT32</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT33</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT34</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT35</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT36</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT37</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT38</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT39</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT40</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT41</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT42</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT43</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT44</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT45</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT46</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT47</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT48</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT49</systemName>
+    </turnout>
+    <turnout feedback="DIRECT" inverted="false" automate="Off">
+      <systemName>IT50</systemName>
+    </turnout>
+  </turnouts>
+  <memories class="jmri.managers.configurexml.DefaultMemoryManagerXml">
+    <memory value="1:23 PM">
+      <systemName>IMCURRENTTIME</systemName>
+    </memory>
+    <memory value="1.0">
+      <systemName>IMRATEFACTOR</systemName>
+    </memory>
+  </memories>
+  <blocks class="jmri.configurexml.BlockManagerXml">
+    <defaultspeed>Normal</defaultspeed>
+    <block systemName="IB1">
+      <systemName>IB1</systemName>
+      <userName>AUTOBLK:1</userName>
+    </block>
+    <block systemName="IB2">
+      <systemName>IB2</systemName>
+      <userName>AUTOBLK:2</userName>
+    </block>
+    <block systemName="IB3">
+      <systemName>IB3</systemName>
+      <userName>AUTOBLK:3</userName>
+    </block>
+    <block systemName="IB4">
+      <systemName>IB4</systemName>
+      <userName>AUTOBLK:4</userName>
+    </block>
+    <block systemName="IB5">
+      <systemName>IB5</systemName>
+      <userName>AUTOBLK:5</userName>
+    </block>
+    <block systemName="IB6">
+      <systemName>IB6</systemName>
+      <userName>AUTOBLK:6</userName>
+    </block>
+    <block systemName="IB7">
+      <systemName>IB7</systemName>
+      <userName>AUTOBLK:7</userName>
+    </block>
+    <block systemName="IB8">
+      <systemName>IB8</systemName>
+      <userName>AUTOBLK:8</userName>
+    </block>
+    <block systemName="IB9">
+      <systemName>IB9</systemName>
+      <userName>AUTOBLK:9</userName>
+    </block>
+    <block systemName="IB10">
+      <systemName>IB10</systemName>
+      <userName>AUTOBLK:10</userName>
+    </block>
+    <block systemName="IB11">
+      <systemName>IB11</systemName>
+      <userName>AUTOBLK:11</userName>
+    </block>
+    <block systemName="IB12">
+      <systemName>IB12</systemName>
+      <userName>AUTOBLK:12</userName>
+    </block>
+    <block systemName="IB13">
+      <systemName>IB13</systemName>
+      <userName>AUTOBLK:13</userName>
+    </block>
+    <block systemName="IB14">
+      <systemName>IB14</systemName>
+      <userName>AUTOBLK:14</userName>
+    </block>
+    <block systemName="IB15">
+      <systemName>IB15</systemName>
+      <userName>AUTOBLK:15</userName>
+    </block>
+    <block systemName="IB1" length="0.0" curve="0">
+      <systemName>IB1</systemName>
+      <userName>AUTOBLK:1</userName>
+      <permissive>no</permissive>
+      <path todir="32" fromdir="16" block="IB2" />
+    </block>
+    <block systemName="IB2" length="0.0" curve="0">
+      <systemName>IB2</systemName>
+      <userName>AUTOBLK:2</userName>
+      <permissive>no</permissive>
+      <path todir="16" fromdir="32" block="IB1" />
+      <path todir="32" fromdir="16" block="IB14" />
+    </block>
+    <block systemName="IB3" length="0.0" curve="0">
+      <systemName>IB3</systemName>
+      <userName>AUTOBLK:3</userName>
+      <permissive>no</permissive>
+    </block>
+    <block systemName="IB4" length="0.0" curve="0">
+      <systemName>IB4</systemName>
+      <userName>AUTOBLK:4</userName>
+      <permissive>no</permissive>
+    </block>
+    <block systemName="IB5" length="0.0" curve="0">
+      <systemName>IB5</systemName>
+      <userName>AUTOBLK:5</userName>
+      <permissive>no</permissive>
+      <path todir="160" fromdir="80" block="IB8" />
+    </block>
+    <block systemName="IB6" length="0.0" curve="0">
+      <systemName>IB6</systemName>
+      <userName>AUTOBLK:6</userName>
+      <permissive>no</permissive>
+      <path todir="80" fromdir="160" block="IB9" />
+      <path todir="64" fromdir="128" block="IB15" />
+    </block>
+    <block systemName="IB7" length="0.0" curve="0">
+      <systemName>IB7</systemName>
+      <userName>AUTOBLK:7</userName>
+      <permissive>no</permissive>
+      <path todir="64" fromdir="128" block="IB8" />
+    </block>
+    <block systemName="IB8" length="0.0" curve="0">
+      <systemName>IB8</systemName>
+      <userName>AUTOBLK:8</userName>
+      <permissive>no</permissive>
+      <path todir="80" fromdir="160" block="IB5" />
+      <path todir="128" fromdir="64" block="IB7" />
+    </block>
+    <block systemName="IB9" length="0.0" curve="0">
+      <systemName>IB9</systemName>
+      <userName>AUTOBLK:9</userName>
+      <permissive>no</permissive>
+      <path todir="160" fromdir="80" block="IB6" />
+    </block>
+    <block systemName="IB10" length="0.0" curve="0">
+      <systemName>IB10</systemName>
+      <userName>AUTOBLK:10</userName>
+      <permissive>no</permissive>
+      <path todir="160" fromdir="80" block="IB12" />
+      <path todir="32" fromdir="16" block="IB13" />
+      <path todir="16" fromdir="32" block="IB14" />
+    </block>
+    <block systemName="IB11" length="0.0" curve="0">
+      <systemName>IB11</systemName>
+      <userName>AUTOBLK:11</userName>
+      <permissive>no</permissive>
+      <path todir="16" fromdir="32" block="IB12" />
+    </block>
+    <block systemName="IB12" length="0.0" curve="0">
+      <systemName>IB12</systemName>
+      <userName>AUTOBLK:12</userName>
+      <permissive>no</permissive>
+      <path todir="80" fromdir="160" block="IB10" />
+      <path todir="32" fromdir="16" block="IB11" />
+    </block>
+    <block systemName="IB13" length="0.0" curve="0">
+      <systemName>IB13</systemName>
+      <userName>AUTOBLK:13</userName>
+      <permissive>no</permissive>
+      <path todir="16" fromdir="32" block="IB10" />
+    </block>
+    <block systemName="IB14" length="0.0" curve="0">
+      <systemName>IB14</systemName>
+      <userName>AUTOBLK:14</userName>
+      <permissive>no</permissive>
+      <path todir="16" fromdir="32" block="IB2" />
+      <path todir="32" fromdir="16" block="IB10" />
+    </block>
+    <block systemName="IB15" length="0.0" curve="0">
+      <systemName>IB15</systemName>
+      <userName>AUTOBLK:15</userName>
+      <permissive>no</permissive>
+      <path todir="128" fromdir="64" block="IB6" />
+    </block>
+  </blocks>
+  <signalmastlogics class="jmri.managers.configurexml.DefaultSignalMastLogicManagerXml">
+    <logicDelay>500</logicDelay>
+  </signalmastlogics>
+  <timebase class="jmri.jmrit.simpleclock.configurexml.SimpleTimebaseXml" time="Thu Dec 30 13:05:44 GMT 2021" rate="1.0" startrate="1.0" run="yes" master="yes" sync="no" correct="no" display="no" startstopped="no" startrunning="yes" startsettime="no" startclockoption="0" showbutton="no" startsetrate="yes" />
+  <filehistory>
+    <operation>
+      <type>app</type>
+      <date>Wed Jan 26 11:35:27 GMT 2022</date>
+      <filename>JMRI program</filename>
+    </operation>
+    <operation>
+      <type>Load OK</type>
+      <date>Wed Jan 26 11:36:03 GMT 2022</date>
+      <filename>/home/pi/JMRI_UserFiles/panels/My%20Railway.xml</filename>
+      <filehistory>
+        <operation>
+          <type>app</type>
+          <date>Sat Jan 08 10:46:07 GMT 2022</date>
+          <filename>JMRI program</filename>
+        </operation>
+        <operation>
+          <type>Load OK</type>
+          <date>Sat Jan 08 10:48:08 GMT 2022</date>
+          <filename>/C:/Users/keith/JMRI/My_Railway.jmri/backupPanels/My%20Railway%202.xml</filename>
+          <filehistory>
+            <operation>
+              <type>app</type>
+              <date>Sun Jan 02 14:49:19 GMT 2022</date>
+              <filename>JMRI program</filename>
+            </operation>
+            <operation>
+              <type>Load OK</type>
+              <date>Sun Jan 02 14:49:47 GMT 2022</date>
+              <filename>/C:/Users/keith/JMRI/My_Railway.jmri/backupPanels/My%20Railway%202.xml</filename>
+              <filehistory>
+                <operation>
+                  <type>app</type>
+                  <date>Thu Dec 30 19:59:39 GMT 2021</date>
+                  <filename>JMRI program</filename>
+                </operation>
+                <operation>
+                  <type>Load with errors</type>
+                  <date>Thu Dec 30 20:01:00 GMT 2021</date>
+                  <filename>/C:/Users/keith/JMRI/My_Railway.jmri/backupPanels/My%20Railway%202.xml</filename>
+                  <filehistory>
+                    <operation>
+                      <type>app</type>
+                      <date>Mon Dec 27 18:40:06 GMT 2021</date>
+                      <filename>JMRI program</filename>
+                    </operation>
+                    <operation>
+                      <type>Load with errors</type>
+                      <date>Mon Dec 27 18:41:37 GMT 2021</date>
+                      <filename>/C:/Users/keith/JMRI/My_Railway.jmri/backupPanels/My%20Railway%202.xml</filename>
+                      <filehistory>
+                        <operation>
+                          <type>app</type>
+                          <date>Mon Nov 29 14:16:45 GMT 2021</date>
+                          <filename>JMRI program</filename>
+                        </operation>
+                        <operation>
+                          <type>Load OK</type>
+                          <date>Mon Nov 29 14:18:19 GMT 2021</date>
+                          <filename>/C:/Users/keith/JMRI/My_Railway.jmri/backupPanels/My_Railway_20211114064753_20211123055644_20211124095411_20211127085736.xml</filename>
+                        </operation>
+                        <operation>
+                          <type>Load OK</type>
+                          <date>Mon Nov 29 14:23:04 GMT 2021</date>
+                          <filename>/C:/Users/keith/JMRI/My_Railway.jmri/backupPanels/My%20Railway%202.xml</filename>
+                        </operation>
+                        <operation>
+                          <type>Store</type>
+                          <date>Mon Nov 29 15:11:47 GMT 2021</date>
+                          <filename />
+                        </operation>
+                      </filehistory>
+                    </operation>
+                    <operation>
+                      <type>Store</type>
+                      <date>Mon Dec 27 18:52:16 GMT 2021</date>
+                      <filename />
+                    </operation>
+                  </filehistory>
+                </operation>
+                <operation>
+                  <type>Store</type>
+                  <date>Thu Dec 30 22:33:16 GMT 2021</date>
+                  <filename />
+                </operation>
+              </filehistory>
+            </operation>
+            <operation>
+              <type>Store</type>
+              <date>Sun Jan 02 14:51:16 GMT 2022</date>
+              <filename />
+            </operation>
+          </filehistory>
+        </operation>
+        <operation>
+          <type>Load OK</type>
+          <date>Sat Jan 08 10:50:24 GMT 2022</date>
+          <filename>/C:/Users/keith/JMRI/My_Railway.jmri/backupPanels/My_Railway_20220102055217.xml</filename>
+          <filehistory>
+            <operation>
+              <type>app</type>
+              <date>Sun Jan 02 16:48:08 GMT 2022</date>
+              <filename>JMRI program</filename>
+            </operation>
+            <operation>
+              <type>Load with errors</type>
+              <date>Sun Jan 02 16:48:35 GMT 2022</date>
+              <filename>/C:/Users/keith/JMRI/My_Railway.jmri/Panels/My%20Railway%202.xml</filename>
+              <filehistory>
+                <operation>
+                  <type>app</type>
+                  <date>Thu Dec 30 13:05:43 GMT 2021</date>
+                  <filename>JMRI program</filename>
+                </operation>
+                <operation>
+                  <type>Load OK</type>
+                  <date>Thu Dec 30 13:09:20 GMT 2021</date>
+                  <filename>/C:/Users/keith/JMRI/My_Railway.jmri/Panels/My%20Railway%202.xml</filename>
+                  <filehistory>
+                    <operation>
+                      <type>app</type>
+                      <date>Wed Dec 29 18:41:56 GMT 2021</date>
+                      <filename>JMRI program</filename>
+                    </operation>
+                    <operation>
+                      <type>Load OK</type>
+                      <date>Wed Dec 29 18:42:43 GMT 2021</date>
+                      <filename>/C:/Users/keith/JMRI/My_Railway.jmri/Panels/My%20Railway%202.xml</filename>
+                      <filehistory>
+                        <operation>
+                          <type>app</type>
+                          <date>Sun Dec 26 14:59:21 GMT 2021</date>
+                          <filename>JMRI program</filename>
+                        </operation>
+                        <operation>
+                          <type>Load OK</type>
+                          <date>Sun Dec 26 15:00:08 GMT 2021</date>
+                          <filename>/C:/Users/keith/JMRI/My_Railway.jmri/Panels/My%20Railway%202.xml</filename>
+                        </operation>
+                        <operation>
+                          <type>Store</type>
+                          <date>Sun Dec 26 15:03:17 GMT 2021</date>
+                          <filename />
+                        </operation>
+                      </filehistory>
+                    </operation>
+                    <operation>
+                      <type>Store</type>
+                      <date>Wed Dec 29 18:56:51 GMT 2021</date>
+                      <filename />
+                    </operation>
+                  </filehistory>
+                </operation>
+                <operation>
+                  <type>Store</type>
+                  <date>Thu Dec 30 13:12:03 GMT 2021</date>
+                  <filename />
+                </operation>
+              </filehistory>
+            </operation>
+            <operation>
+              <type>Load with errors</type>
+              <date>Sun Jan 02 16:49:20 GMT 2022</date>
+              <filename>/C:/Users/keith/JMRI/My_Railway.jmri/Panels/My%20Railway%202.xml</filename>
+              <filehistory>
+                <operation>
+                  <type>app</type>
+                  <date>Thu Dec 30 13:05:43 GMT 2021</date>
+                  <filename>JMRI program</filename>
+                </operation>
+                <operation>
+                  <type>Load OK</type>
+                  <date>Thu Dec 30 13:09:20 GMT 2021</date>
+                  <filename>/C:/Users/keith/JMRI/My_Railway.jmri/Panels/My%20Railway%202.xml</filename>
+                  <filehistory>
+                    <operation>
+                      <type>app</type>
+                      <date>Wed Dec 29 18:41:56 GMT 2021</date>
+                      <filename>JMRI program</filename>
+                    </operation>
+                    <operation>
+                      <type>Load OK</type>
+                      <date>Wed Dec 29 18:42:43 GMT 2021</date>
+                      <filename>/C:/Users/keith/JMRI/My_Railway.jmri/Panels/My%20Railway%202.xml</filename>
+                      <filehistory>
+                        <operation>
+                          <type>app</type>
+                          <date>Sun Dec 26 14:59:21 GMT 2021</date>
+                          <filename>JMRI program</filename>
+                        </operation>
+                        <operation>
+                          <type>Load OK</type>
+                          <date>Sun Dec 26 15:00:08 GMT 2021</date>
+                          <filename>/C:/Users/keith/JMRI/My_Railway.jmri/Panels/My%20Railway%202.xml</filename>
+                        </operation>
+                        <operation>
+                          <type>Store</type>
+                          <date>Sun Dec 26 15:03:17 GMT 2021</date>
+                          <filename />
+                        </operation>
+                      </filehistory>
+                    </operation>
+                    <operation>
+                      <type>Store</type>
+                      <date>Wed Dec 29 18:56:51 GMT 2021</date>
+                      <filename />
+                    </operation>
+                  </filehistory>
+                </operation>
+                <operation>
+                  <type>Store</type>
+                  <date>Thu Dec 30 13:12:03 GMT 2021</date>
+                  <filename />
+                </operation>
+              </filehistory>
+            </operation>
+            <operation>
+              <type>Load with errors</type>
+              <date>Sun Jan 02 16:50:00 GMT 2022</date>
+              <filename>/C:/Users/keith/JMRI/My_Railway.jmri/backupPanels/My%20Railway%202.xml</filename>
+              <filehistory>
+                <operation>
+                  <type>app</type>
+                  <date>Sun Jan 02 14:49:19 GMT 2022</date>
+                  <filename>JMRI program</filename>
+                </operation>
+                <operation>
+                  <type>Load OK</type>
+                  <date>Sun Jan 02 14:49:47 GMT 2022</date>
+                  <filename>/C:/Users/keith/JMRI/My_Railway.jmri/backupPanels/My%20Railway%202.xml</filename>
+                  <filehistory>
+                    <operation>
+                      <type>app</type>
+                      <date>Thu Dec 30 19:59:39 GMT 2021</date>
+                      <filename>JMRI program</filename>
+                    </operation>
+                    <operation>
+                      <type>Load with errors</type>
+                      <date>Thu Dec 30 20:01:00 GMT 2021</date>
+                      <filename>/C:/Users/keith/JMRI/My_Railway.jmri/backupPanels/My%20Railway%202.xml</filename>
+                      <filehistory>
+                        <operation>
+                          <type>app</type>
+                          <date>Mon Dec 27 18:40:06 GMT 2021</date>
+                          <filename>JMRI program</filename>
+                        </operation>
+                        <operation>
+                          <type>Load with errors</type>
+                          <date>Mon Dec 27 18:41:37 GMT 2021</date>
+                          <filename>/C:/Users/keith/JMRI/My_Railway.jmri/backupPanels/My%20Railway%202.xml</filename>
+                        </operation>
+                        <operation>
+                          <type>Store</type>
+                          <date>Mon Dec 27 18:52:16 GMT 2021</date>
+                          <filename />
+                        </operation>
+                      </filehistory>
+                    </operation>
+                    <operation>
+                      <type>Store</type>
+                      <date>Thu Dec 30 22:33:16 GMT 2021</date>
+                      <filename />
+                    </operation>
+                  </filehistory>
+                </operation>
+                <operation>
+                  <type>Store</type>
+                  <date>Sun Jan 02 14:51:16 GMT 2022</date>
+                  <filename />
+                </operation>
+              </filehistory>
+            </operation>
+            <operation>
+              <type>Load OK</type>
+              <date>Sun Jan 02 16:50:25 GMT 2022</date>
+              <filename>/C:/Users/keith/JMRI/My_Railway.jmri/backupPanels/My%20Railway%202.xml</filename>
+              <filehistory>
+                <operation>
+                  <type>app</type>
+                  <date>Sun Jan 02 14:49:19 GMT 2022</date>
+                  <filename>JMRI program</filename>
+                </operation>
+                <operation>
+                  <type>Load OK</type>
+                  <date>Sun Jan 02 14:49:47 GMT 2022</date>
+                  <filename>/C:/Users/keith/JMRI/My_Railway.jmri/backupPanels/My%20Railway%202.xml</filename>
+                  <filehistory>
+                    <operation>
+                      <type>app</type>
+                      <date>Thu Dec 30 19:59:39 GMT 2021</date>
+                      <filename>JMRI program</filename>
+                    </operation>
+                    <operation>
+                      <type>Load with errors</type>
+                      <date>Thu Dec 30 20:01:00 GMT 2021</date>
+                      <filename>/C:/Users/keith/JMRI/My_Railway.jmri/backupPanels/My%20Railway%202.xml</filename>
+                      <filehistory>
+                        <operation>
+                          <type>app</type>
+                          <date>Mon Dec 27 18:40:06 GMT 2021</date>
+                          <filename>JMRI program</filename>
+                        </operation>
+                        <operation>
+                          <type>Load with errors</type>
+                          <date>Mon Dec 27 18:41:37 GMT 2021</date>
+                          <filename>/C:/Users/keith/JMRI/My_Railway.jmri/backupPanels/My%20Railway%202.xml</filename>
+                        </operation>
+                        <operation>
+                          <type>Store</type>
+                          <date>Mon Dec 27 18:52:16 GMT 2021</date>
+                          <filename />
+                        </operation>
+                      </filehistory>
+                    </operation>
+                    <operation>
+                      <type>Store</type>
+                      <date>Thu Dec 30 22:33:16 GMT 2021</date>
+                      <filename />
+                    </operation>
+                  </filehistory>
+                </operation>
+                <operation>
+                  <type>Store</type>
+                  <date>Sun Jan 02 14:51:16 GMT 2022</date>
+                  <filename />
+                </operation>
+              </filehistory>
+            </operation>
+            <operation>
+              <type>Store</type>
+              <date>Sun Jan 02 17:48:26 GMT 2022</date>
+              <filename />
+            </operation>
+          </filehistory>
+        </operation>
+        <operation>
+          <type>Load OK</type>
+          <date>Sat Jan 08 10:51:30 GMT 2022</date>
+          <filename>/C:/Users/keith/JMRI/My_Railway.jmri/backupPanels/My_Railway_20220102055217.xml</filename>
+          <filehistory>
+            <operation>
+              <type>app</type>
+              <date>Sun Jan 02 16:48:08 GMT 2022</date>
+              <filename>JMRI program</filename>
+            </operation>
+            <operation>
+              <type>Load with errors</type>
+              <date>Sun Jan 02 16:48:35 GMT 2022</date>
+              <filename>/C:/Users/keith/JMRI/My_Railway.jmri/Panels/My%20Railway%202.xml</filename>
+              <filehistory>
+                <operation>
+                  <type>app</type>
+                  <date>Thu Dec 30 13:05:43 GMT 2021</date>
+                  <filename>JMRI program</filename>
+                </operation>
+                <operation>
+                  <type>Load OK</type>
+                  <date>Thu Dec 30 13:09:20 GMT 2021</date>
+                  <filename>/C:/Users/keith/JMRI/My_Railway.jmri/Panels/My%20Railway%202.xml</filename>
+                  <filehistory>
+                    <operation>
+                      <type>app</type>
+                      <date>Wed Dec 29 18:41:56 GMT 2021</date>
+                      <filename>JMRI program</filename>
+                    </operation>
+                    <operation>
+                      <type>Load OK</type>
+                      <date>Wed Dec 29 18:42:43 GMT 2021</date>
+                      <filename>/C:/Users/keith/JMRI/My_Railway.jmri/Panels/My%20Railway%202.xml</filename>
+                      <filehistory>
+                        <operation>
+                          <type>app</type>
+                          <date>Sun Dec 26 14:59:21 GMT 2021</date>
+                          <filename>JMRI program</filename>
+                        </operation>
+                        <operation>
+                          <type>Load OK</type>
+                          <date>Sun Dec 26 15:00:08 GMT 2021</date>
+                          <filename>/C:/Users/keith/JMRI/My_Railway.jmri/Panels/My%20Railway%202.xml</filename>
+                        </operation>
+                        <operation>
+                          <type>Store</type>
+                          <date>Sun Dec 26 15:03:17 GMT 2021</date>
+                          <filename />
+                        </operation>
+                      </filehistory>
+                    </operation>
+                    <operation>
+                      <type>Store</type>
+                      <date>Wed Dec 29 18:56:51 GMT 2021</date>
+                      <filename />
+                    </operation>
+                  </filehistory>
+                </operation>
+                <operation>
+                  <type>Store</type>
+                  <date>Thu Dec 30 13:12:03 GMT 2021</date>
+                  <filename />
+                </operation>
+              </filehistory>
+            </operation>
+            <operation>
+              <type>Load with errors</type>
+              <date>Sun Jan 02 16:49:20 GMT 2022</date>
+              <filename>/C:/Users/keith/JMRI/My_Railway.jmri/Panels/My%20Railway%202.xml</filename>
+              <filehistory>
+                <operation>
+                  <type>app</type>
+                  <date>Thu Dec 30 13:05:43 GMT 2021</date>
+                  <filename>JMRI program</filename>
+                </operation>
+                <operation>
+                  <type>Load OK</type>
+                  <date>Thu Dec 30 13:09:20 GMT 2021</date>
+                  <filename>/C:/Users/keith/JMRI/My_Railway.jmri/Panels/My%20Railway%202.xml</filename>
+                  <filehistory>
+                    <operation>
+                      <type>app</type>
+                      <date>Wed Dec 29 18:41:56 GMT 2021</date>
+                      <filename>JMRI program</filename>
+                    </operation>
+                    <operation>
+                      <type>Load OK</type>
+                      <date>Wed Dec 29 18:42:43 GMT 2021</date>
+                      <filename>/C:/Users/keith/JMRI/My_Railway.jmri/Panels/My%20Railway%202.xml</filename>
+                      <filehistory>
+                        <operation>
+                          <type>app</type>
+                          <date>Sun Dec 26 14:59:21 GMT 2021</date>
+                          <filename>JMRI program</filename>
+                        </operation>
+                        <operation>
+                          <type>Load OK</type>
+                          <date>Sun Dec 26 15:00:08 GMT 2021</date>
+                          <filename>/C:/Users/keith/JMRI/My_Railway.jmri/Panels/My%20Railway%202.xml</filename>
+                        </operation>
+                        <operation>
+                          <type>Store</type>
+                          <date>Sun Dec 26 15:03:17 GMT 2021</date>
+                          <filename />
+                        </operation>
+                      </filehistory>
+                    </operation>
+                    <operation>
+                      <type>Store</type>
+                      <date>Wed Dec 29 18:56:51 GMT 2021</date>
+                      <filename />
+                    </operation>
+                  </filehistory>
+                </operation>
+                <operation>
+                  <type>Store</type>
+                  <date>Thu Dec 30 13:12:03 GMT 2021</date>
+                  <filename />
+                </operation>
+              </filehistory>
+            </operation>
+            <operation>
+              <type>Load with errors</type>
+              <date>Sun Jan 02 16:50:00 GMT 2022</date>
+              <filename>/C:/Users/keith/JMRI/My_Railway.jmri/backupPanels/My%20Railway%202.xml</filename>
+              <filehistory>
+                <operation>
+                  <type>app</type>
+                  <date>Sun Jan 02 14:49:19 GMT 2022</date>
+                  <filename>JMRI program</filename>
+                </operation>
+                <operation>
+                  <type>Load OK</type>
+                  <date>Sun Jan 02 14:49:47 GMT 2022</date>
+                  <filename>/C:/Users/keith/JMRI/My_Railway.jmri/backupPanels/My%20Railway%202.xml</filename>
+                  <filehistory>
+                    <operation>
+                      <type>app</type>
+                      <date>Thu Dec 30 19:59:39 GMT 2021</date>
+                      <filename>JMRI program</filename>
+                    </operation>
+                    <operation>
+                      <type>Load with errors</type>
+                      <date>Thu Dec 30 20:01:00 GMT 2021</date>
+                      <filename>/C:/Users/keith/JMRI/My_Railway.jmri/backupPanels/My%20Railway%202.xml</filename>
+                      <filehistory>
+                        <operation>
+                          <type>app</type>
+                          <date>Mon Dec 27 18:40:06 GMT 2021</date>
+                          <filename>JMRI program</filename>
+                        </operation>
+                        <operation>
+                          <type>Load with errors</type>
+                          <date>Mon Dec 27 18:41:37 GMT 2021</date>
+                          <filename>/C:/Users/keith/JMRI/My_Railway.jmri/backupPanels/My%20Railway%202.xml</filename>
+                        </operation>
+                        <operation>
+                          <type>Store</type>
+                          <date>Mon Dec 27 18:52:16 GMT 2021</date>
+                          <filename />
+                        </operation>
+                      </filehistory>
+                    </operation>
+                    <operation>
+                      <type>Store</type>
+                      <date>Thu Dec 30 22:33:16 GMT 2021</date>
+                      <filename />
+                    </operation>
+                  </filehistory>
+                </operation>
+                <operation>
+                  <type>Store</type>
+                  <date>Sun Jan 02 14:51:16 GMT 2022</date>
+                  <filename />
+                </operation>
+              </filehistory>
+            </operation>
+            <operation>
+              <type>Load OK</type>
+              <date>Sun Jan 02 16:50:25 GMT 2022</date>
+              <filename>/C:/Users/keith/JMRI/My_Railway.jmri/backupPanels/My%20Railway%202.xml</filename>
+              <filehistory>
+                <operation>
+                  <type>app</type>
+                  <date>Sun Jan 02 14:49:19 GMT 2022</date>
+                  <filename>JMRI program</filename>
+                </operation>
+                <operation>
+                  <type>Load OK</type>
+                  <date>Sun Jan 02 14:49:47 GMT 2022</date>
+                  <filename>/C:/Users/keith/JMRI/My_Railway.jmri/backupPanels/My%20Railway%202.xml</filename>
+                  <filehistory>
+                    <operation>
+                      <type>app</type>
+                      <date>Thu Dec 30 19:59:39 GMT 2021</date>
+                      <filename>JMRI program</filename>
+                    </operation>
+                    <operation>
+                      <type>Load with errors</type>
+                      <date>Thu Dec 30 20:01:00 GMT 2021</date>
+                      <filename>/C:/Users/keith/JMRI/My_Railway.jmri/backupPanels/My%20Railway%202.xml</filename>
+                      <filehistory>
+                        <operation>
+                          <type>app</type>
+                          <date>Mon Dec 27 18:40:06 GMT 2021</date>
+                          <filename>JMRI program</filename>
+                        </operation>
+                        <operation>
+                          <type>Load with errors</type>
+                          <date>Mon Dec 27 18:41:37 GMT 2021</date>
+                          <filename>/C:/Users/keith/JMRI/My_Railway.jmri/backupPanels/My%20Railway%202.xml</filename>
+                        </operation>
+                        <operation>
+                          <type>Store</type>
+                          <date>Mon Dec 27 18:52:16 GMT 2021</date>
+                          <filename />
+                        </operation>
+                      </filehistory>
+                    </operation>
+                    <operation>
+                      <type>Store</type>
+                      <date>Thu Dec 30 22:33:16 GMT 2021</date>
+                      <filename />
+                    </operation>
+                  </filehistory>
+                </operation>
+                <operation>
+                  <type>Store</type>
+                  <date>Sun Jan 02 14:51:16 GMT 2022</date>
+                  <filename />
+                </operation>
+              </filehistory>
+            </operation>
+            <operation>
+              <type>Store</type>
+              <date>Sun Jan 02 17:48:26 GMT 2022</date>
+              <filename />
+            </operation>
+          </filehistory>
+        </operation>
+        <operation>
+          <type>Store</type>
+          <date>Sat Jan 08 10:53:42 GMT 2022</date>
+          <filename />
+        </operation>
+      </filehistory>
+    </operation>
+    <operation>
+      <type>Store</type>
+      <date>Wed Jan 26 13:23:23 GMT 2022</date>
+      <filename />
+    </operation>
+  </filehistory>
+  <!--Written by JMRI version 4.26+R381c8dfc32 on Wed Jan 26 13:23:23 GMT 2022-->
+</layout-config>

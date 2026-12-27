@@ -1,0 +1,1680 @@
+{
+  "railroad" : "JMRI Operations Demo Railroad",
+  "userName" : "BLX",
+  "description" : " Extra 5294 East",
+  "locations" : [ {
+    "userName" : "Bakersfield",
+    "name" : "12r1",
+    "departureTime" : "00:00",
+    "location" : {
+      "comment" : "Large Yard with Sidings and Interchange",
+      "name" : "78"
+    },
+    "comment" : "",
+    "engines" : {
+      "add" : [ {
+        "name" : "SP5294",
+        "number" : "5294",
+        "road" : "SP",
+        "rfid" : "",
+        "carType" : "Diesel",
+        "carSubType" : null,
+        "length" : 52,
+        "weight" : 0.0,
+        "weightTons" : 179.0,
+        "color" : "",
+        "owner" : "",
+        "built" : "",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "Engine Terminal",
+            "name" : "78s8"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "model" : "RSD4",
+        "consist" : "nce_115"
+      }, {
+        "name" : "SP5307",
+        "number" : "5307",
+        "road" : "SP",
+        "rfid" : "",
+        "carType" : "Diesel",
+        "carSubType" : null,
+        "length" : 52,
+        "weight" : 0.0,
+        "weightTons" : 179.0,
+        "color" : "",
+        "owner" : "",
+        "built" : "",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "Engine Terminal",
+            "name" : "78s8"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "model" : "RSD4",
+        "consist" : "nce_115"
+      } ],
+      "remove" : [ ]
+    },
+    "track" : {
+      "78s11" : {
+        "add" : "",
+        "comment" : "This siding uses a schedule for car delivery"
+      },
+      "78s6" : {
+        "add" : "",
+        "comment" : ""
+      },
+      "78s10" : {
+        "add" : "",
+        "comment" : ""
+      },
+      "78s3" : {
+        "add" : "",
+        "comment" : ""
+      },
+      "78s13" : {
+        "add" : "",
+        "comment" : ""
+      },
+      "78s1" : {
+        "add" : "",
+        "comment" : ""
+      }
+    },
+    "trainDirection" : 1,
+    "length" : {
+      "length" : 779,
+      "unit" : "Feet"
+    },
+    "weight" : 1064,
+    "cars" : {
+      "add" : [ {
+        "name" : "NH41516",
+        "number" : "41516",
+        "road" : "NH",
+        "rfid" : "",
+        "carType" : "Boxcar",
+        "carSubType" : null,
+        "length" : 50,
+        "weight" : 4.4,
+        "weightTons" : 88.0,
+        "color" : "Orange",
+        "owner" : "AT",
+        "built" : "1958",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "#67 Seeley's Milling Co",
+            "name" : "78s11"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "load" : "E<mpty>",
+        "hazardous" : false,
+        "caboose" : false,
+        "passenger" : false,
+        "fred" : false,
+        "removeComment" : "",
+        "addComment" : "",
+        "kernel" : null,
+        "utility" : false,
+        "finalDestination" : null,
+        "returnWhenEmpty" : null,
+        "status" : ""
+      }, {
+        "name" : "BM70215",
+        "number" : "70215",
+        "road" : "BM",
+        "rfid" : "",
+        "carType" : "Boxcar",
+        "carSubType" : null,
+        "length" : 40,
+        "weight" : 3.8,
+        "weightTons" : 75.0,
+        "color" : "Tuscan",
+        "owner" : "AT",
+        "built" : "",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "#67 Seeley's Milling Co",
+            "name" : "78s11"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "load" : "E<mpty>",
+        "hazardous" : false,
+        "caboose" : false,
+        "passenger" : false,
+        "fred" : false,
+        "removeComment" : "",
+        "addComment" : "",
+        "kernel" : null,
+        "utility" : false,
+        "finalDestination" : null,
+        "returnWhenEmpty" : null,
+        "status" : ""
+      }, {
+        "name" : "B&O605103",
+        "number" : "605103",
+        "road" : "B&O",
+        "rfid" : "",
+        "carType" : "HopGrain",
+        "carSubType" : null,
+        "length" : 36,
+        "weight" : 3.5,
+        "weightTons" : 70.0,
+        "color" : "Yellow",
+        "owner" : "AT",
+        "built" : "1971",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "#68 Bkrsfld Grain",
+            "name" : "78s6"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "load" : "E<mpty>",
+        "hazardous" : false,
+        "caboose" : false,
+        "passenger" : false,
+        "fred" : false,
+        "removeComment" : "",
+        "addComment" : "",
+        "kernel" : null,
+        "utility" : false,
+        "finalDestination" : null,
+        "returnWhenEmpty" : null,
+        "status" : ""
+      }, {
+        "name" : "SP490118",
+        "number" : "490118",
+        "road" : "SP",
+        "rfid" : "",
+        "carType" : "HopGrain",
+        "carSubType" : null,
+        "length" : 36,
+        "weight" : 3.5,
+        "weightTons" : 70.0,
+        "color" : "Gray",
+        "owner" : "AT",
+        "built" : "1975",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "#68 Bkrsfld Grain",
+            "name" : "78s6"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "load" : "E<mpty>",
+        "hazardous" : false,
+        "caboose" : false,
+        "passenger" : false,
+        "fred" : false,
+        "removeComment" : "",
+        "addComment" : "",
+        "kernel" : null,
+        "utility" : false,
+        "finalDestination" : null,
+        "returnWhenEmpty" : null,
+        "status" : ""
+      }, {
+        "name" : "MEC6198",
+        "number" : "6198",
+        "road" : "MEC",
+        "rfid" : "",
+        "carType" : "Boxcar",
+        "carSubType" : null,
+        "length" : 40,
+        "weight" : 3.8,
+        "weightTons" : 76.0,
+        "color" : "Green",
+        "owner" : "AT",
+        "built" : "1942",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "#68 Heritage Furn",
+            "name" : "78s10"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "load" : "L<oad>",
+        "hazardous" : false,
+        "caboose" : false,
+        "passenger" : false,
+        "fred" : false,
+        "removeComment" : "",
+        "addComment" : "",
+        "kernel" : null,
+        "utility" : false,
+        "finalDestination" : null,
+        "returnWhenEmpty" : null,
+        "status" : ""
+      }, {
+        "name" : "SSW77167-2",
+        "number" : "77167",
+        "road" : "SSW",
+        "rfid" : "",
+        "carType" : "HopCmnt",
+        "carSubType" : null,
+        "length" : 36,
+        "weight" : 3.5,
+        "weightTons" : 70.0,
+        "color" : "Gray",
+        "owner" : "AT",
+        "built" : "1957",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "SP SSW Interchange",
+            "name" : "78s13"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "load" : "E<mpty>",
+        "hazardous" : false,
+        "caboose" : false,
+        "passenger" : false,
+        "fred" : false,
+        "removeComment" : "",
+        "addComment" : "",
+        "kernel" : null,
+        "utility" : false,
+        "finalDestination" : null,
+        "returnWhenEmpty" : null,
+        "status" : ""
+      }, {
+        "name" : "SP163025",
+        "number" : "163025",
+        "road" : "SP",
+        "rfid" : "",
+        "carType" : "Boxcar",
+        "carSubType" : null,
+        "length" : 40,
+        "weight" : 3.8,
+        "weightTons" : 76.0,
+        "color" : "Silver",
+        "owner" : "AT",
+        "built" : "1948",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "SP SSW Interchange",
+            "name" : "78s13"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "load" : "E<mpty>",
+        "hazardous" : false,
+        "caboose" : false,
+        "passenger" : false,
+        "fred" : false,
+        "removeComment" : "",
+        "addComment" : "",
+        "kernel" : null,
+        "utility" : false,
+        "finalDestination" : null,
+        "returnWhenEmpty" : null,
+        "status" : ""
+      }, {
+        "name" : "PFE63507",
+        "number" : "63507",
+        "road" : "PFE",
+        "rfid" : "",
+        "carType" : "ReeferIce",
+        "carSubType" : null,
+        "length" : 40,
+        "weight" : 3.8,
+        "weightTons" : 76.0,
+        "color" : "Orange",
+        "owner" : "AT",
+        "built" : "1921",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "yard",
+            "name" : "78s1"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "load" : "E<mpty>",
+        "hazardous" : false,
+        "caboose" : false,
+        "passenger" : false,
+        "fred" : false,
+        "removeComment" : "",
+        "addComment" : "",
+        "kernel" : null,
+        "utility" : false,
+        "finalDestination" : null,
+        "returnWhenEmpty" : null,
+        "status" : ""
+      }, {
+        "name" : "GTW315079",
+        "number" : "315079",
+        "road" : "GTW",
+        "rfid" : "",
+        "carType" : "HopGrain",
+        "carSubType" : null,
+        "length" : 36,
+        "weight" : 3.5,
+        "weightTons" : 70.0,
+        "color" : "Blue",
+        "owner" : "AT",
+        "built" : "1955",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "yard",
+            "name" : "78s1"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "load" : "E<mpty>",
+        "hazardous" : false,
+        "caboose" : false,
+        "passenger" : false,
+        "fred" : false,
+        "removeComment" : "",
+        "addComment" : "",
+        "kernel" : null,
+        "utility" : false,
+        "finalDestination" : null,
+        "returnWhenEmpty" : null,
+        "status" : ""
+      }, {
+        "name" : "C&IM16648",
+        "number" : "16648",
+        "road" : "C&IM",
+        "rfid" : "",
+        "carType" : "Boxcar",
+        "carSubType" : null,
+        "length" : 40,
+        "weight" : 3.8,
+        "weightTons" : 76.0,
+        "color" : "Green",
+        "owner" : "AT",
+        "built" : "1955",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "yard",
+            "name" : "78s1"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "load" : "L<oad>",
+        "hazardous" : false,
+        "caboose" : false,
+        "passenger" : false,
+        "fred" : false,
+        "removeComment" : "",
+        "addComment" : "",
+        "kernel" : null,
+        "utility" : false,
+        "finalDestination" : null,
+        "returnWhenEmpty" : null,
+        "status" : ""
+      }, {
+        "name" : "GATX15418",
+        "number" : "15418",
+        "road" : "GATX",
+        "rfid" : "",
+        "carType" : "Tank Veg",
+        "carSubType" : null,
+        "length" : 33,
+        "weight" : 3.6,
+        "weightTons" : 72.0,
+        "color" : "Silver",
+        "owner" : "AT",
+        "built" : "1926",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "yard",
+            "name" : "78s1"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "load" : "E<mpty>",
+        "hazardous" : false,
+        "caboose" : false,
+        "passenger" : false,
+        "fred" : false,
+        "removeComment" : "",
+        "addComment" : "",
+        "kernel" : null,
+        "utility" : false,
+        "finalDestination" : null,
+        "returnWhenEmpty" : null,
+        "status" : ""
+      }, {
+        "name" : "SOO137764",
+        "number" : "137764",
+        "road" : "SOO",
+        "rfid" : "",
+        "carType" : "Boxcar",
+        "carSubType" : null,
+        "length" : 40,
+        "weight" : 4.4,
+        "weightTons" : 88.0,
+        "color" : "Brown",
+        "owner" : "AT",
+        "built" : "1959",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "yard",
+            "name" : "78s1"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "load" : "L<oad>",
+        "hazardous" : false,
+        "caboose" : false,
+        "passenger" : false,
+        "fred" : false,
+        "removeComment" : "",
+        "addComment" : "",
+        "kernel" : null,
+        "utility" : false,
+        "finalDestination" : null,
+        "returnWhenEmpty" : null,
+        "status" : ""
+      }, {
+        "name" : "ATSF10407",
+        "number" : "10407",
+        "road" : "ATSF",
+        "rfid" : "",
+        "carType" : "Boxcar",
+        "carSubType" : null,
+        "length" : 50,
+        "weight" : 4.4,
+        "weightTons" : 88.0,
+        "color" : "Tuscan",
+        "owner" : "AT",
+        "built" : "1943",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "yard",
+            "name" : "78s1"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "load" : "L<oad>",
+        "hazardous" : false,
+        "caboose" : false,
+        "passenger" : false,
+        "fred" : false,
+        "removeComment" : "",
+        "addComment" : "",
+        "kernel" : null,
+        "utility" : false,
+        "finalDestination" : null,
+        "returnWhenEmpty" : null,
+        "status" : ""
+      }, {
+        "name" : "MKT46132",
+        "number" : "46132",
+        "road" : "MKT",
+        "rfid" : "",
+        "carType" : "Boxcar",
+        "carSubType" : null,
+        "length" : 50,
+        "weight" : 4.4,
+        "weightTons" : 88.0,
+        "color" : "Tuscan",
+        "owner" : "AT",
+        "built" : "1947",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "yard",
+            "name" : "78s1"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "load" : "L<oad>",
+        "hazardous" : false,
+        "caboose" : false,
+        "passenger" : false,
+        "fred" : false,
+        "removeComment" : "",
+        "addComment" : "",
+        "kernel" : null,
+        "utility" : false,
+        "finalDestination" : null,
+        "returnWhenEmpty" : null,
+        "status" : ""
+      }, {
+        "name" : "SP1341",
+        "number" : "1341",
+        "road" : "SP",
+        "rfid" : "",
+        "carType" : "Caboose",
+        "carSubType" : null,
+        "length" : 40,
+        "weight" : 3.5,
+        "weightTons" : 70.0,
+        "color" : "Tuscan",
+        "owner" : "AT",
+        "built" : "1960",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "Caboose Track",
+            "name" : "78s3"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "load" : "E<mpty>",
+        "hazardous" : false,
+        "caboose" : true,
+        "passenger" : false,
+        "fred" : false,
+        "removeComment" : "",
+        "addComment" : "",
+        "kernel" : null,
+        "utility" : false,
+        "finalDestination" : null,
+        "returnWhenEmpty" : null,
+        "status" : ""
+      } ],
+      "remove" : [ ],
+      "total" : 15,
+      "loads" : 5,
+      "empties" : 10
+    }
+  }, {
+    "userName" : "Port Arthur",
+    "name" : "12r3",
+    "arrivalTime" : "00:04",
+    "expectedDepartureTime" : "00:04",
+    "location" : {
+      "comment" : "Small Town with yards and sidings",
+      "name" : "84"
+    },
+    "comment" : "",
+    "engines" : {
+      "add" : [ ],
+      "remove" : [ ]
+    },
+    "track" : { },
+    "trainDirection" : 1,
+    "length" : {
+      "length" : 779,
+      "unit" : "Feet"
+    },
+    "weight" : 1064,
+    "cars" : {
+      "add" : [ ],
+      "remove" : [ ],
+      "total" : 15,
+      "loads" : 5,
+      "empties" : 10
+    }
+  }, {
+    "userName" : "Danville",
+    "name" : "12r4",
+    "arrivalTime" : "00:08",
+    "expectedDepartureTime" : "00:08",
+    "location" : {
+      "comment" : "Small Town with yard and some sidings",
+      "name" : "80"
+    },
+    "comment" : "",
+    "engines" : {
+      "add" : [ ],
+      "remove" : [ ]
+    },
+    "track" : { },
+    "trainDirection" : 1,
+    "length" : {
+      "length" : 779,
+      "unit" : "Feet"
+    },
+    "weight" : 1064,
+    "cars" : {
+      "add" : [ ],
+      "remove" : [ ],
+      "total" : 15,
+      "loads" : 5,
+      "empties" : 10
+    }
+  }, {
+    "userName" : "Hillsboro",
+    "name" : "12r5",
+    "arrivalTime" : "00:12",
+    "expectedDepartureTime" : "00:12",
+    "location" : {
+      "comment" : "Small town with yard and sidings",
+      "name" : "83"
+    },
+    "comment" : "",
+    "engines" : {
+      "add" : [ ],
+      "remove" : [ ]
+    },
+    "track" : { },
+    "trainDirection" : 1,
+    "length" : {
+      "length" : 779,
+      "unit" : "Feet"
+    },
+    "weight" : 1064,
+    "cars" : {
+      "add" : [ ],
+      "remove" : [ ],
+      "total" : 15,
+      "loads" : 5,
+      "empties" : 10
+    }
+  }, {
+    "userName" : "Farmington",
+    "name" : "12r8",
+    "arrivalTime" : "00:16",
+    "expectedDepartureTime" : "00:16",
+    "location" : {
+      "comment" : "Small Town, only sidings",
+      "name" : "6"
+    },
+    "comment" : "",
+    "engines" : {
+      "add" : [ ],
+      "remove" : [ ]
+    },
+    "track" : { },
+    "trainDirection" : 1,
+    "length" : {
+      "length" : 779,
+      "unit" : "Feet"
+    },
+    "weight" : 1064,
+    "cars" : {
+      "add" : [ ],
+      "remove" : [ ],
+      "total" : 15,
+      "loads" : 5,
+      "empties" : 10
+    }
+  }, {
+    "userName" : "Lakeview",
+    "name" : "12r9",
+    "arrivalTime" : "00:20",
+    "expectedDepartureTime" : "01:05",
+    "location" : {
+      "comment" : "Staging",
+      "name" : "92"
+    },
+    "comment" : "",
+    "engines" : {
+      "add" : [ ],
+      "remove" : [ {
+        "name" : "SP5294",
+        "number" : "5294",
+        "road" : "SP",
+        "rfid" : "",
+        "carType" : "Diesel",
+        "carSubType" : null,
+        "length" : 52,
+        "weight" : 0.0,
+        "weightTons" : 179.0,
+        "color" : "",
+        "owner" : "",
+        "built" : "",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "Engine Terminal",
+            "name" : "78s8"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "model" : "RSD4",
+        "consist" : "nce_115"
+      }, {
+        "name" : "SP5307",
+        "number" : "5307",
+        "road" : "SP",
+        "rfid" : "",
+        "carType" : "Diesel",
+        "carSubType" : null,
+        "length" : 52,
+        "weight" : 0.0,
+        "weightTons" : 179.0,
+        "color" : "",
+        "owner" : "",
+        "built" : "",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "Engine Terminal",
+            "name" : "78s8"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "model" : "RSD4",
+        "consist" : "nce_115"
+      } ]
+    },
+    "TrainTerminatesIn" : "Lakeview",
+    "cars" : {
+      "add" : [ ],
+      "remove" : [ {
+        "name" : "NH41516",
+        "number" : "41516",
+        "road" : "NH",
+        "rfid" : "",
+        "carType" : "Boxcar",
+        "carSubType" : null,
+        "length" : 50,
+        "weight" : 4.4,
+        "weightTons" : 88.0,
+        "color" : "Orange",
+        "owner" : "AT",
+        "built" : "1958",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "#67 Seeley's Milling Co",
+            "name" : "78s11"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "load" : "E<mpty>",
+        "hazardous" : false,
+        "caboose" : false,
+        "passenger" : false,
+        "fred" : false,
+        "removeComment" : "",
+        "addComment" : "",
+        "kernel" : null,
+        "utility" : false,
+        "finalDestination" : null,
+        "returnWhenEmpty" : null,
+        "status" : ""
+      }, {
+        "name" : "BM70215",
+        "number" : "70215",
+        "road" : "BM",
+        "rfid" : "",
+        "carType" : "Boxcar",
+        "carSubType" : null,
+        "length" : 40,
+        "weight" : 3.8,
+        "weightTons" : 75.0,
+        "color" : "Tuscan",
+        "owner" : "AT",
+        "built" : "",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "#67 Seeley's Milling Co",
+            "name" : "78s11"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "load" : "E<mpty>",
+        "hazardous" : false,
+        "caboose" : false,
+        "passenger" : false,
+        "fred" : false,
+        "removeComment" : "",
+        "addComment" : "",
+        "kernel" : null,
+        "utility" : false,
+        "finalDestination" : null,
+        "returnWhenEmpty" : null,
+        "status" : ""
+      }, {
+        "name" : "B&O605103",
+        "number" : "605103",
+        "road" : "B&O",
+        "rfid" : "",
+        "carType" : "HopGrain",
+        "carSubType" : null,
+        "length" : 36,
+        "weight" : 3.5,
+        "weightTons" : 70.0,
+        "color" : "Yellow",
+        "owner" : "AT",
+        "built" : "1971",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "#68 Bkrsfld Grain",
+            "name" : "78s6"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "load" : "E<mpty>",
+        "hazardous" : false,
+        "caboose" : false,
+        "passenger" : false,
+        "fred" : false,
+        "removeComment" : "",
+        "addComment" : "",
+        "kernel" : null,
+        "utility" : false,
+        "finalDestination" : null,
+        "returnWhenEmpty" : null,
+        "status" : ""
+      }, {
+        "name" : "SP490118",
+        "number" : "490118",
+        "road" : "SP",
+        "rfid" : "",
+        "carType" : "HopGrain",
+        "carSubType" : null,
+        "length" : 36,
+        "weight" : 3.5,
+        "weightTons" : 70.0,
+        "color" : "Gray",
+        "owner" : "AT",
+        "built" : "1975",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "#68 Bkrsfld Grain",
+            "name" : "78s6"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "load" : "E<mpty>",
+        "hazardous" : false,
+        "caboose" : false,
+        "passenger" : false,
+        "fred" : false,
+        "removeComment" : "",
+        "addComment" : "",
+        "kernel" : null,
+        "utility" : false,
+        "finalDestination" : null,
+        "returnWhenEmpty" : null,
+        "status" : ""
+      }, {
+        "name" : "MEC6198",
+        "number" : "6198",
+        "road" : "MEC",
+        "rfid" : "",
+        "carType" : "Boxcar",
+        "carSubType" : null,
+        "length" : 40,
+        "weight" : 3.8,
+        "weightTons" : 76.0,
+        "color" : "Green",
+        "owner" : "AT",
+        "built" : "1942",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "#68 Heritage Furn",
+            "name" : "78s10"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "load" : "L<oad>",
+        "hazardous" : false,
+        "caboose" : false,
+        "passenger" : false,
+        "fred" : false,
+        "removeComment" : "",
+        "addComment" : "",
+        "kernel" : null,
+        "utility" : false,
+        "finalDestination" : null,
+        "returnWhenEmpty" : null,
+        "status" : ""
+      }, {
+        "name" : "SSW77167-2",
+        "number" : "77167",
+        "road" : "SSW",
+        "rfid" : "",
+        "carType" : "HopCmnt",
+        "carSubType" : null,
+        "length" : 36,
+        "weight" : 3.5,
+        "weightTons" : 70.0,
+        "color" : "Gray",
+        "owner" : "AT",
+        "built" : "1957",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "SP SSW Interchange",
+            "name" : "78s13"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "load" : "E<mpty>",
+        "hazardous" : false,
+        "caboose" : false,
+        "passenger" : false,
+        "fred" : false,
+        "removeComment" : "",
+        "addComment" : "",
+        "kernel" : null,
+        "utility" : false,
+        "finalDestination" : null,
+        "returnWhenEmpty" : null,
+        "status" : ""
+      }, {
+        "name" : "SP163025",
+        "number" : "163025",
+        "road" : "SP",
+        "rfid" : "",
+        "carType" : "Boxcar",
+        "carSubType" : null,
+        "length" : 40,
+        "weight" : 3.8,
+        "weightTons" : 76.0,
+        "color" : "Silver",
+        "owner" : "AT",
+        "built" : "1948",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "SP SSW Interchange",
+            "name" : "78s13"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "load" : "E<mpty>",
+        "hazardous" : false,
+        "caboose" : false,
+        "passenger" : false,
+        "fred" : false,
+        "removeComment" : "",
+        "addComment" : "",
+        "kernel" : null,
+        "utility" : false,
+        "finalDestination" : null,
+        "returnWhenEmpty" : null,
+        "status" : ""
+      }, {
+        "name" : "PFE63507",
+        "number" : "63507",
+        "road" : "PFE",
+        "rfid" : "",
+        "carType" : "ReeferIce",
+        "carSubType" : null,
+        "length" : 40,
+        "weight" : 3.8,
+        "weightTons" : 76.0,
+        "color" : "Orange",
+        "owner" : "AT",
+        "built" : "1921",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "yard",
+            "name" : "78s1"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "load" : "E<mpty>",
+        "hazardous" : false,
+        "caboose" : false,
+        "passenger" : false,
+        "fred" : false,
+        "removeComment" : "",
+        "addComment" : "",
+        "kernel" : null,
+        "utility" : false,
+        "finalDestination" : null,
+        "returnWhenEmpty" : null,
+        "status" : ""
+      }, {
+        "name" : "GTW315079",
+        "number" : "315079",
+        "road" : "GTW",
+        "rfid" : "",
+        "carType" : "HopGrain",
+        "carSubType" : null,
+        "length" : 36,
+        "weight" : 3.5,
+        "weightTons" : 70.0,
+        "color" : "Blue",
+        "owner" : "AT",
+        "built" : "1955",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "yard",
+            "name" : "78s1"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "load" : "E<mpty>",
+        "hazardous" : false,
+        "caboose" : false,
+        "passenger" : false,
+        "fred" : false,
+        "removeComment" : "",
+        "addComment" : "",
+        "kernel" : null,
+        "utility" : false,
+        "finalDestination" : null,
+        "returnWhenEmpty" : null,
+        "status" : ""
+      }, {
+        "name" : "C&IM16648",
+        "number" : "16648",
+        "road" : "C&IM",
+        "rfid" : "",
+        "carType" : "Boxcar",
+        "carSubType" : null,
+        "length" : 40,
+        "weight" : 3.8,
+        "weightTons" : 76.0,
+        "color" : "Green",
+        "owner" : "AT",
+        "built" : "1955",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "yard",
+            "name" : "78s1"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "load" : "L<oad>",
+        "hazardous" : false,
+        "caboose" : false,
+        "passenger" : false,
+        "fred" : false,
+        "removeComment" : "",
+        "addComment" : "",
+        "kernel" : null,
+        "utility" : false,
+        "finalDestination" : null,
+        "returnWhenEmpty" : null,
+        "status" : ""
+      }, {
+        "name" : "GATX15418",
+        "number" : "15418",
+        "road" : "GATX",
+        "rfid" : "",
+        "carType" : "Tank Veg",
+        "carSubType" : null,
+        "length" : 33,
+        "weight" : 3.6,
+        "weightTons" : 72.0,
+        "color" : "Silver",
+        "owner" : "AT",
+        "built" : "1926",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "yard",
+            "name" : "78s1"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "load" : "E<mpty>",
+        "hazardous" : false,
+        "caboose" : false,
+        "passenger" : false,
+        "fred" : false,
+        "removeComment" : "",
+        "addComment" : "",
+        "kernel" : null,
+        "utility" : false,
+        "finalDestination" : null,
+        "returnWhenEmpty" : null,
+        "status" : ""
+      }, {
+        "name" : "SOO137764",
+        "number" : "137764",
+        "road" : "SOO",
+        "rfid" : "",
+        "carType" : "Boxcar",
+        "carSubType" : null,
+        "length" : 40,
+        "weight" : 4.4,
+        "weightTons" : 88.0,
+        "color" : "Brown",
+        "owner" : "AT",
+        "built" : "1959",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "yard",
+            "name" : "78s1"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "load" : "L<oad>",
+        "hazardous" : false,
+        "caboose" : false,
+        "passenger" : false,
+        "fred" : false,
+        "removeComment" : "",
+        "addComment" : "",
+        "kernel" : null,
+        "utility" : false,
+        "finalDestination" : null,
+        "returnWhenEmpty" : null,
+        "status" : ""
+      }, {
+        "name" : "ATSF10407",
+        "number" : "10407",
+        "road" : "ATSF",
+        "rfid" : "",
+        "carType" : "Boxcar",
+        "carSubType" : null,
+        "length" : 50,
+        "weight" : 4.4,
+        "weightTons" : 88.0,
+        "color" : "Tuscan",
+        "owner" : "AT",
+        "built" : "1943",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "yard",
+            "name" : "78s1"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "load" : "L<oad>",
+        "hazardous" : false,
+        "caboose" : false,
+        "passenger" : false,
+        "fred" : false,
+        "removeComment" : "",
+        "addComment" : "",
+        "kernel" : null,
+        "utility" : false,
+        "finalDestination" : null,
+        "returnWhenEmpty" : null,
+        "status" : ""
+      }, {
+        "name" : "MKT46132",
+        "number" : "46132",
+        "road" : "MKT",
+        "rfid" : "",
+        "carType" : "Boxcar",
+        "carSubType" : null,
+        "length" : 50,
+        "weight" : 4.4,
+        "weightTons" : 88.0,
+        "color" : "Tuscan",
+        "owner" : "AT",
+        "built" : "1947",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "yard",
+            "name" : "78s1"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "load" : "L<oad>",
+        "hazardous" : false,
+        "caboose" : false,
+        "passenger" : false,
+        "fred" : false,
+        "removeComment" : "",
+        "addComment" : "",
+        "kernel" : null,
+        "utility" : false,
+        "finalDestination" : null,
+        "returnWhenEmpty" : null,
+        "status" : ""
+      }, {
+        "name" : "SP1341",
+        "number" : "1341",
+        "road" : "SP",
+        "rfid" : "",
+        "carType" : "Caboose",
+        "carSubType" : null,
+        "length" : 40,
+        "weight" : 3.5,
+        "weightTons" : 70.0,
+        "color" : "Tuscan",
+        "owner" : "AT",
+        "built" : "1960",
+        "comment" : "",
+        "outOfService" : false,
+        "location" : {
+          "userName" : "Bakersfield",
+          "name" : "78",
+          "route" : "12r1",
+          "track" : {
+            "userName" : "Caboose Track",
+            "name" : "78s3"
+          }
+        },
+        "destination" : {
+          "userName" : "Lakeview",
+          "name" : "92",
+          "route" : "12r9",
+          "track" : {
+            "userName" : "#96 Yard Track",
+            "name" : "92s3"
+          }
+        },
+        "load" : "E<mpty>",
+        "hazardous" : false,
+        "caboose" : true,
+        "passenger" : false,
+        "fred" : false,
+        "removeComment" : "",
+        "addComment" : "",
+        "kernel" : null,
+        "utility" : false,
+        "finalDestination" : null,
+        "returnWhenEmpty" : null,
+        "status" : ""
+      } ]
+    }
+  } ],
+  "date" : "2021-03-05T15:12:45.087+0000"
+}

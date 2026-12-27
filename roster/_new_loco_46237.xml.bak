@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="/xml/XSLT/locomotive.xsl" type="text/xsl"?>
+<locomotive-config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://jmri.org/xml/schema/locomotive-config.xsd">
+  <!--Written by JMRI version 4.26+R381c8dfc32 on Tue Jan 03 20:27:51 GMT 2023-->
+  <locomotive id="City of Bristol" fileName="_new_loco_46237.xml" roadNumber="46237" roadName="" mfg="Hornby" owner="Keith" model="Duchess" dccAddress="37" comment="" developerID="" manufacturerID="" productID="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="">
+    <dateUpdated>2023-01-03T20:27:51.714+0000</dateUpdated>
+    <decoder model="DCC-Fitted (Motored)" family="Digital" comment="" maxFnNum="28" />
+    <locoaddress>
+      <dcclocoaddress number="37" longaddress="no" />
+      <number>37</number>
+      <protocol>dcc_short</protocol>
+    </locoaddress>
+    <functionlabels>
+      <functionlabel num="1" lockable="true" functionImage="" functionImageSelected="">On</functionlabel>
+      <functionlabel num="2" lockable="false" functionImage="" functionImageSelected="">Active  Brake</functionlabel>
+      <functionlabel num="3" lockable="false" functionImage="" functionImageSelected="">Short Whistle</functionlabel>
+      <functionlabel num="4" lockable="false" functionImage="" functionImageSelected="">Long Whistle</functionlabel>
+      <functionlabel num="5" lockable="false" functionImage="" functionImageSelected="">Blower</functionlabel>
+      <functionlabel num="6" lockable="false" functionImage="" functionImageSelected="">Coal Shovelling</functionlabel>
+      <functionlabel num="7" lockable="false" functionImage="" functionImageSelected="">Solo Driving</functionlabel>
+      <functionlabel num="8" lockable="false" functionImage="" functionImageSelected="">Heavy</functionlabel>
+      <functionlabel num="9" lockable="false" functionImage="" functionImageSelected="">Guards Whistle</functionlabel>
+      <functionlabel num="10" lockable="false" functionImage="" functionImageSelected="">Injector</functionlabel>
+      <functionlabel num="11" lockable="false" functionImage="" functionImageSelected="">Ejector</functionlabel>
+      <functionlabel num="12" lockable="false" functionImage="" functionImageSelected="">FA2</functionlabel>
+      <functionlabel num="13" lockable="false" functionImage="" functionImageSelected="">Announcement</functionlabel>
+      <functionlabel num="14" lockable="false" functionImage="" functionImageSelected="">Wheel Flange</functionlabel>
+      <functionlabel num="15" lockable="false" functionImage="" functionImageSelected="">Coach Rattle</functionlabel>
+      <functionlabel num="16" lockable="false" functionImage="" functionImageSelected="">Cab Clanks</functionlabel>
+      <functionlabel num="17" lockable="false" functionImage="" functionImageSelected="">Wheel Slip</functionlabel>
+      <functionlabel num="18" lockable="false" functionImage="" functionImageSelected="">Whistle 6</functionlabel>
+      <functionlabel num="19" lockable="false" functionImage="" functionImageSelected="">Coupling Up</functionlabel>
+      <functionlabel num="20" lockable="false" functionImage="" functionImageSelected="">Shunting Mode - Half Speed</functionlabel>
+      <functionlabel num="21" lockable="false" functionImage="" functionImageSelected="">Blower 2</functionlabel>
+      <functionlabel num="22" lockable="false" functionImage="" functionImageSelected="">Couping Up/Blow Off</functionlabel>
+      <functionlabel num="23" lockable="false" functionImage="" functionImageSelected="">Whistle 4</functionlabel>
+      <functionlabel num="24" lockable="false" functionImage="" functionImageSelected="">Whistle 5</functionlabel>
+      <functionlabel num="25" lockable="false" functionImage="" functionImageSelected="">Whistle 3</functionlabel>
+      <functionlabel num="26" lockable="false" functionImage="" functionImageSelected="">Safety Valve</functionlabel>
+      <functionlabel num="27" lockable="false" functionImage="" functionImageSelected="">Volume Decrease</functionlabel>
+      <functionlabel num="28" lockable="false" functionImage="" functionImageSelected="">Volume Increase</functionlabel>
+    </functionlabels>
+    <soundlabels />
+    <attributepairs>
+      <keyvaluepair>
+        <key>LastOperated</key>
+        <value>2023-01-03T16:01:04.265+0000</value>
+      </keyvaluepair>
+      <keyvaluepair>
+        <key>OperatingDuration</key>
+        <value>1733</value>
+      </keyvaluepair>
+    </attributepairs>
+    <values>
+      <decoderDef>
+        <varValue item="Accel" value="5" />
+        <varValue item="Decel" value="5" />
+        <varValue item="Manufacturer" value="48" />
+        <varValue item="Analog Mode" value="1" />
+        <varValue item="Short Address" value="37" />
+        <varValue item="Locomotive Direction" value="1" />
+        <varValue item="Speed Step Mode" value="1" />
+      </decoderDef>
+      <CVvalue name="3" value="5" />
+      <CVvalue name="4" value="5" />
+      <CVvalue name="8" value="48" />
+      <CVvalue name="29" value="7" />
+      <CVvalue name="1" value="37" />
+    </values>
+  </locomotive>
+</locomotive-config>

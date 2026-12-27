@@ -1,0 +1,33 @@
+RPi-JMRI LocoBuffer-USB
+ 
+Switch List for Storage Box 1
+ 
+ 
+Switch List by Track
+ 
+#1
+ 
+#10
+ 
+#2
+Hold GARE 812 Reefer Milk
+ 
+#3
+Hold RUT 505 HopCmnt
+ 
+#4
+Hold SP 97700 Boxcar
+ 
+#5
+Hold CDLX 1525 Tank Gas
+ 
+#6
+Hold PRR 81262 Boxcar
+ 
+#7
+Hold WP 4006 Boxcar
+ 
+#8
+Hold MRL 9089 HopGrain
+ 
+#9

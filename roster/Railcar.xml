@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="/xml/XSLT/locomotive.xsl" type="text/xsl"?>
+<!DOCTYPE locomotive-config SYSTEM "/xml/DTD/locomotive-config.dtd">
+<locomotive-config>
+  <!--Written by JMRI version 5.6+R89a87446cb on Wed Nov 13 15:11:05 GMT 2024-->
+  <locomotive id="Railcar" fileName="Railcar.xml" roadNumber="8" roadName="Railcar" mfg="Dapol" owner="Keith" model="Railcar" dccAddress="8" comment="" developerID="" manufacturerID="" productID="" maxSpeed="100" imageFilePath="" iconFilePath="" URL="" IsShuntingOn="F20">
+    <dateUpdated>2024-11-13T15:11:05.781+00:00</dateUpdated>
+    <decoder model="DCC-Fitted (Motored)" family="Digital" comment="" maxFnNum="28" />
+    <locoaddress>
+      <dcclocoaddress number="8" longaddress="no" />
+      <number>8</number>
+      <protocol>dcc_short</protocol>
+    </locoaddress>
+    <functionlabels>
+      <functionlabel num="0" lockable="true" functionImage="" functionImageSelected="">On</functionlabel>
+      <functionlabel num="1" lockable="true" functionImage="" functionImageSelected="">Running Sounds</functionlabel>
+      <functionlabel num="2" lockable="true" functionImage="" functionImageSelected="">Active Brake</functionlabel>
+      <functionlabel num="3" lockable="false" functionImage="" functionImageSelected="">Horn Pip</functionlabel>
+      <functionlabel num="4" lockable="false" functionImage="" functionImageSelected="">Horn</functionlabel>
+      <functionlabel num="5" lockable="false" functionImage="" functionImageSelected="">Min Rev and Flange</functionlabel>
+      <functionlabel num="6" lockable="true" functionImage="" functionImageSelected="">FA1</functionlabel>
+      <functionlabel num="7" lockable="false" functionImage="" functionImageSelected="">Brakes</functionlabel>
+      <functionlabel num="8" lockable="false" functionImage="" functionImageSelected="">Brakes Releace 2</functionlabel>
+      <functionlabel num="9" lockable="false" functionImage="" functionImageSelected="">Guards Whistle</functionlabel>
+      <functionlabel num="10" lockable="false" functionImage="" functionImageSelected="">Cab Levers</functionlabel>
+      <functionlabel num="11" lockable="false" functionImage="" functionImageSelected="">Comms Bell 2</functionlabel>
+      <functionlabel num="12" lockable="true" functionImage="" functionImageSelected="">FA2</functionlabel>
+      <functionlabel num="13" lockable="false" functionImage="" functionImageSelected="">Announcement 2</functionlabel>
+      <functionlabel num="14" lockable="false" functionImage="" functionImageSelected="">Wheel Flange</functionlabel>
+      <functionlabel num="15" lockable="false" functionImage="" functionImageSelected="">Rail Clack</functionlabel>
+      <functionlabel num="16" lockable="false" functionImage="" functionImageSelected="">Close Door</functionlabel>
+      <functionlabel num="17" lockable="false" functionImage="" functionImageSelected="">Signal Change</functionlabel>
+      <functionlabel num="18" lockable="false" functionImage="" functionImageSelected="">Horn 2</functionlabel>
+      <functionlabel num="19" lockable="false" functionImage="" functionImageSelected="">Mute</functionlabel>
+      <functionlabel num="20" lockable="false" functionImage="" functionImageSelected="">Shunting Mode - Half Speed</functionlabel>
+      <functionlabel num="21" lockable="true" functionImage="" functionImageSelected="">Horn 3 </functionlabel>
+      <functionlabel num="22" lockable="false" functionImage="" functionImageSelected="">Coast</functionlabel>
+      <functionlabel num="23" lockable="false" functionImage="" functionImageSelected="">Horn (looping)</functionlabel>
+      <functionlabel num="24" lockable="false" functionImage="" functionImageSelected="">Rail Echo</functionlabel>
+      <functionlabel num="25" lockable="false" functionImage="" functionImageSelected="">Announcement</functionlabel>
+      <functionlabel num="26" lockable="false" functionImage="" functionImageSelected="">Comms Bell</functionlabel>
+      <functionlabel num="27" lockable="false" functionImage="" functionImageSelected="">Volume Decreace</functionlabel>
+      <functionlabel num="28" lockable="false" functionImage="" functionImageSelected="">Volume Increace</functionlabel>
+    </functionlabels>
+    <soundlabels />
+    <attributepairs>
+      <keyvaluepair>
+        <key>DispatcherTrainType</key>
+        <value>LOCAL_PASSENGER</value>
+      </keyvaluepair>
+      <keyvaluepair>
+        <key>LastOperated</key>
+        <value>2024-01-12T15:54:59.899+00:00</value>
+      </keyvaluepair>
+      <keyvaluepair>
+        <key>OperatingDuration</key>
+        <value>171</value>
+      </keyvaluepair>
+    </attributepairs>
+    <values>
+      <decoderDef>
+        <varValue item="Accel" value="5" />
+        <varValue item="Decel" value="5" />
+        <varValue item="Manufacturer" value="48" />
+        <varValue item="Analog Mode" value="1" />
+        <varValue item="Short Address" value="8" />
+        <varValue item="Locomotive Direction" value="0" />
+        <varValue item="Speed Step Mode" value="1" />
+      </decoderDef>
+      <CVvalue name="3" value="5" />
+      <CVvalue name="4" value="5" />
+      <CVvalue name="8" value="48" />
+      <CVvalue name="29" value="6" />
+      <CVvalue name="1" value="8" />
+    </values>
+  </locomotive>
+</locomotive-config>

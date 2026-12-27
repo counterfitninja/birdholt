@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="/xml/XSLT/dispatcheroptions.xsl" type="text/xsl"?>
+<!DOCTYPE dispatcheroptions SYSTEM "/xml/DTD/dispatcher-options.dtd">
+<dispatcheroptions>
+  <!--Written by JMRI version 5.6+R89a87446cb on Mon Jul 15 15:56:31 BST 2024-->
+  <options useconnectivity="yes" trainsfrom="TRAINSFROMROSTER" autoallocate="yes" autorelease="yes" autoturnouts="yes" trustknownturnouts="no" minthrottleinterval="100" fullramptime="10000" hasoccupancydetection="yes" sslcheckdirectionsensors="no" shortactivetrainnames="no" shortnameinblock="yes" extracolorforallocated="yes" nameinallocatedblock="yes" supportvsdecoder="no" layoutscale="UK-OO" usescalemeters="yes" userosterentryinblock="no" stoppingspeedname="RestrictedSlow" usesignaltype="sectionsallocated" />
+</dispatcheroptions>
